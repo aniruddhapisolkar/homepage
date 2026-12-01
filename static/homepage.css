@@ -42,18 +42,6 @@ body.lp-body::before {
   border-color: var(--lp-border);
 }
 
-.lp-nav .lp-nav-container {
-  width: min(100%, 36rem);
-  max-width: none;
-  margin-inline: auto 0;
-  padding-inline: clamp(1.25rem, 4vw, 4rem);
-  align-items: flex-end;
-}
-
-.lp-nav .lp-nav-links {
-  justify-content: flex-end;
-}
-
 .lp-main {
   flex: 1;
   width: min(100%, 36rem);
