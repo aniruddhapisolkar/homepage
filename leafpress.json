@@ -50,6 +50,7 @@
     "items": [
       { "label": "About", "path": "/about/" },
       { "label": "Blog", "path": "/blog/" },
+      { "label": "Cookbook", "path": "/cookbook/" },
       { "label": "Portfolio", "path": "/portfolio/" }
     ]
   },
