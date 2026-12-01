@@ -1,28 +1,7 @@
 /* Cookbook gallery — a dark shelf of illustrated recipes. */
 body.cookbook-page {
-  --lp-bg: #0d0c0b;
-  --lp-text: #f2e8da;
-  --lp-text-muted: #a99d8e;
-  --lp-accent: #e8c49a;
-  --lp-border: #2b2724;
-  --lp-code-bg: #191512;
   --lp-max-width: 1440px;
-  background-color: var(--lp-bg);
-  color: var(--lp-text);
   color-scheme: dark;
-  position: relative;
-  isolation: isolate;
-}
-
-body.cookbook-page::before {
-  content: "";
-  position: fixed;
-  inset: 0;
-  z-index: -1;
-  background-image: radial-gradient(circle, #ffffff14 1px, transparent 1.5px);
-  background-size: 24px 24px;
-  background-position: 0 0;
-  pointer-events: none;
 }
 
 .cookbook-page .lp-nav {
