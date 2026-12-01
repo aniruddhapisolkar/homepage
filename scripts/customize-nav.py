@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
-"""Customize generated Leafpress pages and load the root homepage style.
+"""Customize generated Leafpress pages and load page-specific styles.
 
-The RSS feeds remain available. Keeping the original navigation class retains
-Leafpress's desktop and mobile styling.
+The root homepage gets its own stylesheet, and the Cookbook gallery gets a
+dark gallery stylesheet plus body classes. The RSS feeds remain available.
+Keeping the original navigation class retains Leafpress's desktop and mobile
+styling.
 
 GitHub mark: Primer Octicons (MIT), see static/licenses/octicons-LICENSE.txt.
 """
@@ -21,6 +23,7 @@ DATE_METADATA = re.compile(
     re.DOTALL,
 )
 HOME_STYLESHEET = '<link rel="stylesheet" href="static/homepage.css">'
+COOKBOOK_STYLESHEET = "static/cookbook.css"
 
 
 def customize():
@@ -33,6 +36,7 @@ def customize():
             raise RuntimeError("Expected Leafpress RSS navigation link not found on homepage.")
         updated, date_count = DATE_METADATA.subn("", updated)
         updated = THEME_TOGGLE.sub("", updated)
+        relative = page.relative_to(ROOT)
         if page == ROOT / "index.html":
             updated = re.sub(r'<span class="lp-reading-time">.*?</span>', "", updated, flags=re.DOTALL)
             if "</head>" not in updated:
@@ -41,6 +45,28 @@ def customize():
                 if not (ROOT / "static" / asset).is_file():
                     raise RuntimeError(f"Missing homepage asset: {asset}")
             updated = updated.replace("</head>", f"  {HOME_STYLESHEET}\n</head>", 1)
+
+        if relative.parts and relative.parts[0] == "cookbook":
+            page_kind = "cookbook-index" if len(relative.parts) == 2 else "cookbook-article"
+            updated, body_count = re.subn(
+                r'<body class="lp-body">',
+                f'<body class="lp-body cookbook-page {page_kind}">',
+                updated,
+                count=1,
+            )
+            if not body_count:
+                raise RuntimeError(f"Expected a body element in {page}.")
+            if not (ROOT / COOKBOOK_STYLESHEET).is_file():
+                raise RuntimeError("Missing cookbook stylesheet.")
+            updated = re.sub(r'<span class="lp-reading-time">.*?</span>', "", updated, flags=re.DOTALL)
+            if "</head>" not in updated:
+                raise RuntimeError(f"Expected a head element in {page}.")
+            prefix = "../" * (len(relative.parts) - 1)
+            updated = updated.replace(
+                "</head>",
+                f'  <link rel="stylesheet" href="{prefix}{COOKBOOK_STYLESHEET}">\n</head>',
+                1,
+            )
         if updated != html:
             page.write_text(updated, encoding="utf-8")
         replaced += count

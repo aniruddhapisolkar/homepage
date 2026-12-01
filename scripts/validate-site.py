@@ -62,7 +62,22 @@ def main():
         href = f"{BASE}/portfolio/lle1/{slug}/"
         if href not in experiment.links or not (SITE / "portfolio" / "lle1" / slug / "index.html").is_file():
             raise ValueError(f"Missing language learning experiment page: {href}")
-    print("Validated portfolio entries, experiment links, site navigation, and graph removal.")
+
+    cookbook_index = SITE / "cookbook" / "index.html"
+    cookbook = Page(cookbook_index)
+    if cookbook_index.read_text(encoding="utf-8").count('class="cookbook-card"') != 8:
+        raise ValueError("Expected eight cookbook cards.")
+    for slug in ("apple-pie", "triple-berry-cinnamon-rolls", "apple-turnovers",
+                 "orange-cranberry-scones", "banana-bread", "blue-spirulina-latte",
+                 "lavender-matcha-latte", "dragonfruit-mango-refresher"):
+        if cookbook.links.count(f"{slug}/") != 1:
+            raise ValueError(f"Missing cookbook card link: {slug}")
+        if not (SITE / "cookbook" / slug / "index.html").is_file():
+            raise ValueError(f"Missing cookbook article page: {slug}")
+        if not (SITE / "static" / "images" / "cookbook" / f"{slug}.webp").is_file():
+            raise ValueError(f"Missing cookbook image: {slug}")
+
+    print("Validated portfolio entries, cookbook gallery, site navigation, and graph removal.")
 
 
 if __name__ == "__main__":
