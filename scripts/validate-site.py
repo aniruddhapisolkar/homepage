@@ -65,15 +65,20 @@ def main():
 
     cookbook_index = SITE / "cookbook" / "index.html"
     cookbook = Page(cookbook_index)
-    if cookbook_index.read_text(encoding="utf-8").count('class="cookbook-card"') != 8:
-        raise ValueError("Expected eight cookbook cards.")
+    if cookbook_index.read_text(encoding="utf-8").count('class="cookbook-card"') != 12:
+        raise ValueError("Expected twelve cookbook cards.")
     for slug in ("apple-pie", "triple-berry-cinnamon-rolls", "apple-turnovers",
                  "orange-cranberry-scones", "banana-bread", "blue-spirulina-latte",
-                 "lavender-matcha-latte", "dragonfruit-mango-refresher"):
+                 "lavender-matcha-latte", "dragonfruit-mango-refresher",
+                 "mille-feuille", "lemon-blueberry-cheesecake-bars", "tiramisu",
+                 "gingerbread-waffles"):
         if cookbook.links.count(f"{slug}/") != 1:
             raise ValueError(f"Missing cookbook card link: {slug}")
-        if not (SITE / "cookbook" / slug / "index.html").is_file():
+        article = SITE / "cookbook" / slug / "index.html"
+        if not article.is_file():
             raise ValueError(f"Missing cookbook article page: {slug}")
+        if "cookbook-article-image" not in article.read_text(encoding="utf-8"):
+            raise ValueError(f"Missing image in cookbook article: {slug}")
         if not (SITE / "static" / "images" / "cookbook" / f"{slug}.webp").is_file():
             raise ValueError(f"Missing cookbook image: {slug}")
 
