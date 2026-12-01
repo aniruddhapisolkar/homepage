@@ -10,6 +10,7 @@
   --lp-accent: #e8c49a;
   --lp-code-bg: #191512;
   --lp-max-width: 780px;
+  --lp-nav-max-width: 1440px;
   --lp-font-base: 1rem;
   --lp-font-3xl: clamp(1.9rem, 4.5vw, 2.8rem);
   --lp-radius-sm: 4px;
@@ -57,6 +58,10 @@ h1 { line-height: 1.2; }
 .lp-nav {
   border-bottom: 1px solid var(--lp-border);
   background: #0d0c0be6;
+}
+.lp-nav-container {
+  width: 100%;
+  max-width: var(--lp-nav-max-width);
 }
 .lp-article p, .lp-article li { line-height: 1.85; }
 .lp-article h2 {
