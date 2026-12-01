@@ -36,4 +36,20 @@ description: "Things I bake and brew."
     <img loading="eager" src="../static/images/cookbook/dragonfruit-mango-refresher.webp" alt="A pink dragonfruit mango refresher with a straw" width="896" height="1200">
     <span class="cookbook-card-title">Dragonfruit-Mango Refresher</span>
   </a>
+  <a class="cookbook-card" href="mille-feuille/">
+    <img loading="eager" src="../static/images/cookbook/mille-feuille.webp" alt="A layered mille-feuille with chocolate marbling on top" width="896" height="1200">
+    <span class="cookbook-card-title">Mille-Feuille</span>
+  </a>
+  <a class="cookbook-card" href="lemon-blueberry-cheesecake-bars/">
+    <img loading="eager" src="../static/images/cookbook/lemon-blueberry-cheesecake-bars.webp" alt="Lemon blueberry cheesecake bars on a plate" width="896" height="1200">
+    <span class="cookbook-card-title">Lemon Blueberry Cheesecake Bars</span>
+  </a>
+  <a class="cookbook-card" href="tiramisu/">
+    <img loading="eager" src="../static/images/cookbook/tiramisu.webp" alt="A slice of tiramisu dusted with cocoa" width="896" height="1200">
+    <span class="cookbook-card-title">Tiramisu</span>
+  </a>
+  <a class="cookbook-card" href="gingerbread-waffles/">
+    <img loading="eager" src="../static/images/cookbook/gingerbread-waffles.webp" alt="Gingerbread waffles with raspberries, pecans, and syrup" width="896" height="1200">
+    <span class="cookbook-card-title">Gingerbread Waffles</span>
+  </a>
 </div>
