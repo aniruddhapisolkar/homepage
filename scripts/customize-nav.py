@@ -2,7 +2,8 @@
 """Customize generated Leafpress pages and load page-specific styles.
 
 The root homepage gets its own stylesheet, and the Cookbook gallery gets a
-dark gallery stylesheet plus body classes. The RSS feeds remain available.
+dark gallery stylesheet plus body classes. The generated footer is removed.
+The RSS feeds remain available.
 Keeping the original navigation class retains Leafpress's desktop and mobile
 styling.
 
@@ -18,6 +19,7 @@ MARKUP = '''<a href="https://github.com/aniruddhapisolkar" class="lp-rss-link lp
             </a>'''
 RSS_LINK = re.compile(r'<a\b(?=[^>]*\bclass="lp-rss-link")[^>]*>.*?</a>', re.DOTALL)
 THEME_TOGGLE = re.compile(r'<button\b(?=[^>]*\bclass="lp-theme-toggle")[^>]*>.*?</button>', re.DOTALL)
+FOOTER = re.compile(r'\s*<footer\b[^>]*\bclass="lp-footer"[^>]*>.*?</footer>', re.DOTALL)
 DATE_METADATA = re.compile(
     r'<span class="lp-date-info">.*?</span>|<time class="lp-index-date"[^>]*>.*?</time>',
     re.DOTALL,
@@ -36,6 +38,7 @@ def customize():
             raise RuntimeError("Expected Leafpress RSS navigation link not found on homepage.")
         updated, date_count = DATE_METADATA.subn("", updated)
         updated = THEME_TOGGLE.sub("", updated)
+        updated = FOOTER.sub("", updated)
         relative = page.relative_to(ROOT)
         if page == ROOT / "index.html":
             updated = re.sub(r'<span class="lp-reading-time">.*?</span>', "", updated, flags=re.DOTALL)
