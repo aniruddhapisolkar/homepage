@@ -1,0 +1,104 @@
+---
+title: "9.2 Electric Potential"
+description: "Electric Potential in the AP Physics C: Electricity and Magnetism guide."
+---
+
+[Guide contents](/homepage/portfolio/ap-physics-c-em/) · [Unit 9](/homepage/portfolio/ap-physics-c-em/unit-9/)
+
+**Electric potential** is potential energy per unit charge:
+
+$$
+V=\frac{U_E}{q}.
+$$
+
+Potential is a signed scalar: it has no spatial direction. Its unit is the volt, $1\ \mathrm{V}=1\ \mathrm{J/C}$.
+
+For a point charge, with $V=0$ at infinity,
+
+$$
+V=k\frac{Q}{r},
+$$
+
+positive near $Q\gt 0$, negative near $Q\lt 0$.
+
+Potentials superpose as scalars:
+
+$$
+V_{\text{net}}=\sum_i k\frac{Q_i}{r_i},
+$$
+
+so no components are needed. $V=0$ does not imply $E=0$.
+
+The **potential difference** is
+
+$$
+\Delta V=V_f-V_i=\frac{\Delta U_E}{q}.
+$$
+
+Only differences are measurable; the zero point is a choice—infinity for localized distributions, ground in circuits.
+
+Inside a thin shell of radius $R$,
+
+$$
+V=\frac{kQ}{R}\qquad(r\lt R),
+$$
+
+because $E=0$ inside; $V$ is continuous at the surface.
+
+For a continuous distribution,
+
+$$
+V=\int k\frac{dq}{r},
+$$
+
+a scalar integral.
+
+On the axis of a ring of radius $R$,
+
+$$
+V(x)=\frac{kQ}{\sqrt{x^2+R^2}},
+$$
+
+maximum at the center, where $E=-dV/dx=0$.
+
+At the center of an arc of radius $R$ and angular extent $\theta_0$,
+
+$$
+V=\frac{kQ}{R}=\frac{k\lambda\theta_0}{R},
+$$
+
+since all charge is at distance $R$.
+
+An infinite line cannot use infinity as reference. Referenced to $r_0$,
+
+$$
+V(r)-V(r_0)=-2k\lambda\ln\frac{r}{r_0}.
+$$
+
+A finite wire gives a logarithmic potential with the reference outside the charge.
+
+**Field and potential** are related by
+
+$$
+E_x=-\frac{dV}{dx},\qquad \Delta V=-\int_i^f \mathbf{E}\cdot d\mathbf{s}.
+$$
+
+The field points toward decreasing potential. For a uniform field, $\Delta V=-E\Delta x$: moving distance $d$ along $\mathbf{E}$ lowers $V$ by $Ed$.
+
+An **equipotential** has constant $V$ and is perpendicular to $\mathbf{E}$; otherwise motion along it would change $V$. No work is done along an equipotential, so it is also a surface of constant $U_E$ for a given charge.
+
+Equipotentials can be drawn perpendicular to field lines, and field lines perpendicular to equipotentials from high to low $V$. Closely spaced equipotentials mean a strong field.
+
+A conductor in equilibrium is an equipotential volume with $\mathbf{E}=0$ inside.
+
+A battery maintains a terminal potential difference by chemical charge separation; this difference drives current.
+
+![Equipotential curves around a dipole, perpendicular to the electric field lines](/homepage/static/images/physics-c/electromagnetism/9.2-equipotentials-dipole.svg)
+
+Equipotentials never cross and never terminate on charge; they close or extend to infinity.
+
+---
+
+Previous: [9.1 Electric Potential Energy](/homepage/portfolio/ap-physics-c-em/topic-9-1/)
+
+Next: [9.3 Conservation of Electric Energy](/homepage/portfolio/ap-physics-c-em/topic-9-3/)

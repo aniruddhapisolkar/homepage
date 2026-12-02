@@ -1,0 +1,46 @@
+---
+title: "2.7 Kinetic and Static Friction"
+description: "Kinetic and Static Friction in the AP Physics C: Mechanics guide."
+---
+
+[Guide contents](/homepage/portfolio/ap-physics-c-mechanics/) · [Unit 2](/homepage/portfolio/ap-physics-c-mechanics/unit-2/)
+
+**Friction** is a contact force parallel to the surfaces. It opposes their relative sliding or the sliding that would otherwise occur.
+
+**Static friction** prevents sliding and adjusts up to
+
+$$
+f_s\le\mu_sN.
+$$
+
+It points opposite the motion that would occur without friction: up an incline when sliding is impending down, and down when an applied force tends to push up. Equality holds only at impending slip.
+
+**Kinetic friction** acts during sliding:
+
+$$
+f_k=\mu_kN,
+$$
+
+opposite the relative velocity. For most surface pairs, $\mu_k\lt\mu_s$, so starting motion takes more force than maintaining it.
+
+The normal force is not generally the weight: on an incline, $N=mg\cos\theta$, so $f_k=\mu_kmg\cos\theta$.
+
+At the **angle of repose**, $mg\sin\theta=\mu_smg\cos\theta$, so
+
+$$
+\tan\theta_{\mathrm{repose}}=\mu_s,
+$$
+
+giving a direct measurement of $\mu_s$.
+
+In the ideal model, friction is independent of contact area and, for kinetic friction, of speed; real surfaces deviate at high speed or with lubrication.
+
+Static friction can do positive work (a walking person, a block on an accelerating belt). Kinetic friction dissipates mechanical energy because contact points have relative displacement. Friction is an emergent contact interaction with two model regimes, not a fundamental force, and each coefficient depends on both surfaces, not on either alone.
+
+If no other force has a tangential component on an object at rest, $f_s=0$. At the threshold of sliding, $f_s=\mu_sN$. When you pull upward at angle $\theta$ on an object that stays on a horizontal surface, $N=mg-F\sin\theta$. Pulling upward lowers the friction limit; pushing downward raises it.
+
+---
+
+Previous: [2.6 Gravitational Force](/homepage/portfolio/ap-physics-c-mechanics/topic-2-6/)
+
+Next: [2.8 Spring Forces](/homepage/portfolio/ap-physics-c-mechanics/topic-2-8/)

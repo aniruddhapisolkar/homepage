@@ -1,0 +1,52 @@
+---
+title: "9.1 Electric Potential Energy"
+description: "Electric Potential Energy in the AP Physics C: Electricity and Magnetism guide."
+---
+
+[Guide contents](/homepage/portfolio/ap-physics-c-em/) · [Unit 9](/homepage/portfolio/ap-physics-c-em/unit-9/)
+
+**Electric potential energy** is the work an external agent does to bring two charges from infinity to separation $r$ without changing kinetic energy:
+
+$$
+U_E=k\frac{q_1q_2}{r}.
+$$
+
+Potential energy belongs to the pair, not to either charge alone. The sign follows $q_1q_2$: like charges have $U_E\gt 0$, opposite charges $U_E\lt 0$. Positive $U_E$ means the field does positive work as like charges separate toward infinity. Negative $U_E$ means an external agent must do positive work to separate opposite charges to infinity without changing their kinetic energy.
+
+The field's work is
+
+$$
+W_{\text{field}}=-\Delta U_E=U_{E,i}-U_{E,f};
+$$
+
+an external agent moving the charges slowly does $+\Delta U_E$.
+
+For several charges, sum each distinct pair once:
+
+$$
+U_{\text{total}}=k\sum_{i\lt j}\frac{q_iq_j}{r_{ij}}.
+$$
+
+Adding charge $q$ to an existing collection takes work $qV$, where $V$ is the potential at that point from the existing charges; summing these reproduces the pairwise formula.
+
+$U=0$ at infinity is the standard reference for localized distributions. Changing the reference adds a constant and changes no energy difference or force.
+
+The force is the negative gradient:
+
+$$
+F_r=-\frac{dU}{dr}=k\frac{q_1q_2}{r^2},
+$$
+
+recovering Coulomb's law with its sign.
+
+![Potential energy of two like charges versus separation, positive and decreasing as 1/r](/homepage/static/images/physics-c/electromagnetism/9.1-potential-energy-graph.svg)
+
+Decreasing positive $U_E$ with increasing $r$ means repulsion; increasing (less negative) $U_E$ means attraction.
+
+A bound pair has $K+U_E\lt 0$. Escape to infinity requires $K+U_E\ge0$; for an attracting pair starting at rest at separation $r$, the minimum kinetic energy that must be supplied for escape is $k|q_1q_2|/r$.
+
+---
+
+Previous: [8.6 Gauss’s Law](/homepage/portfolio/ap-physics-c-em/topic-8-6/)
+
+Next: [9.2 Electric Potential](/homepage/portfolio/ap-physics-c-em/topic-9-2/)

@@ -1,0 +1,58 @@
+---
+title: "7.4 Energy of Simple Harmonic Oscillators"
+description: "Energy of Simple Harmonic Oscillators in the AP Physics C: Mechanics guide."
+---
+
+[Guide contents](/homepage/portfolio/ap-physics-c-mechanics/) · [Unit 7](/homepage/portfolio/ap-physics-c-mechanics/unit-7/)
+
+For a spring–mass oscillator,
+
+$$
+U=\tfrac12kx^2,\qquad K=\tfrac12mv^2,
+$$
+
+and, undamped,
+
+$$
+E=K+U=\tfrac12kA^2,
+$$
+
+since $v=0$ at $x=\pm A$.
+
+At position $x$,
+
+$$
+K=\tfrac12k(A^2-x^2),\qquad v=\pm\omega\sqrt{A^2-x^2},\qquad \omega=\sqrt{\frac{k}{m}}.
+$$
+
+Speed is maximal at equilibrium, $v_{\max}=A\omega$, and zero at turning points; maximum potential and kinetic energies both equal $E$. Energy scales as $A^2$; doubling amplitude quadruples energy and doubles maximum speed while period is unchanged.
+
+Energy alternates between potential and kinetic twice per cycle. Over a full cycle,
+
+$$
+\langle K\rangle=\langle U\rangle=\tfrac14kA^2=\tfrac12E,
+$$
+
+though not at every instant.
+
+$K(t)$ and $U(t)$ are sinusoidal with period $T/2$. Plotted against position, $K$ and $U$ are opposite parabolas that sum to $E$. They cross at the following positions, where the speed has the value shown:
+
+$$
+x=\pm\frac{A}{\sqrt2},\qquad v=\frac{v_{\max}}{\sqrt2}.
+$$
+
+The turning points are where the energy line meets the potential curve, fixing the classically allowed region. Damping lowers the total energy line with time; the vertical zero of $U$ is arbitrary.
+
+![Harmonic oscillator energy versus position: potential is smallest at equilibrium, kinetic is zero at the turning points, and their sum is constant](/homepage/static/images/physics-c/mechanics/7.4-energy-shm.svg)
+
+To find speed without solving the differential equation, equate the total energy at two positions and solve for the unknown kinetic energy. To find a turning point, set $K=0$.
+
+A vertical spring–mass system includes gravitational and spring potential; measuring from equilibrium combines them into $\tfrac12ky^2$.
+
+Damping transfers mechanical energy to internal energy; a driven oscillator receives energy from the drive and can build large amplitude near resonance.
+
+---
+
+Previous: [7.3 Representing and Analyzing SHM](/homepage/portfolio/ap-physics-c-mechanics/topic-7-3/)
+
+Next: [7.5 Simple and Physical Pendulums](/homepage/portfolio/ap-physics-c-mechanics/topic-7-5/)

@@ -1,0 +1,56 @@
+---
+title: "5.2 Connecting Linear and Rotational Motion"
+description: "Connecting Linear and Rotational Motion in the AP Physics C: Mechanics guide."
+---
+
+[Guide contents](/homepage/portfolio/ap-physics-c-mechanics/) · [Unit 5](/homepage/portfolio/ap-physics-c-mechanics/unit-5/)
+
+For a point at distance $r$ from the axis,
+
+$$
+s=r\theta,\qquad v=r\omega,\qquad a_t=r\alpha,
+$$
+
+using radians for $\theta$. The point also accelerates toward the axis, with centripetal acceleration
+
+$$
+a_c=\frac{v^2}{r}=\omega^2r,
+$$
+
+so
+
+$$
+a=\sqrt{a_t^2+a_c^2}=\sqrt{(r\alpha)^2+(\omega^2r)^2}.
+$$
+
+Tangential acceleration changes speed; radial acceleration changes direction.
+
+All points of a rigid body share $\omega$ and $\alpha$, while $v$ and $a_t$ are proportional to $r$. A point on the axis has zero speed, and speed grows linearly with distance from it. Using degrees in these relations introduces a factor $\pi/180$ and is wrong.
+
+For rolling without slipping on a stationary surface,
+
+$$
+v_{\mathrm{cm}}=R\omega,\qquad a_{\mathrm{cm}}=R\alpha.
+$$
+
+Rolling without slipping links translation and rotation at the contact point, which is instantaneously at rest.
+
+These relations require a fixed axis; a changing axis needs the full vector forms. For a given angle, arc length is proportional to radius.
+
+On a moving surface, the condition is $v_{\mathrm{cm}}-v_{\mathrm{surface}}=R\omega$. On a stationary surface, $v_{\mathrm{cm}}\ne R\omega$ means the body slips.
+
+In vector form,
+
+$$
+\mathbf{v}=\mathbf{\omega}\times\mathbf{r},
+$$
+
+which gives magnitude and tangential direction. For a fixed axis, $\mathbf{\omega}$ does not change direction and the scalar relations apply.
+
+Even at constant $\omega$, a point's velocity direction changes, so its acceleration has a nonzero centripetal component.
+
+---
+
+Previous: [5.1 Rotational Kinematics](/homepage/portfolio/ap-physics-c-mechanics/topic-5-1/)
+
+Next: [5.3 Torque](/homepage/portfolio/ap-physics-c-mechanics/topic-5-3/)

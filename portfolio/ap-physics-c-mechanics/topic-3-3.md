@@ -1,0 +1,60 @@
+---
+title: "3.3 Potential Energy"
+description: "Potential Energy in the AP Physics C: Mechanics guide."
+---
+
+[Guide contents](/homepage/portfolio/ap-physics-c-mechanics/) · [Unit 3](/homepage/portfolio/ap-physics-c-mechanics/unit-3/)
+
+A force is **conservative** if its work depends only on the start and end points. Equivalently, it does zero net work around every closed path. Gravity, ideal springs, and electrostatic forces are conservative; friction and drag are not.
+
+For a conservative force,
+
+$$
+W_c=-\Delta U=U_i-U_f.
+$$
+
+Only changes in $U$ affect motion, so choosing a different zero leaves predictions unchanged. Potential energy belongs to an interacting system, not to one object. For a given configuration of the system and a fixed zero, it has the same scalar value in every inertial frame and no direction.
+
+Near a surface, with $+y$ upward,
+
+$$
+U_g=mgy,
+$$
+
+taking $U=0$ at $y=0$; then $W_g=-\Delta U_g$.
+
+For two masses at separation $r$,
+
+$$
+U_g=-\frac{Gm_1m_2}{r},
+$$
+
+with $U\to0$ as $r\to\infty$; required when separation changes comparably to $r$.
+
+For an ideal spring,
+
+$$
+U_s=\tfrac12kx^2,
+$$
+
+zero at equilibrium, equal for equal stretch and compression.
+
+Force follows from the energy:
+
+$$
+F_x=-\frac{dU}{dx},\qquad \mathbf{F}=-\nabla U,
+$$
+
+so a conservative force points toward decreasing $U$, and the negative area under $F_x(x)$ gives $\Delta U$.
+
+On a $U(x)$ graph, solve $dU/dx=0$ to find equilibria. Minima are stable and maxima are unstable. To find where motion is possible, draw a horizontal line at the total energy and keep the regions with $U(x)\le E$. At an ordinary turning point, $U=E$ and $K=0$; in bounded motion, the allowed region lies between two turning points. The object has the most kinetic energy where $U$ is lowest within its allowed region.
+
+![Potential energy well with a stable minimum and two turning points where the curve meets the total energy](/homepage/static/images/physics-c/mechanics/3.3-potential-well.svg)
+
+No potential exists for a path-dependent force such as friction. When both conservative and nonconservative forces act, define $U$ for the conservative part and account for nonconservative work separately.
+
+---
+
+Previous: [3.2 Work](/homepage/portfolio/ap-physics-c-mechanics/topic-3-2/)
+
+Next: [3.4 Conservation of Energy](/homepage/portfolio/ap-physics-c-mechanics/topic-3-4/)

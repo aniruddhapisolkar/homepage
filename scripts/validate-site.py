@@ -50,7 +50,7 @@ def main():
         raise ValueError("Graph artifacts are still published")
 
     portfolio = Page(SITE / "portfolio" / "index.html")
-    for project in ("tsmt", "lle1"):
+    for project in ("tsmt", "lle1", "ap-physics-c-mechanics", "ap-physics-c-em"):
         href = f"{BASE}/portfolio/{project}/"
         if portfolio.index_links.count(href) != 1 or portfolio.links.count(href) != 1:
             raise ValueError(f"Expected exactly one native Portfolio entry: {href}")

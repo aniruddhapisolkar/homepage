@@ -1,0 +1,58 @@
+---
+title: "13.4 Inductance"
+description: "Inductance in the AP Physics C: Electricity and Magnetism guide."
+---
+
+[Guide contents](/homepage/portfolio/ap-physics-c-em/) · [Unit 13](/homepage/portfolio/ap-physics-c-em/unit-13/)
+
+**Inductance** is the ratio of magnetic flux linkage to the current that produces it:
+
+$$
+L=\frac{N\Phi_B}{I},\qquad 1\ \mathrm{H}=1\ \mathrm{V\cdot s/A}=1\ \mathrm{Wb/A}.
+$$
+
+When the current changes, the induced emf is
+
+$$
+\varepsilon_L=-L\frac{dI}{dt},
+$$
+
+opposing the change: opposite the current when rising, along it when falling.
+
+A straight wire has negligible inductance; an **inductor**, usually a solenoid, has significant $L$. A ferromagnetic core raises $\mu$ and therefore $L$.
+
+For a long solenoid with $N$ turns, length $\ell$, area $A$, permeability $\mu$,
+
+$$
+L=\frac{\mu N^2A}{\ell}=\mu n^2A\ell,\qquad n=\frac{N}{\ell}.
+$$
+
+$L$ grows with $N^2$ and $\mu$. A rapidly changing current produces a large back emf.
+
+Stored magnetic energy:
+
+$$
+U_L=\frac12 LI^2.
+$$
+
+It is supplied as current builds and returned as current falls; it can be dissipated in a resistor or transferred to a capacitor. Real inductors also have resistance.
+
+Magnetic energy density:
+
+$$
+u_B=\frac{B^2}{2\mu}.
+$$
+
+For a solenoid, $u_B\ell A=\frac12LI^2$. This is the magnetic analogue of $\frac12\varepsilon_0E^2$; total stored energy is the volume integral of $u_B$.
+
+An ideal inductor opposes change, not steady current; after a long time at constant current it acts as a zero-resistance wire.
+
+![A solenoid with current, showing the magnetic field along its axis and the inductance geometry](/homepage/static/images/physics-c/electromagnetism/13.4-solenoid.svg)
+
+$L$ is geometric and material-dependent. With constant $\mu$ it is current-independent; a ferromagnetic core makes $L$ current-dependent because $\mu$ varies with field.
+
+---
+
+Previous: [13.3 Induced Currents and Magnetic Forces](/homepage/portfolio/ap-physics-c-em/topic-13-3/)
+
+Next: [13.5 Circuits with Resistors and Inductors (LR Circuits)](/homepage/portfolio/ap-physics-c-em/topic-13-5/)

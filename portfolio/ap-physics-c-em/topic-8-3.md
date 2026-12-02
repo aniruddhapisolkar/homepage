@@ -1,0 +1,70 @@
+---
+title: "8.3 Electric Fields"
+description: "Electric Fields in the AP Physics C: Electricity and Magnetism guide."
+---
+
+[Guide contents](/homepage/portfolio/ap-physics-c-em/) · [Unit 8](/homepage/portfolio/ap-physics-c-em/unit-8/)
+
+The **electric field** is the force per unit positive test charge:
+
+$$
+\mathbf{E}=\frac{\mathbf{F}}{q_{\text{test}}}.
+$$
+
+Choose a **test charge** small enough not to disturb the source charge distribution. The source produces the field whether or not the test charge is present.
+
+Units: $\mathrm{N/C}=\mathrm{V/m}$.
+
+The force on any charge is
+
+$$
+\mathbf{F}=q\mathbf{E},
+$$
+
+along $\mathbf{E}$ for $q\gt 0$, opposite for $q\lt 0$.
+
+A point charge $Q$ produces
+
+$$
+\mathbf{E}=k\frac{Q}{r^2}\,\hat r,
+$$
+
+with $\hat r$ from the charge to the field point: outward for $Q\gt 0$, inward for $Q\lt 0$.
+
+Superposition:
+
+$$
+\mathbf{E}_{\text{net}}=\sum_i k\frac{Q_i}{r_i^2}\,\hat r_i,
+$$
+
+a vector sum.
+
+A field map draws arrows pointing along $\mathbf{E}$, with arrow length or shading showing magnitude. On a field-line map, read direction from the tangent to a line and relative field strength from how densely the lines are packed. Lines can start on positive charges or at infinity and end on negative charges or at infinity. They never cross.
+
+A uniform field has equally spaced parallel field lines.
+
+In electrostatic equilibrium, $\mathbf{E}=0$ inside a conductor; otherwise mobile charge would move. Excess charge resides on the surface, and the external field is perpendicular to the surface, with
+
+$$
+E=\frac{|\sigma|}{\varepsilon_0},
+$$
+
+outward for $\sigma\gt 0$, inward for $\sigma\lt 0$.
+
+Outside a spherically symmetric charge,
+
+$$
+E(r)=k\frac{Q}{r^2}\qquad(r\gt R).
+$$
+
+A charged insulator generally has a nonzero field inside. For a sphere with uniform volume charge density, the field strength increases linearly with distance from the center. Excess charge can stay where it was deposited, in the volume or on the surface.
+
+![Electric field lines around a positive and a negative point charge, with arrows showing direction](/homepage/static/images/physics-c/electromagnetism/8.3-field-lines-dipole.svg)
+
+Line count is arbitrary; only relative density carries field strength.
+
+---
+
+Previous: [8.2 Conservation of Electric Charge and the Process of Charging](/homepage/portfolio/ap-physics-c-em/topic-8-2/)
+
+Next: [8.4 Electric Fields of Charge Distributions](/homepage/portfolio/ap-physics-c-em/topic-8-4/)

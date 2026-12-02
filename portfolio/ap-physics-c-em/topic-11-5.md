@@ -1,0 +1,46 @@
+---
+title: "11.5 Compound Direct Current Circuits"
+description: "Compound Direct Current Circuits in the AP Physics C: Electricity and Magnetism guide."
+---
+
+[Guide contents](/homepage/portfolio/ap-physics-c-em/) · [Unit 11](/homepage/portfolio/ap-physics-c-em/unit-11/)
+
+Elements in **series** lie along a common unbranched path, so they carry the same current. Elements in **parallel** connect to the same two nodes, so they have the same potential difference.
+
+$$
+R_{\text{series}}=R_1+\cdots+R_n,
+$$
+
+larger than any element.
+
+$$
+\frac{1}{R_{\text{parallel}}}=\frac{1}{R_1}+\cdots+\frac{1}{R_n},
+$$
+
+smaller than the smallest element; two resistors give $R_1R_2/(R_1+R_2)$.
+
+In series, $\Delta V_i=IR_i$, so the largest resistor has the largest drop. In parallel, $I_i=\Delta V/R_i$, so the smallest resistor carries the largest current.
+
+For a **compound circuit**, replace pure series or parallel groups by equivalents, redraw, and repeat; then work backward from the total current to each branch.
+
+An **ideal battery** has negligible internal resistance and holds emf $\varepsilon$. A **nonideal battery** is an ideal emf in series with $r$:
+
+$$
+\Delta V_{\text{terminal}}=\varepsilon-Ir.
+$$
+
+Terminal voltage falls below emf while supplying current and rises above it while charging.
+
+Wire resistance is negligible only when other resistances dominate; a wire between different potentials is a short circuit.
+
+Place an **ideal ammeter** in series so the branch current passes through it. Its resistance is zero. Place an **ideal voltmeter** in parallel across the two points whose potential difference you want to measure. Its resistance is infinite. A real ammeter adds series resistance, and a real voltmeter draws some current through its parallel branch; either can alter the circuit.
+
+![A battery and R1 in series with the parallel pair R2 and R3. Reduce R2 and R3 to one equivalent resistance, then add R1.](/homepage/static/images/physics-c/electromagnetism/11.5-compound-circuit.svg)
+
+The method works for any number of nested groups. Equivalent resistance alone does not give branch currents; after reduction, use the total current and the series/parallel rules to reconstruct them.
+
+---
+
+Previous: [11.4 Electric Power](/homepage/portfolio/ap-physics-c-em/topic-11-4/)
+
+Next: [11.6 Kirchhoff’s Loop Rule](/homepage/portfolio/ap-physics-c-em/topic-11-6/)
