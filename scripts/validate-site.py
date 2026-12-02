@@ -43,6 +43,8 @@ def main():
             raise ValueError(f"Unexpected navigation on {path}: {page.nav_links}")
         if {"lp-graph-toggle", "lp-graph-overlay", "lp-graph-panel"} & page.elements:
             raise ValueError(f"Graph UI still present on {path}")
+        if "lp-footer" in page.elements:
+            raise ValueError(f"Footer still present on {path}")
 
     if (SITE / "graph.json").exists() or list((SITE / "static").glob("graph-*")):
         raise ValueError("Graph artifacts are still published")
