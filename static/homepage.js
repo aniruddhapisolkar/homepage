@@ -13,6 +13,9 @@
   const angleStep = 360 / count;
   const degreesToRadians = Math.PI / 180;
   const visibleAngle = 64;
+  const wheelFollowTime = 52;
+  const settleTime = 145;
+  const coastTime = 160;
   const sliceCount = 20;
   const fullBend = 1.2; // Total sweep in radians for a card one slot off center.
   const surfaces = copies.map((copy, i) => {
@@ -48,6 +51,8 @@
 
   let position = 0;
   let target = 0;
+  let velocity = 0; // Cards per millisecond.
+  let responseTime = settleTime;
   let selected = -1;
   let frame = 0;
   let previousTime = 0;
@@ -57,7 +62,8 @@
   let dragDistance = 0;
   let drag = null;
   let suppressClick = false;
-  let lastWheelTime = -Infinity;
+  let wheelTimer = null;
+  let wheelStart = 0;
 
   const wrap = (index) => ((index % count) + count) % count;
 
@@ -109,16 +115,23 @@
 
   function animate(now) {
     const elapsed = previousTime ? Math.min(now - previousTime, 48) : 16;
-    previousTime = now;
-    const remaining = target - position;
-    if (reducedMotion.matches || Math.abs(remaining) < 0.002) {
+    const offset = position - target;
+    if (drag?.started || reducedMotion.matches ||
+        (Math.abs(offset) < 0.0005 && Math.abs(velocity) < 0.00001)) {
       position = target;
+      velocity = 0;
       frame = 0;
       previousTime = 0;
     } else {
-      position += remaining * (1 - Math.exp(-elapsed / 90));
+      // A critically damped spring keeps both speed and position continuous.
+      const decay = Math.exp(-elapsed / responseTime);
+      const slope = velocity + offset / responseTime;
+      position = target + (offset + slope * elapsed) * decay;
+      velocity = (velocity - slope * elapsed / responseTime) * decay;
+      previousTime = now;
       frame = requestAnimationFrame(animate);
     }
+    setCurrent(wrap(Math.round(position)));
     render();
   }
 
@@ -146,10 +159,34 @@
     render();
   }
 
-  function goTo(next) {
+  function follow(next, speed, time) {
     target = next;
-    setCurrent(wrap(next));
+    responseTime = time;
+    const distance = target - position;
+    const direction = Math.sign(distance);
+    // This range allows a coast into the target without overshooting it.
+    velocity = direction * Math.max(0, Math.min(direction * speed, Math.abs(distance) / time));
     scheduleFrame();
+  }
+
+  function clearWheel() {
+    if (wheelTimer === null) return;
+    clearTimeout(wheelTimer);
+    wheelTimer = null;
+  }
+
+  function goTo(next, speed = velocity) {
+    clearWheel();
+    follow(next, speed, settleTime);
+  }
+
+  function coastDestination(rest, projected, start) {
+    const destination = Math.round(projected);
+    const origin = Math.round(start);
+    const delta = rest - start;
+    return destination === origin && Math.abs(delta) >= 0.24
+      ? origin + Math.sign(delta)
+      : destination;
   }
 
   function step(direction) {
@@ -166,6 +203,9 @@
       x: event.clientX,
       y: event.clientY,
       position,
+      lastPosition: position,
+      lastTime: performance.now(),
+      velocity: 0,
       started: false,
     };
   });
@@ -175,28 +215,36 @@
     const dx = event.clientX - drag.x;
     if (!drag.started) {
       if (Math.abs(dx) < 8 || Math.abs(dx) <= Math.abs(event.clientY - drag.y)) return;
+      clearWheel();
+      drag.position = position;
+      drag.lastPosition = position;
       drag.started = true;
       stage.setPointerCapture(event.pointerId);
       stage.classList.add("is-dragging");
     }
     target = drag.position - dx / dragDistance;
+    const now = performance.now();
+    const elapsed = Math.max(now - drag.lastTime, 8);
+    const speed = (target - drag.lastPosition) / elapsed;
+    drag.velocity = 0.5 * drag.velocity + 0.5 * speed;
+    drag.lastPosition = target;
+    drag.lastTime = now;
     scheduleFrame();
   });
 
   function endDrag(event) {
     if (drag?.id !== event.pointerId) return;
-    if (drag.started) {
-      const movement = target - drag.position;
-      const start = Math.round(drag.position);
-      let desired = Math.round(target);
-      if (desired === start && Math.abs(movement) > 0.15) {
-        desired += Math.sign(movement);
-      }
-      suppressClick = true;
-      stage.classList.remove("is-dragging");
-      goTo(desired);
-    }
+    const released = drag;
     drag = null;
+    if (!released.started) return;
+
+    const speed = event.type === "pointerup" && performance.now() - released.lastTime < 85
+      ? Math.max(-0.008, Math.min(0.008, released.velocity))
+      : 0;
+    const destination = coastDestination(target, target + speed * coastTime, released.position);
+    suppressClick = true;
+    stage.classList.remove("is-dragging");
+    goTo(destination, speed);
   }
 
   window.addEventListener("pointerup", endDrag);
@@ -226,9 +274,19 @@
       : copy.scrollTop > 0)) return;
 
     event.preventDefault();
-    const now = performance.now();
-    if (now - lastWheelTime > 140) step(Math.sign(delta));
-    lastWheelTime = now;
+    const pixels = delta * (event.deltaMode === 1 ? 16 : event.deltaMode === 2 ? stage.clientWidth : 1);
+    const movement = Math.max(-0.9, Math.min(0.9, pixels / Math.min(dragDistance, 340)));
+    if (wheelTimer === null) {
+      wheelStart = position;
+      target = position;
+    }
+    clearWheel();
+    follow(target + movement, velocity, wheelFollowTime);
+    wheelTimer = setTimeout(() => {
+      wheelTimer = null;
+      const carry = Math.max(-0.4, Math.min(0.4, velocity * 95));
+      goTo(coastDestination(target, target + carry, wheelStart));
+    }, 105);
   }, { passive: false });
 
   carousel.addEventListener("keydown", (event) => {
