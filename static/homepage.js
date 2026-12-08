@@ -49,7 +49,7 @@
       const scrollTop = copy.scrollTop;
       slices.forEach(({ face }) => { face.scrollTop = scrollTop; });
     }, { passive: true });
-    return { outline, slices, focus: i === 0 ? 1 : 0 };
+    return { outline, slices, focus: i === 0 ? 1 : 0, emphasis: i === 0 ? 1 : 0 };
   });
 
   let position = 0;
@@ -60,6 +60,7 @@
   let frame = 0;
   let previousTime = 0;
   let cardWidth = 0;
+  let pitch = 0;
   let cardHeight = 0;
   let centerX = 0;
   let centerY = 0;
@@ -98,11 +99,12 @@
     cards.forEach((card, i) => {
       const slot = wrap(i - position + count / 2) - count / 2;
       const distance = Math.abs(slot);
-      const visible = distance < centerX / (cardWidth * faceScale) + 0.55;
+      const visible = distance < (centerX + cardWidth * faceScale / 2 + 8) / pitch;
       card.style.visibility = visible ? "visible" : "hidden";
       if (!visible) return;
 
-      const { focus, outline, slices } = surfaces[i];
+      const { focus, emphasis, outline, slices } = surfaces[i];
+      const ink = 0.25 + 0.75 * emphasis;
       const bend = fullBend * ease(Math.min(1, distance)) * (1 - focus);
       const live = 1 - ease(Math.min(1, bend / 0.016));
 
@@ -110,12 +112,13 @@
         const fraction = across / cardWidth;
         const u = fraction - 0.5;
         const half = curvature / 2;
-        // Fix both ends of each curved face to its slot boundaries so every
-        // neighboring edge shares the same x coordinate and height.
         const offset = half ? Math.sin(u * curvature) / (2 * Math.sin(half)) : u;
-        const bulge = Math.sin(Math.PI * fraction) ** 2 * curvature * 0.09;
-        const w = 1 / (faceScale * (1 + bulge));
-        return { x: (slot + offset) * cardWidth * faceScale * w, w };
+        const x = slot * pitch + offset * cardWidth * faceScale;
+        // Project the row onto one shallow drum profile.
+        const edge = Math.min(1.25, Math.abs(x / centerX));
+        const depth = curvature / fullBend * 0.135 * edge ** 2;
+        const w = 1 / (faceScale * (1 + depth));
+        return { x: x * w, w };
       }
 
       card.style.zIndex = String(Math.max(0, Math.round(100 - distance * 10)));
@@ -128,13 +131,13 @@
       outline.setAttribute("d", `M${top.join(" L")} L${bottom.join(" L")} Z`);
 
       const copy = copies[i];
-      copy.style.opacity = String(live);
+      copy.style.opacity = String(live * ink);
       copy.style.pointerEvents = live > 0.98 && i === selected ? "auto" : "none";
       copy.style.transform = projectStrip(sample(0, 0), sample(cardWidth, 0), cardWidth);
 
       let left = sample(0, bend);
       slices.forEach(({ slice }, j) => {
-        slice.style.opacity = String(1 - live);
+        slice.style.opacity = String((1 - live) * ink);
         if (live === 1) return;
         const right = sample((j + 1) * stripWidth, bend);
         slice.style.transform = projectStrip(left, right, stripWidth);
@@ -172,6 +175,13 @@
         surface.focus += change * (1 - Math.exp(-elapsed / 100));
         focusMoving = true;
       }
+      const emphasis = i === selected ? 1 : 0;
+      if (Math.abs(emphasis - surface.emphasis) < 0.002 || reducedMotion.matches) {
+        surface.emphasis = emphasis;
+      } else {
+        surface.emphasis += (emphasis - surface.emphasis) * (1 - Math.exp(-elapsed / 85));
+        focusMoving = true;
+      }
     });
 
     const moving = !drag?.started && !reducedMotion.matches && !still;
@@ -190,9 +200,10 @@
     if (!stageWidth || !stageHeight) return;
 
     const narrow = stageWidth < 640;
-    const width = Math.min(narrow ? stageWidth * 1.13 : stageWidth * 0.67, 780);
-    const height = Math.min(width * 1.18, stageHeight * 1.14);
+    const width = Math.min(narrow ? stageWidth * 1.13 : stageWidth * 0.44, 780);
+    const height = Math.min(width * 1.85, stageHeight * 1.04);
     cardWidth = width;
+    pitch = width * faceScale + Math.max(9, Math.min(22, stageWidth * 0.015));
     cardHeight = height;
     centerX = stageWidth / 2;
     centerY = stageHeight / 2;
