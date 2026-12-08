@@ -1,30 +1,15 @@
 /* Loaded only for the root index.md page. */
 body.lp-body {
-  --lp-bg: #081522;
-  --lp-text: #fff2df;
-  --lp-text-muted: #d9cdbd;
-  --lp-accent: #ffd09b;
-  --lp-border: #ffffff36;
-  --lp-code-bg: #192a3e;
-  --lp-nav-surface: #101c2d;
   --lp-font-base: 0.875rem;
   --lp-font-sm: 0.75rem;
   --lp-font-lg: 1rem;
   --lp-font-xl: 1.1rem;
   --lp-font-2xl: 1.3rem;
   --lp-font-3xl: clamp(1.45rem, 2.5vw, 1.85rem);
-  background: radial-gradient(circle, #a9bdd439 1px, transparent 1.25px) 0 0 / 20px 20px var(--lp-bg);
-  color: var(--lp-text);
-  color-scheme: dark;
   min-height: 100vh;
   min-height: 100svh;
   display: flex;
   flex-direction: column;
-}
-
-.lp-nav[data-nav-style="sticky"] {
-  background: #101c2dd9;
-  border-color: var(--lp-border);
 }
 
 .lp-main {
