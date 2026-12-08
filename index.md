@@ -3,10 +3,13 @@ title: "Hello, I'm Aniruddha."
 description: "My personal corner of the internet — a home for writing, projects, and ideas."
 ---
 
-<div class="home-story">
+<section class="arc-carousel" aria-label="Homepage cards">
+<div class="arc-wave-stage">
+<div class="arc-wave-scene">
+<div class="arc-wave-drum">
 
-<section class="story-row">
-<div class="story-copy">
+<article class="arc-card">
+<div class="arc-card-copy">
 
 Hello! My name is Aniruddha. I'm currently a high schooler, and this is my little corner of the internet; a space for the things I'm learning, the things I'm building, and the questions I'm still figuring out.
 
@@ -20,42 +23,34 @@ Hello! My name is Aniruddha. I'm currently a high schooler, and this is my littl
 [Contact me](mailto:aniruddha.pisolkar@gmail.com)
 
 </div>
-<div class="story-visual">
-<div class="story-placeholder">Image placeholder</div>
-</div>
-</section>
+</article>
 
-<section class="story-row">
-<div class="story-copy">
+<article class="arc-card">
+<div class="arc-card-copy">
 
 ## What I'm focusing on right now
 
 During winter break, I'm planning to self study both AP Physics C courses (Mechanics and Electromagnetism), along with MIT's Linear Algebra course, 18.06. I'm documenting my whole process on here.
 
 </div>
-<div class="story-visual">
-<div class="story-placeholder">Image placeholder</div>
-</div>
-</section>
+</article>
 
-<section class="story-row">
-<div class="story-copy">
+<article class="arc-card">
+<div class="arc-card-copy">
 
 ## Things I'm building
 
 Right now, I'm focusing on building the following.
+
 - [Workspace](https://github.com/aniruddhapisolkar/Workspace): a note taking app, no AI features by default :)
 - [Ensuite](https://github.com/aniruddhapisolkar/Ensuite): all-in-one productivity app, stripped to nothing but the essentials
 - [Catlas](https://github.com/aniruddhapisolkar/Catlas): a simple interactive atlas of the world
 
 </div>
-<div class="story-visual">
-<div class="story-placeholder">Image placeholder</div>
-</div>
-</section>
+</article>
 
-<section class="story-row">
-<div class="story-copy">
+<article class="arc-card">
+<div class="arc-card-copy">
 
 ## Ideas I'm exploring
 
@@ -63,25 +58,35 @@ Right now, I'm focusing on building the following.
 - Compressing AI model intelligence
 
 </div>
-<div class="story-visual">
-<div class="story-placeholder">Image placeholder</div>
-</div>
-</section>
+</article>
 
-<section class="story-row">
-<div class="story-copy">
+<article class="arc-card">
+<div class="arc-card-copy">
 
 ## Outside the screen
 
 When I feel like [touching grass](https://touchgrass.com/), I usually do one of 3 things:
+
 - sprint
 - play violin
 - rock climb
 
 </div>
-<div class="story-visual">
-<div class="story-placeholder">Image placeholder</div>
-</div>
-</section>
+</article>
+
+<article class="arc-card arc-card--empty"><div class="arc-card-copy"></div></article>
+
+<article class="arc-card arc-card--empty"><div class="arc-card-copy"></div></article>
+
+<article class="arc-card arc-card--empty"><div class="arc-card-copy"></div></article>
 
 </div>
+</div>
+</div>
+
+<div class="arc-controls" hidden>
+<button type="button" class="arc-previous" aria-label="Previous card">←</button>
+<span class="arc-position" aria-live="polite" aria-atomic="true"></span>
+<button type="button" class="arc-next" aria-label="Next card">→</button>
+</div>
+</section>

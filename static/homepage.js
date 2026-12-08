@@ -1,138 +1,197 @@
 (() => {
-  const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
-  const story = document.querySelector(".home-story");
-  if (!story || motion.matches || !window.CSS?.highlights || !window.Highlight) return;
+  "use strict";
 
-  const pending = new Highlight();
-  const title = document.querySelector(".lp-header .lp-title");
-  const segmenter = window.Intl?.Segmenter ? new Intl.Segmenter() : null;
+  const carousel = document.querySelector(".arc-carousel");
+  if (!carousel) return;
 
-  // The ranges hide unread text in place so Markdown formatting and wrapping
-  // stay intact, including inline links and emphasis.
-  function textRuns(element) {
-    const walker = document.createTreeWalker(element, NodeFilter.SHOW_TEXT);
-    const runs = [];
-    while (walker.nextNode()) {
-      const node = walker.currentNode;
-      const parent = node.parentElement;
-      if (!node.data.trim() || parent.closest(".lp-heading-anchor")) continue;
-      const characters = segmenter
-        ? Array.from(segmenter.segment(node.data), ({ segment }) => segment)
-        : Array.from(node.data);
-      const range = new Range();
-      range.selectNodeContents(node);
-      pending.add(range);
-      const decorations = [parent.closest("li"), parent.closest("a")].filter(Boolean);
-      decorations.forEach((element) => element.classList.add("story-text-pending"));
-      runs.push({
-        node,
-        range,
-        characters,
-        decorations,
-        heading: Boolean(parent.closest("h1, h2, h3, h4, h5, h6")),
-      });
-    }
-    return runs;
-  }
+  const stage = carousel.querySelector(".arc-wave-stage");
+  const drum = carousel.querySelector(".arc-wave-drum");
+  const cards = [...drum.querySelectorAll(".arc-card")];
+  const copies = cards.map((card) => card.querySelector(".arc-card-copy"));
+  const controls = carousel.querySelector(".arc-controls");
+  const status = carousel.querySelector(".arc-position");
+  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+  const count = cards.length;
+  const angleStep = 360 / count;
 
-  const sections = [...story.querySelectorAll(".story-row")].map((row, index) => {
-    const copy = row.querySelector(".story-copy");
-    const runs = index === 0 && title ? [...textRuns(title), ...textRuns(copy)] : textRuns(copy);
-    return { row, copy, runs, done: false };
-  });
-  if (!sections.length) return;
-
-  let active = null;
-  let timer = 0;
+  let position = 0;
+  let target = 0;
+  let selected = -1;
   let frame = 0;
+  let previousTime = 0;
+  let depth = 0;
+  let dragDistance = 0;
+  let drag = null;
+  let suppressClick = false;
+  let lastWheelTime = -Infinity;
 
-  function finish(section) {
-    if (section.done) return;
-    if (active === section) {
-      window.clearTimeout(timer);
-      active = null;
+  const wrap = (index) => ((index % count) + count) % count;
+
+  function setCurrent(index) {
+    if (index === selected) return;
+    if (cards[selected]?.contains(document.activeElement)) stage.focus({ preventScroll: true });
+    selected = index;
+    cards.forEach((card, i) => {
+      const current = i === index;
+      card.classList.toggle("is-current", current);
+      card.setAttribute("aria-hidden", String(!current));
+      copies[i].inert = !current;
+      copies[i].tabIndex = current && !card.classList.contains("arc-card--empty") ? 0 : -1;
+    });
+    status.textContent = `${index + 1} / ${count}`;
+  }
+
+  function render() {
+    drum.style.transform = `translateZ(${depth}px) rotateY(${position * angleStep}deg)`;
+    cards.forEach((card, i) => {
+      const relativeAngle = Math.abs(wrap(i - position + count / 2) - count / 2) * angleStep;
+      card.style.visibility = relativeAngle < 64 ? "visible" : "hidden";
+      card.style.opacity = String(Math.max(0, Math.min(1, (64 - relativeAngle) / 12)));
+    });
+  }
+
+  function animate(now) {
+    const elapsed = previousTime ? Math.min(now - previousTime, 48) : 16;
+    previousTime = now;
+    const remaining = target - position;
+    if (reducedMotion.matches || Math.abs(remaining) < 0.002) {
+      position = target;
+      frame = 0;
+      previousTime = 0;
+    } else {
+      position += remaining * (1 - Math.exp(-elapsed / 90));
+      frame = requestAnimationFrame(animate);
     }
-    for (const { range, decorations } of section.runs) {
-      pending.delete(range);
-      decorations.forEach((element) => element.classList.remove("story-text-pending"));
-    }
-    section.row.classList.add("story-row--revealed");
-    section.done = true;
+    render();
   }
 
-  function reveal(section) {
-    if (active === section) return;
-    if (active) finish(active);
-    if (section.done) return;
-    active = section;
-
-    let runIndex = 0;
-    let characterIndex = 0;
-    let offset = 0;
-
-    function typeNext() {
-      const run = section.runs[runIndex];
-      if (!run) {
-        finish(section);
-        return;
-      }
-
-      if (!run.heading) section.row.classList.add("story-row--revealed");
-      if (characterIndex === 0) {
-        run.decorations.forEach((element) => element.classList.remove("story-text-pending"));
-      }
-      const character = run.characters[characterIndex++];
-      offset += character.length;
-      run.range.setStart(run.node, offset);
-
-      if (characterIndex === run.characters.length) {
-        pending.delete(run.range);
-        runIndex++;
-        characterIndex = 0;
-        offset = 0;
-      }
-
-      const delay = run.heading ? 46 : 33;
-      const pause = /[.!?]/u.test(character) ? 100 : /[,;:]/u.test(character) ? 45 : 0;
-      timer = window.setTimeout(typeNext, delay + pause);
-    }
-
-    typeNext();
+  function scheduleFrame() {
+    if (!frame) frame = requestAnimationFrame(animate);
   }
 
-  function revealAtScrollPosition() {
-    frame = 0;
-    const trigger = Math.min(window.innerHeight * 0.55, 420);
-    const atBottom = window.scrollY > 0 &&
-      window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;
-    const section = atBottom ? sections.at(-1) : sections.findLast(
-      ({ copy }) => copy.getBoundingClientRect().top <= trigger
-    );
-    reveal(section ?? sections[0]);
+  function layout() {
+    const stageWidth = stage.clientWidth;
+    const stageHeight = stage.clientHeight;
+    if (!stageWidth || !stageHeight) return;
+
+    const narrow = stageWidth < 640;
+    const width = Math.min(narrow ? stageWidth * 1.13 : stageWidth * 0.67, 780);
+    const height = Math.min(width * 1.18, stageHeight * 1.14);
+    const gap = Math.max(18, width * 0.075);
+    const radius = (width + gap) / (2 * Math.tan(Math.PI / count));
+    depth = radius * 0.56;
+    dragDistance = Math.min(width * 0.58, stageWidth * 0.62);
+
+    stage.style.setProperty("--arc-width", `${width}px`);
+    stage.style.setProperty("--arc-height", `${height}px`);
+    stage.style.setProperty("--arc-perspective", `${radius * 1.32}px`);
+    cards.forEach((card, i) => {
+      card.style.transform = `translate3d(-50%, -50%, 0) rotateY(${-i * angleStep}deg) translateZ(${-radius}px)`;
+    });
+    render();
   }
 
-  function onScroll() {
-    if (!frame) frame = window.requestAnimationFrame(revealAtScrollPosition);
+  function goTo(next) {
+    target = next;
+    setCurrent(wrap(next));
+    scheduleFrame();
   }
 
-  CSS.highlights.set("home-story-pending", pending);
-  story.classList.add("home-story--animated");
-  sections.forEach((section) => {
-    section.copy.addEventListener("focusin", () => finish(section), { once: true });
+  function step(direction) {
+    goTo(Math.round(target) + direction);
+  }
+
+  stage.addEventListener("pointerdown", (event) => {
+    if (event.button !== 0 || !event.isPrimary) return;
+    suppressClick = false;
+    if (event.target.closest("a, button, input, select, textarea") ||
+        (event.pointerType === "mouse" && event.target.closest("pre"))) return;
+    drag = {
+      id: event.pointerId,
+      x: event.clientX,
+      y: event.clientY,
+      position,
+      started: false,
+    };
   });
-  window.addEventListener("scroll", onScroll, { passive: true });
-  if (window.scrollY === 0) {
-    reveal(sections[0]);
-  } else {
-    revealAtScrollPosition();
+
+  stage.addEventListener("pointermove", (event) => {
+    if (drag?.id !== event.pointerId) return;
+    const dx = event.clientX - drag.x;
+    if (!drag.started) {
+      if (Math.abs(dx) < 8 || Math.abs(dx) <= Math.abs(event.clientY - drag.y)) return;
+      drag.started = true;
+      stage.setPointerCapture(event.pointerId);
+      stage.classList.add("is-dragging");
+    }
+    target = drag.position - dx / dragDistance;
+    scheduleFrame();
+  });
+
+  function endDrag(event) {
+    if (drag?.id !== event.pointerId) return;
+    if (drag.started) {
+      const movement = target - drag.position;
+      const start = Math.round(drag.position);
+      let desired = Math.round(target);
+      if (desired === start && Math.abs(movement) > 0.15) {
+        desired += Math.sign(movement);
+      }
+      suppressClick = true;
+      stage.classList.remove("is-dragging");
+      goTo(desired);
+    }
+    drag = null;
   }
 
-  motion.addEventListener("change", () => {
-    if (!motion.matches) return;
-    window.removeEventListener("scroll", onScroll);
-    window.cancelAnimationFrame(frame);
-    sections.forEach(finish);
-    story.classList.remove("home-story--animated");
-    CSS.highlights.delete("home-story-pending");
+  window.addEventListener("pointerup", endDrag);
+  window.addEventListener("pointercancel", endDrag);
+
+  stage.addEventListener("click", (event) => {
+    if (suppressClick) {
+      event.preventDefault();
+      suppressClick = false;
+      return;
+    }
+    const index = cards.indexOf(event.target.closest(".arc-card"));
+    if (index < 0 || index === selected) return;
+    const current = Math.round(position);
+    const distance = wrap(index - current + count / 2) - count / 2;
+    goTo(current + distance);
   });
+
+  stage.addEventListener("wheel", (event) => {
+    if (event.ctrlKey || drag?.started) return;
+    const vertical = Math.abs(event.deltaY) > Math.abs(event.deltaX);
+    const delta = vertical ? event.deltaY : event.deltaX;
+    if (!delta) return;
+    const copy = event.target.closest(".is-current .arc-card-copy");
+    if (vertical && copy && (delta > 0
+      ? copy.scrollTop + copy.clientHeight < copy.scrollHeight - 1
+      : copy.scrollTop > 0)) return;
+
+    event.preventDefault();
+    const now = performance.now();
+    if (now - lastWheelTime > 140) step(Math.sign(delta));
+    lastWheelTime = now;
+  }, { passive: false });
+
+  carousel.addEventListener("keydown", (event) => {
+    if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+    if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
+      event.preventDefault();
+      step(event.key === "ArrowRight" ? 1 : -1);
+    }
+  });
+
+  controls.querySelector(".arc-previous").addEventListener("click", () => step(-1));
+  controls.querySelector(".arc-next").addEventListener("click", () => step(1));
+
+  stage.tabIndex = 0;
+  stage.setAttribute("aria-label", "Drag or use the left and right arrow keys to browse cards");
+  carousel.classList.add("is-ready");
+  controls.hidden = false;
+  setCurrent(0);
+  layout();
+  new ResizeObserver(layout).observe(stage);
 })();
