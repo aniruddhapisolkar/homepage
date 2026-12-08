@@ -84,9 +84,4 @@ When I feel like [touching grass](https://touchgrass.com/), I usually do one of 
 </div>
 </div>
 
-<div class="arc-controls" hidden>
-<button type="button" class="arc-previous" aria-label="Previous card">←</button>
-<span class="arc-position" aria-live="polite" aria-atomic="true"></span>
-<button type="button" class="arc-next" aria-label="Next card">→</button>
-</div>
 </section>

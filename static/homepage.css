@@ -92,7 +92,7 @@ body.lp-body:has(.arc-carousel) {
 
 .arc-carousel.is-ready .arc-wave-stage {
   position: relative;
-  height: max(24rem, calc(100svh - 7.5rem));
+  height: max(24rem, calc(100svh - 4rem));
   overflow: hidden;
   cursor: grab;
   touch-action: pan-y pinch-zoom;
@@ -161,36 +161,4 @@ body.lp-body:has(.arc-carousel) {
   overflow: auto;
   scrollbar-width: thin;
   overscroll-behavior-y: contain;
-}
-
-.arc-controls:not([hidden]) {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.8rem;
-  padding: 0 1rem 0.75rem;
-  color: var(--lp-text-muted);
-}
-
-.arc-controls button {
-  display: grid;
-  width: 2.75rem;
-  height: 2.75rem;
-  place-items: center;
-  border: 1px solid var(--lp-border);
-  border-radius: 50%;
-  background: var(--arc-surface);
-  color: var(--lp-text);
-  font: inherit;
-  cursor: pointer;
-}
-
-.arc-controls button:hover {
-  border-color: var(--lp-text-muted);
-}
-
-.arc-position {
-  min-width: 3.6em;
-  text-align: center;
-  font-variant-numeric: tabular-nums;
 }

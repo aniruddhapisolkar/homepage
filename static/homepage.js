@@ -8,18 +8,21 @@
   const drum = carousel.querySelector(".arc-wave-drum");
   const cards = [...drum.querySelectorAll(".arc-card")];
   const copies = cards.map((card) => card.querySelector(".arc-card-copy"));
-  const controls = carousel.querySelector(".arc-controls");
-  const status = carousel.querySelector(".arc-position");
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
   const count = cards.length;
   const angleStep = 360 / count;
+  const degreesToRadians = Math.PI / 180;
+  const visibleAngle = 64;
+  const edgeDrop = 1 - Math.cos(visibleAngle * degreesToRadians);
 
   let position = 0;
   let target = 0;
   let selected = -1;
   let frame = 0;
   let previousTime = 0;
+  let radius = 0;
   let depth = 0;
+  let arcDrop = 0;
   let dragDistance = 0;
   let drag = null;
   let suppressClick = false;
@@ -38,15 +41,24 @@
       copies[i].inert = !current;
       copies[i].tabIndex = current && !card.classList.contains("arc-card--empty") ? 0 : -1;
     });
-    status.textContent = `${index + 1} / ${count}`;
   }
 
   function render() {
-    drum.style.transform = `translateZ(${depth}px) rotateY(${position * angleStep}deg)`;
     cards.forEach((card, i) => {
-      const relativeAngle = Math.abs(wrap(i - position + count / 2) - count / 2) * angleStep;
-      card.style.visibility = relativeAngle < 64 ? "visible" : "hidden";
-      card.style.opacity = String(Math.max(0, Math.min(1, (64 - relativeAngle) / 12)));
+      const angle = (wrap(i - position + count / 2) - count / 2) * angleStep;
+      const distance = Math.abs(angle);
+      const visible = distance < visibleAngle;
+      card.style.visibility = visible ? "visible" : "hidden";
+      if (!visible) return;
+
+      // The same arc takes a card from either lower edge up to the center.
+      const radians = angle * degreesToRadians;
+      const cosine = Math.cos(radians);
+      const x = radius * Math.sin(radians);
+      const y = arcDrop * (1 - cosine) / edgeDrop;
+      const z = depth - radius * cosine;
+      card.style.transform = `translate3d(${x}px, ${y}px, ${z}px) translate(-50%, -50%) rotateY(${-angle}deg)`;
+      card.style.opacity = String(Math.min(1, (visibleAngle - distance) / 12));
     });
   }
 
@@ -78,16 +90,14 @@
     const width = Math.min(narrow ? stageWidth * 1.13 : stageWidth * 0.67, 780);
     const height = Math.min(width * 1.18, stageHeight * 1.14);
     const gap = Math.max(18, width * 0.075);
-    const radius = (width + gap) / (2 * Math.tan(Math.PI / count));
+    radius = (width + gap) / (2 * Math.tan(Math.PI / count));
     depth = radius * 0.56;
+    arcDrop = Math.min(stageHeight * 0.27, width * 0.26, 190);
     dragDistance = Math.min(width * 0.58, stageWidth * 0.62);
 
     stage.style.setProperty("--arc-width", `${width}px`);
     stage.style.setProperty("--arc-height", `${height}px`);
     stage.style.setProperty("--arc-perspective", `${radius * 1.32}px`);
-    cards.forEach((card, i) => {
-      card.style.transform = `translate3d(-50%, -50%, 0) rotateY(${-i * angleStep}deg) translateZ(${-radius}px)`;
-    });
     render();
   }
 
@@ -184,13 +194,9 @@
     }
   });
 
-  controls.querySelector(".arc-previous").addEventListener("click", () => step(-1));
-  controls.querySelector(".arc-next").addEventListener("click", () => step(1));
-
   stage.tabIndex = 0;
   stage.setAttribute("aria-label", "Drag or use the left and right arrow keys to browse cards");
   carousel.classList.add("is-ready");
-  controls.hidden = false;
   setCurrent(0);
   layout();
   new ResizeObserver(layout).observe(stage);
