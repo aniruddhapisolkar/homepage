@@ -31,7 +31,23 @@ DATE_METADATA = re.compile(
     r'<span class="lp-date-info">.*?</span>|<time class="lp-index-date"[^>]*>.*?</time>',
     re.DOTALL,
 )
-HOME_STYLESHEET = '<link rel="stylesheet" href="static/homepage.css">'
+HOME_HEAD = '''<link rel="stylesheet" href="static/homepage.css">
+  <script type="module" src="static/night-scene/scene.js"></script>'''
+HOME_SCENE = '''<div class="night-scene" aria-hidden="true">
+    <img class="night-scene__poster" src="static/night-scene/lakeside.webp"
+         srcset="static/night-scene/lakeside-1120.webp 1120w, static/night-scene/lakeside.webp 1672w"
+         sizes="(max-width: 768px) and (orientation: portrait) 140svh, (min-aspect-ratio: 16/9) 100vw, 178svh"
+         width="1672" height="941" alt="" fetchpriority="high">
+    <canvas class="night-scene__canvas"></canvas>
+  </div>'''
+HOME_ASSETS = (
+    "homepage.css",
+    "night-scene/lakeside.webp",
+    "night-scene/lakeside-1120.webp",
+    "night-scene/scene.js",
+    "night-scene/renderer.js",
+    "night-scene/shaders.js",
+)
 COOKBOOK_STYLESHEET = "static/cookbook.css"
 
 
@@ -51,10 +67,13 @@ def customize():
             updated = re.sub(r'<span class="lp-reading-time">.*?</span>', "", updated, flags=re.DOTALL)
             if "</head>" not in updated:
                 raise RuntimeError("Expected a head element in the homepage.")
-            for asset in ("homepage.css", "wallpaper.gif", "wallpaper.png"):
+            for asset in HOME_ASSETS:
                 if not (ROOT / "static" / asset).is_file():
                     raise RuntimeError(f"Missing homepage asset: {asset}")
-            updated = updated.replace("</head>", f"  {HOME_STYLESHEET}\n</head>", 1)
+            updated = updated.replace("</head>", f"  {HOME_HEAD}\n</head>", 1)
+            updated, scene_count = re.subn(r"<body\b[^>]*>", lambda match: f"{match[0]}\n  {HOME_SCENE}", updated, count=1)
+            if not scene_count:
+                raise RuntimeError("Expected a body element in the homepage.")
 
         if relative.parts and relative.parts[0] == "cookbook":
             page_kind = "cookbook-index" if len(relative.parts) == 2 else "cookbook-article"
