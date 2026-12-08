@@ -129,6 +129,14 @@ body.lp-body {
     text-shadow: none;
   }
 
+  .story-copy li.story-text-pending::marker {
+    color: transparent;
+  }
+
+  .story-copy a.story-text-pending {
+    text-decoration-color: transparent;
+  }
+
   .home-story--animated .story-visual {
     transition: opacity 800ms ease;
   }
