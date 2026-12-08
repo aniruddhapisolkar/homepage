@@ -21,7 +21,6 @@
   const cornerRadius = 20;
   const svgNS = "http://www.w3.org/2000/svg";
   const surfaces = copies.map((copy, i) => {
-    const stripWidth = 100 / sliceCount;
     const fragment = document.createDocumentFragment();
     const shell = document.createElementNS(svgNS, "svg");
     const outline = document.createElementNS(svgNS, "path");
@@ -37,7 +36,7 @@
       const slice = document.createElement("div");
       slice.className = "arc-card-slice";
       slice.setAttribute("aria-hidden", "true");
-      slice.style.setProperty("--slice-width", `${stripWidth}%`);
+      slice.style.setProperty("--slice-width", String(1 / sliceCount));
       const face = copy.cloneNode(true);
       face.inert = true;
       face.removeAttribute("id");

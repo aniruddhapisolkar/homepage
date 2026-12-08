@@ -143,6 +143,7 @@ body.lp-body:has(.arc-carousel) {
 
 .arc-card-shell {
   position: absolute;
+  z-index: 0;
   inset: 0;
   width: 100%;
   height: 100%;
@@ -169,8 +170,13 @@ body.lp-body:has(.arc-carousel) {
   transform-origin: 0 0;
 }
 
+.arc-carousel.is-ready .arc-card > .arc-card-copy {
+  z-index: 2;
+}
+
 .arc-card-slice {
   position: absolute;
+  z-index: 1;
   top: 0;
   left: 0;
   width: calc(var(--arc-width) * var(--slice-width) + 0.6px);
