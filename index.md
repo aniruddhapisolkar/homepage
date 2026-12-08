@@ -11,7 +11,7 @@ description: "My personal corner of the internet — a home for writing, project
 <article class="arc-card">
 <div class="arc-card-copy">
 
-Hello! My name is Aniruddha. I'm currently a high schooler, and this is my little corner of the internet; a space for the things I'm learning, the things I'm building, and the questions I'm still figuring out.
+**Hello!** My name is Aniruddha. I'm currently a high schooler, and this is my little corner of the internet; a space for the things I'm learning, the things I'm building, and the questions I'm still figuring out.
 
 ## Make yourself at home
 
@@ -22,11 +22,7 @@ Hello! My name is Aniruddha. I'm currently a high schooler, and this is my littl
 [Contact me](mailto:aniruddha.pisolkar@gmail.com)
 
 </div>
-<div class="arc-card-supplement">
-
-*Placeholder note in Markdown:* currently tinkering on this site — browse the [blog](blog/), [cookbook](cookbook/), or [portfolio](portfolio/) whenever you like.
-
-</div>
+<div class="arc-card-supplement"></div>
 </article>
 
 <article class="arc-card">
@@ -39,7 +35,7 @@ During winter break, I'm planning to self study both AP Physics C courses (Mecha
 </div>
 <div class="arc-card-supplement">
 
-*Placeholder note in Markdown:* follow along with [Mechanics](portfolio/ap-physics-c-mechanics/) and [E&M](portfolio/ap-physics-c-em/) study notes as new units go up.
+Follow along with [Mechanics](portfolio/ap-physics-c-mechanics/) and [E&M](portfolio/ap-physics-c-em/) if you'd like.
 
 </div>
 </article>
@@ -58,8 +54,6 @@ Right now, I'm focusing on building the following.
 </div>
 <div class="arc-card-supplement">
 
-*Placeholder note in Markdown:* drop a short build update, link, or screenshot (`![alt](...)`) attached to this card here.
-
 </div>
 </article>
 
@@ -71,12 +65,10 @@ Right now, I'm focusing on building the following.
 - Accelerating human learning
 - Compressing AI model intelligence
 
-</div>
-<div class="arc-card-supplement">
-
-*Placeholder note in Markdown:* related essays and reading notes will live right under this card.
+Check out the [blog](https://aniruddhapisolkar.github.io/homepage/blog/) for more info on this.
 
 </div>
+<div class="arc-card-supplement"></div>
 </article>
 
 <article class="arc-card">
@@ -91,11 +83,7 @@ When I feel like [touching grass](https://touchgrass.com/), I usually do one of 
 - rock climb
 
 </div>
-<div class="arc-card-supplement">
-
-*Placeholder note in Markdown:* room for a quick caption, favorite piece, or photo outside the screen.
-
-</div>
+<div class="arc-card-supplement"></div>
 </article>
 
 <article class="arc-card arc-card--empty"><div class="arc-card-copy"></div></article>
