@@ -40,9 +40,10 @@ body.lp-body {
   height: 100%;
 }
 
-.night-scene__poster {
+.night-scene > * {
   object-fit: cover;
   object-position: var(--scene-x) var(--scene-y);
+  image-rendering: pixelated;
 }
 
 .night-scene__canvas {

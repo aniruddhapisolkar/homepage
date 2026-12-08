@@ -34,16 +34,13 @@ DATE_METADATA = re.compile(
 HOME_HEAD = '''<link rel="stylesheet" href="static/homepage.css">
   <script type="module" src="static/night-scene/scene.js"></script>'''
 HOME_SCENE = '''<div class="night-scene" aria-hidden="true">
-    <img class="night-scene__poster" src="static/night-scene/lakeside.webp"
-         srcset="static/night-scene/lakeside-1120.webp 1120w, static/night-scene/lakeside.webp 1672w"
-         sizes="(max-width: 768px) and (orientation: portrait) 140svh, (min-aspect-ratio: 16/9) 100vw, 178svh"
-         width="1672" height="941" alt="" fetchpriority="high">
-    <canvas class="night-scene__canvas"></canvas>
+    <img class="night-scene__poster" src="static/night-scene/lakeside-sprite.webp"
+         width="640" height="360" alt="" fetchpriority="high">
+    <canvas class="night-scene__canvas" width="640" height="360"></canvas>
   </div>'''
 HOME_ASSETS = (
     "homepage.css",
-    "night-scene/lakeside.webp",
-    "night-scene/lakeside-1120.webp",
+    "night-scene/lakeside-sprite.webp",
     "night-scene/scene.js",
     "night-scene/renderer.js",
     "night-scene/shaders.js",
