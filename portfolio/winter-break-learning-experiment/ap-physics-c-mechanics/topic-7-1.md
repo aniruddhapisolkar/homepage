@@ -1,0 +1,58 @@
+---
+title: "7.1 Defining Simple Harmonic Motion"
+description: "Defining Simple Harmonic Motion in the AP Physics C: Mechanics guide."
+---
+
+[Guide contents](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/) · [Unit 7](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/unit-7/)
+
+**Simple harmonic motion** has acceleration proportional and opposite to displacement from equilibrium:
+
+$$
+a=-\omega^2x,
+$$
+
+with $\omega\gt0$. Newton's second law then requires
+
+$$
+F=-m\omega^2x=-kx,\qquad k=m\omega^2,
+$$
+
+so a linear restoring force is the dynamical condition.
+
+The solution is
+
+$$
+x=A\cos(\omega t+\varphi),
+$$
+
+with amplitude $A$, angular frequency $\omega$, and phase constant $\varphi$ fixed by initial conditions.
+
+Differentiating,
+
+$$
+v=-A\omega\sin(\omega t+\varphi),\qquad a=-A\omega^2\cos(\omega t+\varphi)=-\omega^2x.
+$$
+
+Velocity is zero at $x=\pm A$, and speed is greatest at equilibrium. Acceleration is zero at equilibrium; at the turning points its magnitude is greatest, and it points opposite the displacement.
+
+$A$ is maximum displacement; $\varphi$ shifts the motion in time without changing amplitude, frequency, or period.
+
+Period and frequency depend on $\omega$, not amplitude: for an ideal linear oscillator, large and small oscillations take the same time per cycle.
+
+SHM requires a stable equilibrium with an approximately linear restoring force. Near a smooth potential minimum, small oscillations are approximately SHM.
+
+A mass on an ideal spring is SHM for any amplitude within the linear range; a pendulum only for small angles.
+
+Periodic motion need not be simple harmonic: a large-angle pendulum is periodic but its acceleration is not proportional to displacement.
+
+Equilibrium is where net force is zero. In a vertical spring–mass system it is where spring force balances weight, not natural length; measuring from that point removes gravity from the equation.
+
+Energy alternates between kinetic and potential twice per cycle; undamped total energy is constant.
+
+$\omega=2\pi f=2\pi/T$.
+
+---
+
+Previous: [6.6 Motion of Orbiting Satellites](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/topic-6-6/)
+
+Next: [7.2 Frequency and Period of SHM](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/topic-7-2/)

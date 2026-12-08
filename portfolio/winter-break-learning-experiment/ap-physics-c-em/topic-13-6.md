@@ -1,0 +1,60 @@
+---
+title: "13.6 Circuits with Capacitors and Inductors (LC Circuits)"
+description: "Circuits with Capacitors and Inductors (LC Circuits) in the AP Physics C: Electricity and Magnetism guide."
+---
+
+[Guide contents](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-em/) · [Unit 13](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-em/unit-13/)
+
+An ideal **LC circuit** contains a charged capacitor and an inductor with no resistance. The charge obeys
+
+$$
+\frac{q}{C}+L\frac{dI}{dt}=0,\qquad I=\frac{dq}{dt},
+$$
+
+so
+
+$$
+\frac{d^2q}{dt^2}=-\frac{1}{LC}q.
+$$
+
+This is simple harmonic motion:
+
+$$
+q=Q_{\max}\cos(\omega t+\phi),\qquad \omega=\frac{1}{\sqrt{LC}},
+$$
+
+$$
+T=2\pi\sqrt{LC},\qquad f=\frac{1}{2\pi\sqrt{LC}}.
+$$
+
+$$
+I=-Q_{\max}\omega\sin(\omega t+\phi).
+$$
+
+$I=0$ at maximum charge, maximum at zero charge; they are a quarter-cycle apart.
+
+Energy oscillates:
+
+$$
+U=\frac{q^2}{2C}+\frac12LI^2=\frac{Q_{\max}^2}{2C}=\text{constant}.
+$$
+
+At maximum charge all energy is electric; at zero charge all is magnetic and the current is maximum, with
+
+$$
+I_{\max}=Q_{\max}\omega=\frac{Q_{\max}}{\sqrt{LC}},
+$$
+
+from $\frac12LI_{\max}^2=Q_{\max}^2/(2C)$.
+
+The analogue of a mass-spring system: $q\leftrightarrow x$, $I\leftrightarrow v$, $1/C\leftrightarrow k$, $L\leftrightarrow m$.
+
+Energy returns to the capacitor each half-cycle. Resistance damps the oscillation and lowers its frequency slightly; charge decays as $e^{-Rt/(2L)}\cos(\omega't+\phi)$ and eventually stops.
+
+![Charge and current versus time in an LC circuit, a quarter-cycle out of phase, with constant total energy](/homepage/static/images/physics-c/electromagnetism/13.6-lc-oscillation.svg)
+
+An ideal LC circuit oscillates indefinitely at a frequency independent of amplitude: initial charge and $C$ fix the energy; $L$ and $C$ fix the frequency.
+
+---
+
+Previous: [13.5 Circuits with Resistors and Inductors (LR Circuits)](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-em/topic-13-5/)

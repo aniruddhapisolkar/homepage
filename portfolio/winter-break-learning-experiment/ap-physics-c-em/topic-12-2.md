@@ -1,0 +1,58 @@
+---
+title: "12.2 Magnetism and Moving Charges"
+description: "Magnetism and Moving Charges in the AP Physics C: Electricity and Magnetism guide."
+---
+
+[Guide contents](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-em/) · [Unit 12](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-em/unit-12/)
+
+A moving point charge produces
+
+$$
+\mathbf{B}=\frac{\mu_0}{4\pi}\frac{q\mathbf{v}\times\hat r}{r^2},\qquad B=\frac{\mu_0}{4\pi}\frac{|q|v\sin\theta}{r^2},
+$$
+
+The field is perpendicular to both $\mathbf{v}$ and $\mathbf{r}$. At a fixed distance and speed, its magnitude is greatest when these vectors are perpendicular and zero when they are parallel or antiparallel.
+
+The **magnetic force** is
+
+$$
+\mathbf{F}=q\mathbf{v}\times\mathbf{B},\qquad F=|q|vB\sin\theta,
+$$
+
+perpendicular to both, given by the right-hand rule and reversed for negative charge.
+
+Since $\mathbf{F}\perp\mathbf{v}$, it does no work and changes only direction, not speed or kinetic energy.
+
+For perpendicular motion in a uniform field,
+
+$$
+|q|vB=\frac{mv^2}{r},\qquad r=\frac{mv}{|q|B},\qquad T=\frac{2\pi m}{|q|B}.
+$$
+
+The period is speed-independent. A velocity component along $\mathbf{B}$ is unchanged, giving a helix.
+
+With both fields,
+
+$$
+\mathbf{F}=q\mathbf{E}+q\mathbf{v}\times\mathbf{B};
+$$
+
+the forces are independent. A **velocity selector** uses perpendicular fields with $qE=qvB$, so
+
+$$
+v=\frac{E}{B}
+$$
+
+passes undeflected; other speeds deflect oppositely.
+
+The **Hall effect**: a magnetic field perpendicular to a current deflects carriers sideways, producing a transverse potential difference whose sign reveals the carrier sign.
+
+![A positive charge moving perpendicular to a uniform magnetic field, tracing a circular path with force toward the center](/homepage/static/images/physics-c/electromagnetism/12.2-circular-motion.svg)
+
+Right-hand rule: fingers along $\mathbf{v}$, curl toward $\mathbf{B}$, thumb gives $\mathbf{v}\times\mathbf{B}$; reverse for an electron. A stationary charge feels no magnetic force, and a magnetic field alone cannot change kinetic energy.
+
+---
+
+Previous: [12.1 Magnetic Fields](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-em/topic-12-1/)
+
+Next: [12.3 Magnetic Fields of Current-Carrying Wires](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-em/topic-12-3/)

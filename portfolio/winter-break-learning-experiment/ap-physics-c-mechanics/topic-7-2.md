@@ -1,0 +1,64 @@
+---
+title: "7.2 Frequency and Period of SHM"
+description: "Frequency and Period of SHM in the AP Physics C: Mechanics guide."
+---
+
+[Guide contents](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/) · [Unit 7](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/unit-7/)
+
+$$
+\omega=2\pi f=\frac{2\pi}{T},\qquad f=\frac1T.
+$$
+
+$\omega$ is in $\mathrm{rad/s}$, $f$ in hertz, $T$ in seconds.
+
+For a mass on an ideal spring,
+
+$$
+\omega=\sqrt{\frac{k}{m}},\qquad T=2\pi\sqrt{\frac{m}{k}}:
+$$
+
+A stiffer spring shortens the period and a larger mass lengthens it. Neither amplitude nor gravity affects this ideal spring period.
+
+A vertical spring–mass system has the same period as the horizontal one: gravity shifts equilibrium but not the restoring constant.
+
+For a simple pendulum of length $L$ at small amplitude,
+
+$$
+T=2\pi\sqrt{\frac{L}{g}},
+$$
+
+independent of mass and, to first order, amplitude.
+
+For a physical pendulum pivoted distance $d$ from its center of mass,
+
+$$
+T=2\pi\sqrt{\frac{I}{mgd}},
+$$
+
+with $I$ about the pivot; a point mass at $L$ gives $I=mL^2$ and the simple-pendulum result.
+
+For a torsional oscillator,
+
+$$
+T=2\pi\sqrt{\frac{I}{\kappa}},
+$$
+
+from restoring torque $-\kappa\theta$.
+
+Parallel springs add: $k_{\mathrm{eff}}=k_1+k_2$. Series springs combine reciprocally: $1/k_{\mathrm{eff}}=1/k_1+1/k_2$.
+
+From measured $T$ and $m$, $k=4\pi^2m/T^2$. From measured $T$ and $L$, $g=4\pi^2L/T^2$.
+
+For small oscillations about any stable equilibrium,
+
+$$
+k_{\mathrm{eff}}=\left.\frac{d^2U}{dx^2}\right|_{x=0},\qquad T=2\pi\sqrt{\frac{m}{k_{\mathrm{eff}}}}.
+$$
+
+The formulas assume massless springs, small angles, no damping, and a fixed support; damping lengthens the period slightly, and large amplitudes make pendulum period amplitude-dependent.
+
+---
+
+Previous: [7.1 Defining Simple Harmonic Motion](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/topic-7-1/)
+
+Next: [7.3 Representing and Analyzing SHM](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/topic-7-3/)

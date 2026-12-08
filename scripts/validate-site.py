@@ -50,13 +50,31 @@ def main():
         raise ValueError("Graph artifacts are still published")
 
     portfolio = Page(SITE / "portfolio" / "index.html")
-    for project in ("tsmt", "lle1", "ap-physics-c-mechanics", "ap-physics-c-em"):
+    for project in ("tsmt", "lle1", "winter-break-learning-experiment"):
         href = f"{BASE}/portfolio/{project}/"
         if portfolio.index_links.count(href) != 1 or portfolio.links.count(href) != 1:
             raise ValueError(f"Expected exactly one native Portfolio entry: {href}")
         landing = Page(SITE / "portfolio" / project / "index.html")
         if landing.index_links:
             raise ValueError(f"Unexpected automatic child listing for {project}")
+
+    for hidden in ("ap-physics-c-mechanics", "ap-physics-c-em"):
+        if f"{BASE}/portfolio/{hidden}/" in portfolio.links:
+            raise ValueError(f"Physics guide should be nested, not top-level in Portfolio: {hidden}")
+
+    winter = Page(SITE / "portfolio" / "winter-break-learning-experiment" / "index.html")
+    for slug in ("Tracker", "Schedule", "Resources", "Methodology",
+                 "ap-physics-c-mechanics", "ap-physics-c-em",
+                 "Error-Logs/Electromagnetism-Error-Log",
+                 "Error-Logs/Mechanics-Error-Log",
+                 "Error-Logs/Linear-Algebra-Error-Log"):
+        href = f"{BASE}/portfolio/winter-break-learning-experiment/{slug}/"
+        if href not in winter.links or not (SITE / "portfolio" / "winter-break-learning-experiment" / slug / "index.html").is_file():
+            raise ValueError(f"Missing Winter Break Learning Experiment page: {href}")
+    for guide in ("ap-physics-c-mechanics", "ap-physics-c-em"):
+        landing = Page(SITE / "portfolio" / "winter-break-learning-experiment" / guide / "index.html")
+        if landing.index_links:
+            raise ValueError(f"Unexpected automatic child listing for {guide}")
 
     experiment = Page(SITE / "portfolio" / "lle1" / "index.html")
     for slug in ("methodology", "daily-observations", "weekly-analyses",

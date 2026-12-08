@@ -1,0 +1,64 @@
+---
+title: "7.5 Simple and Physical Pendulums"
+description: "Simple and Physical Pendulums in the AP Physics C: Mechanics guide."
+---
+
+[Guide contents](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/) · [Unit 7](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/unit-7/)
+
+A **simple pendulum** is a point mass on a massless string of length $L$. Its restoring tangential force is
+
+$$
+F_t=-mg\sin\theta,
+$$
+
+so
+
+$$
+mL\frac{d^2\theta}{dt^2}=-mg\sin\theta,\qquad \frac{d^2\theta}{dt^2}=-\frac{g}{L}\sin\theta.
+$$
+
+For small $\theta$, $\sin\theta\approx\theta$:
+
+$$
+\frac{d^2\theta}{dt^2}=-\frac{g}{L}\theta,\qquad \omega=\sqrt{\frac{g}{L}},\qquad T=2\pi\sqrt{\frac{L}{g}}.
+$$
+
+The period depends on length and local $g$, but not on mass. At small amplitudes, it is also approximately independent of amplitude.
+
+The approximation is accurate to about 1 percent below roughly $20^\circ$; at large amplitude motion is periodic but not simple harmonic, and the period increases with amplitude.
+
+$L$ runs from pivot to the bob's center of mass. A finite bob differs slightly from a point mass at the same string length.
+
+A **physical pendulum** pivoted about a horizontal axis not through its center of mass obeys
+
+$$
+I\frac{d^2\theta}{dt^2}=-mgd\sin\theta,\qquad T=2\pi\sqrt{\frac{I}{mgd}},
+$$
+
+with $I$ about the pivot and $d$ to the center of mass; it reduces to the simple pendulum when $I=mL^2$, $d=L$.
+
+The **center of oscillation** $L_{\mathrm{eq}}=I/(md)$ is the simple-pendulum length with the same period. A rod pivoted at one end has $I=\frac13ML^2$, $d=L/2$, so $L_{\mathrm{eq}}=2L/3$.
+
+A **torsion pendulum** with restoring torque $-\kappa\theta$ has
+
+$$
+T=2\pi\sqrt{\frac{I}{\kappa}},
+$$
+
+independent of gravity, and measures small torques or rotational inertia.
+
+A pendulum measures $g$:
+
+$$
+g=\frac{4\pi^2L}{T^2}
+$$
+
+for a simple pendulum, or $g=4\pi^2I/(mdT^2)$ for a physical one, using small amplitude and length to the center of mass.
+
+In an accelerating frame, $T=2\pi\sqrt{L/g_{\mathrm{eff}}}$, where $g_{\mathrm{eff}}$ combines gravity and frame acceleration; in free fall there is no restoring force.
+
+A pendulum clock's period depends on length, so thermal expansion changes its rate.
+
+---
+
+Previous: [7.4 Energy of Simple Harmonic Oscillators](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/topic-7-4/)

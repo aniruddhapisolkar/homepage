@@ -132,8 +132,8 @@ def render_tsmt():
 
 
 PHYSICS = {
-    "ap-physics-c-mechanics": ("mechanics", 1, (5, 10, 5, 4, 6, 6, 5)),
-    "ap-physics-c-em": ("electromagnetism", 8, (6, 3, 4, 8, 4, 6)),
+    "winter-break-learning-experiment/ap-physics-c-mechanics": ("mechanics", 1, (5, 10, 5, 4, 6, 6, 5)),
+    "winter-break-learning-experiment/ap-physics-c-em": ("electromagnetism", 8, (6, 3, 4, 8, 4, 6)),
 }
 MATH = re.compile(r"\$\$[\s\S]*?\$\$|(?<!\$)\$[^\n$]+\$(?!\$)")
 

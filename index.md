@@ -35,7 +35,7 @@ During winter break, I'm planning to self study both AP Physics C courses (Mecha
 </div>
 <div class="arc-card-supplement">
 
-Follow along with [Mechanics](portfolio/ap-physics-c-mechanics/) and [E&M](portfolio/ap-physics-c-em/) if you'd like.
+Follow along with [Mechanics](portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/) and [E&M](portfolio/winter-break-learning-experiment/ap-physics-c-em/) if you'd like.
 
 </div>
 </article>

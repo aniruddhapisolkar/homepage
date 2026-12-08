@@ -1,0 +1,44 @@
+---
+title: "13.1 Magnetic Flux"
+description: "Magnetic Flux in the AP Physics C: Electricity and Magnetism guide."
+---
+
+[Guide contents](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-em/) · [Unit 13](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-em/unit-13/)
+
+**Magnetic flux** adds up the magnetic field component perpendicular to a surface over its area. Its unit is the weber: $1\ \mathrm{Wb}=1\ \mathrm{T\cdot m^2}$:
+
+$$
+\Phi_B=\mathbf{B}\cdot\mathbf{A}=BA\cos\theta,
+$$
+
+with $\mathbf{A}=A\hat n$ and $\theta$ between $\mathbf{B}$ and $\hat n$.
+
+$\hat n$ is perpendicular to the surface and constant for a flat one, outward for a closed surface; for an open surface either direction is allowed, but must be kept consistent. Reversing $\hat n$ reverses the flux sign.
+
+Flux is positive along $\hat n$, negative opposite, zero when $\mathbf{B}$ lies in the surface.
+
+For nonuniform $\mathbf{B}$ or a curved surface,
+
+$$
+\Phi_B=\int_S \mathbf{B}\cdot d\mathbf{A}.
+$$
+
+Through a closed surface, entering lines count negative and leaving positive; with no monopoles,
+
+$$
+\oint_S \mathbf{B}\cdot d\mathbf{A}=0,
+$$
+
+so every entering line exits.
+
+A loop with normal at $\theta$ to $\mathbf{B}$ has flux $BA\cos\theta$; edge-on ($\theta=90^\circ$) it is zero. Flux changes with field, area, or orientation, including rotation in a steady field.
+
+![A loop of area A in a uniform magnetic field, with the area vector at angle θ to the field](/homepage/static/images/physics-c/electromagnetism/13.1-magnetic-flux.svg)
+
+Flux is a signed scalar, additive over separate surfaces, and can be positive, negative, or zero; equal area and orientation give equal flux in a uniform field regardless of shape. For $N$ turns, the linked flux is $N\Phi_B$, and flux through a closed surface is zero even in a nonuniform field.
+
+---
+
+Previous: [12.4 Ampère’s Law](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-em/topic-12-4/)
+
+Next: [13.2 Electromagnetic Induction](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-em/topic-13-2/)

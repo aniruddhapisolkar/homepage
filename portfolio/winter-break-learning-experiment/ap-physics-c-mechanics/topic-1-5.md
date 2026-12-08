@@ -1,0 +1,68 @@
+---
+title: "1.5 Motion in Two or Three Dimensions"
+description: "Motion in Two or Three Dimensions in the AP Physics C: Mechanics guide."
+---
+
+[Guide contents](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/) · [Unit 1](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/unit-1/)
+
+In two or three dimensions,
+
+$$
+\mathbf{r}=x\hat{x}+y\hat{y}+z\hat{z},\qquad \mathbf{v}=\frac{d\mathbf{r}}{dt},\qquad \mathbf{a}=\frac{d\mathbf{v}}{dt},
+$$
+
+with each component evolving independently under its own acceleration. Velocity is tangent to the path; acceleration need not be.
+
+Along the path,
+
+$$
+a_t=\frac{dv}{dt},\qquad a_n=\frac{v^2}{\rho},
+$$
+
+where $\rho$ is the radius of curvature. The tangential component changes speed, the normal component changes direction. Straight motion has $a_n=0$; uniform circular motion has $a_t=0$.
+
+In the ideal **projectile motion** model, acceleration is constant at $\mathbf{a}=-g\hat{y}$ and has no horizontal component. Take the launch point as the origin and measure $\theta$ from the positive horizontal axis. For launch speed $v_0$,
+
+$$
+x=v_0\cos\theta\,t,\qquad y=v_0\sin\theta\,t-\tfrac12gt^2,
+$$
+
+$$
+v_x=v_0\cos\theta,\qquad v_y=v_0\sin\theta-gt.
+$$
+
+Horizontal velocity is constant; vertical motion is free fall. The time of flight is set by the vertical motion alone.
+
+Eliminating $t$,
+
+$$
+y=x\tan\theta-\frac{gx^2}{2v_0^2\cos^2\theta},
+$$
+
+a parabola while $g$ is constant and drag is negligible.
+
+![Parabolic projectile path showing maximum height and the horizontal and vertical velocity components](/homepage/static/images/physics-c/mechanics/1.5-projectile.svg)
+
+For equal launch and landing heights,
+
+$$
+T=\frac{2v_0\sin\theta}{g},\qquad H=\frac{v_0^2\sin^2\theta}{2g},\qquad R=\frac{v_0^2\sin2\theta}{g}.
+$$
+
+Range is maximal at $45^\circ$ and equal for $\theta$ and $90^\circ-\theta$; unequal heights require solving $y(t)=y_{\mathrm{land}}$. At the top $v_y=0$ but $\mathbf{a}=-g\hat{y}$; speed there is $v_0\cos\theta$.
+
+**Uniform circular motion** has constant speed and centripetal acceleration
+
+$$
+a_c=\frac{v^2}{r}=\omega^2r,\qquad \omega=\frac{v}{r},\qquad T=\frac{2\pi}{\omega}.
+$$
+
+Nonuniform circular motion has both $a_t=dv/dt$ and $a_n=v^2/r$, with total $a=\sqrt{a_t^2+a_n^2}$.
+
+Relative motion in two dimensions adds velocities componentwise. Any constant-acceleration problem separates into one-dimensional problems sharing one time.
+
+---
+
+Previous: [1.4 Reference Frames and Relative Motion](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/topic-1-4/)
+
+Next: [2.1 Systems and Center of Mass](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/topic-2-1/)

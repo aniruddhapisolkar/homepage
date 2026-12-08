@@ -1,0 +1,50 @@
+---
+title: "5.4 Rotational Inertia"
+description: "Rotational Inertia in the AP Physics C: Mechanics guide."
+---
+
+[Guide contents](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/) · [Unit 5](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/unit-5/)
+
+**Rotational inertia** measures resistance to angular acceleration about an axis:
+
+$$
+I=\sum_i m_ir_i^2=\int r^2\,dm,
+$$
+
+in $\mathrm{kg\cdot m^2}$, where $r$ is perpendicular distance from the axis. It depends on total mass, mass distribution, and the chosen axis; always specify the axis when reporting a value. Moving mass farther from the axis raises $I$ without changing total mass. $I_{\mathrm{cm}}$ denotes the value about a center-of-mass axis.
+
+Common values:
+
+- point mass at $r$: $I=mr^2$;
+- rod length $L$ about center: $I=\frac{1}{12}ML^2$;
+- rod about one end: $I=\frac13ML^2$;
+- hoop radius $R$ about its axis: $I=MR^2$;
+- solid disk or cylinder: $I=\frac12MR^2$;
+- solid sphere about a diameter: $I=\frac25MR^2$;
+- thin spherical shell: $I=\frac23MR^2$.
+
+The **parallel-axis theorem**:
+
+$$
+I=I_{\mathrm{cm}}+Md^2,
+$$
+
+for a parallel axis distance $d$ from the center of mass; $I_{\mathrm{cm}}$ is the minimum. The added term is positive for any nonzero $d$.
+
+For a composite body, add the parts' values about the same axis; holes subtract.
+
+Examples: a uniform rod about its center, with $\lambda=M/L$,
+
+$$
+I=\int_{-L/2}^{L/2}x^2\lambda\,dx=\frac{1}{12}ML^2;
+$$
+
+a uniform disk, with $dm=2\pi r\sigma\,dr$, gives $I=\frac12MR^2$.
+
+Rotational inertia is the rotational analogue of mass but axis-dependent. It can be measured from angular acceleration under known torque, or from a physical pendulum's period.
+
+---
+
+Previous: [5.3 Torque](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/topic-5-3/)
+
+Next: [5.5 Rotational Equilibrium and Newton’s First Law](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/topic-5-5/)

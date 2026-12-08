@@ -1,0 +1,40 @@
+---
+title: "5.3 Torque"
+description: "Torque in the AP Physics C: Mechanics guide."
+---
+
+[Guide contents](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/) · [Unit 5](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/unit-5/)
+
+**Torque** is the rotational effect of a force about an axis:
+
+$$
+\mathbf{\tau}=\mathbf{r}\times\mathbf{F},\qquad \tau=rF\sin\theta=F r_\perp,
+$$
+
+where $\mathbf{r}$ runs from the axis to the point where the force acts. The **lever arm** $r_\perp=r\sin\theta$ is the perpendicular distance from the axis to the force's line of action.
+
+Only the force component perpendicular to $\mathbf{r}$ contributes. Torque is zero for zero force, force at the axis, or force parallel to $\mathbf{r}$.
+
+Direction follows the right-hand rule curling $\mathbf{r}$ into $\mathbf{F}$. For a fixed axis, a signed scalar with counterclockwise positive suffices.
+
+![Applied force and its line of action, with the perpendicular lever arm measured from the pivot](/homepage/static/images/physics-c/mechanics/5.3-torque.svg)
+
+Torque depends on the chosen axis. Its unit is $\mathrm{N\cdot m}$, but it is a vector, not work (a scalar), so the unit is not called a joule.
+
+The **net torque** is
+
+$$
+\tau_{\mathrm{net}}=\sum_i\tau_i.
+$$
+
+Torques with opposite signs subtract and cancel completely if their magnitudes match. Two equal and opposite forces with distinct lines of action form a **couple**. Their net force vanishes, but their net torque is nonzero and perpendicular to the plane of the forces. Every axis perpendicular to that plane gives the same torque magnitude, so moving the point about which you take torques cannot make it vanish.
+
+A force produces both center-of-mass acceleration and torque about the center of mass. Compute torque using $F_t r$ or $F r_\perp$.
+
+Equilibrium requires zero net torque about every axis; if it is zero about one axis and net force is zero, it is zero about every parallel axis.
+
+---
+
+Previous: [5.2 Connecting Linear and Rotational Motion](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/topic-5-2/)
+
+Next: [5.4 Rotational Inertia](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/topic-5-4/)
