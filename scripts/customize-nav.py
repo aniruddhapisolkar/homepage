@@ -11,6 +11,7 @@ GitHub mark: Primer Octicons (MIT), see static/licenses/octicons-LICENSE.txt.
 X and Chess.com marks: Simple Icons (CC0).
 """
 import re
+from hashlib import sha256
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent / "_site"
@@ -36,6 +37,14 @@ HOME_SCRIPT = "static/homepage.js"
 COOKBOOK_STYLESHEET = "static/cookbook.css"
 
 
+def versioned_home_asset(asset):
+    path = ROOT / asset
+    if not path.is_file():
+        raise RuntimeError(f"Missing homepage asset: {asset}.")
+    version = sha256(path.read_bytes()).hexdigest()[:12]
+    return f"{asset}?v={version}"
+
+
 def customize():
     replaced = 0
     dates_removed = 0
@@ -52,13 +61,12 @@ def customize():
             updated = re.sub(r'<span class="lp-reading-time">.*?</span>', "", updated, flags=re.DOTALL)
             if "</head>" not in updated:
                 raise RuntimeError("Expected a head element in the homepage.")
-            for asset in (HOME_STYLESHEET, HOME_SCRIPT):
-                if not (ROOT / asset).is_file():
-                    raise RuntimeError(f"Missing homepage asset: {asset}.")
+            stylesheet = versioned_home_asset(HOME_STYLESHEET)
+            script = versioned_home_asset(HOME_SCRIPT)
             updated = updated.replace(
                 "</head>",
-                f'  <link rel="stylesheet" href="{HOME_STYLESHEET}">\n'
-                f'  <script src="{HOME_SCRIPT}" defer></script>\n'
+                f'  <link rel="stylesheet" href="{stylesheet}">\n'
+                f'  <script src="{script}" defer></script>\n'
                 '</head>',
                 1,
             )
