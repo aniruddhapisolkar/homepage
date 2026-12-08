@@ -18,7 +18,6 @@ Hello! My name is Aniruddha. I'm currently a high schooler, and this is my littl
 - **[Blog](blog/)** — long-form writing, essays, experiments, and reflections
 - **[Cookbook](cookbook/)** — things I bake and brew
 - **[Portfolio](portfolio/)** — projects, work in progress, and things I've made
-- **[About](about/)** — a little more about the person behind this site
 
 [Contact me](mailto:aniruddha.pisolkar@gmail.com)
 
