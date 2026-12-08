@@ -122,9 +122,23 @@
       }
 
       card.style.zIndex = String(Math.max(0, Math.round(100 - distance * 10)));
-      const points = Array.from({ length: sliceCount + 1 }, (_, j) => {
-        const { x, w } = sample(j * stripWidth, bend);
-        return { x: centerX + x / w, y: cardHeight / (2 * w) };
+      const cornerRadius = Math.min(20 / faceScale, cardWidth / 2, cardHeight / 2);
+      const cornerSteps = 6;
+      const cornerOffsets = Array.from(
+        { length: cornerSteps + 1 },
+        (_, step) => cornerRadius * step / cornerSteps,
+      );
+      const samplePositions = [
+        ...cornerOffsets,
+        ...Array.from({ length: sliceCount - 1 }, (_, j) => (j + 1) * stripWidth)
+          .filter((across) => across > cornerRadius && across < cardWidth - cornerRadius),
+        ...cornerOffsets.map((across) => cardWidth - across).reverse(),
+      ];
+      const points = samplePositions.map((across) => {
+        const { x, w } = sample(across, bend);
+        const inset = Math.max(0, cornerRadius - Math.min(across, cardWidth - across));
+        const cornerY = cornerRadius - Math.sqrt(Math.max(0, cornerRadius ** 2 - inset ** 2));
+        return { x: centerX + x / w, y: (cardHeight / 2 - cornerY) / w };
       });
       const top = points.map((point) => `${point.x.toFixed(2)},${(centerY - point.y).toFixed(2)}`);
       const bottom = points.reverse().map((point) => `${point.x.toFixed(2)},${(centerY + point.y).toFixed(2)}`);
