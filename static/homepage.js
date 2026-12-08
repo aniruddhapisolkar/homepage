@@ -10,15 +10,12 @@
   const copies = cards.map((card) => card.querySelector(".arc-card-copy"));
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
   const count = cards.length;
-  const angleStep = 360 / count;
-  const degreesToRadians = Math.PI / 180;
-  const visibleAngle = 64;
   const wheelFollowTime = 52;
   const settleTime = 145;
   const coastTime = 160;
   const sliceCount = 20;
+  const faceScale = 0.75;
   const fullBend = 1.2; // Total sweep in radians for a card one slot off center.
-  const cornerRadius = 20;
   const svgNS = "http://www.w3.org/2000/svg";
   const surfaces = copies.map((copy, i) => {
     const fragment = document.createDocumentFragment();
@@ -62,14 +59,10 @@
   let selected = -1;
   let frame = 0;
   let previousTime = 0;
-  let radius = 0;
-  let depth = 0;
   let cardWidth = 0;
   let cardHeight = 0;
   let centerX = 0;
   let centerY = 0;
-  let perspective = 0;
-  let outlineSamples = [];
   let dragDistance = 0;
   let drag = null;
   let suppressClick = false;
@@ -103,39 +96,32 @@
   function render() {
     const stripWidth = cardWidth / sliceCount;
     cards.forEach((card, i) => {
-      const angle = (wrap(i - position + count / 2) - count / 2) * angleStep;
-      const distance = Math.abs(angle);
-      const visible = distance < visibleAngle;
+      const slot = wrap(i - position + count / 2) - count / 2;
+      const distance = Math.abs(slot);
+      const visible = distance < centerX / (cardWidth * faceScale) + 0.55;
       card.style.visibility = visible ? "visible" : "hidden";
       if (!visible) return;
 
-      const radians = angle * degreesToRadians;
-      const sin = Math.sin(radians);
-      const cos = Math.cos(radians);
-      const x = radius * sin;
-      const z = depth - radius * cos;
       const { focus, outline, slices } = surfaces[i];
-      const bend = fullBend * ease(Math.min(1, distance / angleStep)) * (1 - focus);
+      const bend = fullBend * ease(Math.min(1, distance)) * (1 - focus);
       const live = 1 - ease(Math.min(1, bend / 0.016));
 
       function sample(across, curvature) {
-        const u = across - cardWidth / 2;
-        const theta = u / cardWidth * curvature;
-        const localX = curvature ? cardWidth / curvature * Math.sin(theta) : u;
-        const localZ = curvature ? 2 * cardWidth / curvature * Math.sin(theta / 2) ** 2 : 0;
-        return {
-          x: x + cos * localX - sin * localZ,
-          w: 1 - (z + sin * localX + cos * localZ) / perspective,
-        };
+        const fraction = across / cardWidth;
+        const u = fraction - 0.5;
+        const half = curvature / 2;
+        // Fix both ends of each curved face to its slot boundaries so every
+        // neighboring edge shares the same x coordinate and height.
+        const offset = half ? Math.sin(u * curvature) / (2 * Math.sin(half)) : u;
+        const bulge = Math.sin(Math.PI * fraction) ** 2 * curvature * 0.09;
+        const w = 1 / (faceScale * (1 + bulge));
+        return { x: (slot + offset) * cardWidth * faceScale * w, w };
       }
 
-      card.style.zIndex = String(Math.round((visibleAngle - distance) * 10));
-      card.style.opacity = String(Math.min(1, (visibleAngle - distance) / 12));
-      const points = outlineSamples.map((across) => {
-        const { x: pointX, w } = sample(across, bend);
-        const corner = Math.max(0, cornerRadius - Math.min(across, cardWidth - across));
-        const top = cardHeight / 2 - cornerRadius + Math.sqrt(cornerRadius ** 2 - corner ** 2);
-        return { x: centerX + pointX / w, y: top / w };
+      card.style.zIndex = String(Math.max(0, Math.round(100 - distance * 10)));
+      const points = Array.from({ length: sliceCount + 1 }, (_, j) => {
+        const { x, w } = sample(j * stripWidth, bend);
+        return { x: centerX + x / w, y: cardHeight / (2 * w) };
       });
       const top = points.map((point) => `${point.x.toFixed(2)},${(centerY - point.y).toFixed(2)}`);
       const bottom = points.reverse().map((point) => `${point.x.toFixed(2)},${(centerY + point.y).toFixed(2)}`);
@@ -206,21 +192,10 @@
     const narrow = stageWidth < 640;
     const width = Math.min(narrow ? stageWidth * 1.13 : stageWidth * 0.67, 780);
     const height = Math.min(width * 1.18, stageHeight * 1.14);
-    const gap = Math.max(18, width * 0.075);
-    radius = (width + gap) / (2 * Math.tan(Math.PI / count));
-    depth = radius * 0.56;
     cardWidth = width;
     cardHeight = height;
     centerX = stageWidth / 2;
     centerY = stageHeight / 2;
-    perspective = radius * 1.32;
-    const corners = [0, 2, 5, 9, 14, cornerRadius];
-    outlineSamples = [
-      ...corners,
-      ...Array.from({ length: sliceCount - 1 }, (_, i) => (i + 1) * width / sliceCount)
-        .filter((u) => u > cornerRadius && u < width - cornerRadius),
-      ...corners.map((u) => width - u).reverse(),
-    ];
     dragDistance = Math.min(width * 0.58, stageWidth * 0.62);
 
     stage.style.setProperty("--arc-width", `${width}px`);
