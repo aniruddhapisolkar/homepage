@@ -13,56 +13,13 @@ body.lp-body {
   --lp-font-xl: 1.1rem;
   --lp-font-2xl: 1.3rem;
   --lp-font-3xl: clamp(1.45rem, 2.5vw, 1.85rem);
-  background: var(--lp-bg);
+  background: radial-gradient(circle, #a9bdd439 1px, transparent 1.25px) 0 0 / 20px 20px var(--lp-bg);
   color: var(--lp-text);
   color-scheme: dark;
   min-height: 100vh;
   min-height: 100svh;
   display: flex;
   flex-direction: column;
-  isolation: isolate;
-}
-
-.night-scene {
-  --scene-x: 36%;
-  --scene-y: 76%;
-  position: fixed;
-  inset: 0;
-  z-index: -1;
-  pointer-events: none;
-}
-
-.night-scene > *,
-.night-scene::after {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-}
-
-.night-scene > * {
-  object-fit: cover;
-  object-position: var(--scene-x) var(--scene-y);
-  image-rendering: pixelated;
-}
-
-.night-scene__canvas {
-  visibility: hidden;
-}
-
-.night-scene.is-live .night-scene__canvas {
-  visibility: visible;
-}
-
-.night-scene::after {
-  content: "";
-  background: linear-gradient(to left, #07111edb 0%, #07111eb3 24%, #07111e52 49%, transparent 67%);
-}
-
-@media (min-width: 769px) {
-  .night-scene::after {
-    mask-image: linear-gradient(#000 0 34rem, #0005 100%);
-  }
 }
 
 .lp-nav[data-nav-style="sticky"] {
@@ -78,7 +35,6 @@ body.lp-body {
   padding: clamp(2rem, 7vh, 4.5rem) clamp(1.25rem, 4vw, 4rem) 1rem;
   text-align: right;
   background: transparent;
-  text-shadow: 0 1px 4px #07111e;
 }
 
 .lp-main :is(.lp-article, .lp-section, .lp-page-container) {
@@ -109,24 +65,8 @@ body.lp-body {
 }
 
 @media (max-width: 768px) {
-  .night-scene::after {
-    background: linear-gradient(to bottom, #081522d9, #081522ae 48%, #0815221f 84%);
-  }
-
   .lp-main {
     padding-top: 2rem;
-  }
-}
-
-@media (max-width: 768px) and (orientation: portrait) {
-  .night-scene {
-    --scene-x: 29%;
-    --scene-y: 86%;
-    top: 22svh;
-  }
-
-  .night-scene::after {
-    background: linear-gradient(to bottom, var(--lp-bg), #081522b3 29%, #08152230 56%, transparent 74%);
   }
 }
 
@@ -134,17 +74,5 @@ body.lp-body {
   .lp-main {
     width: min(52%, 36rem);
     padding-top: 1.5rem;
-  }
-}
-
-@media (max-width: 768px) and (max-height: 730px) and (orientation: portrait) {
-  .night-scene::after {
-    background: linear-gradient(to bottom, var(--lp-bg), #081522cf 46%, #08152299 81%, #08152255);
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .night-scene.is-live .night-scene__canvas {
-    visibility: hidden;
   }
 }

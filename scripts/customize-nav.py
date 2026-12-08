@@ -31,20 +31,7 @@ DATE_METADATA = re.compile(
     r'<span class="lp-date-info">.*?</span>|<time class="lp-index-date"[^>]*>.*?</time>',
     re.DOTALL,
 )
-HOME_HEAD = '''<link rel="stylesheet" href="static/homepage.css">
-  <script type="module" src="static/night-scene/scene.js"></script>'''
-HOME_SCENE = '''<div class="night-scene" aria-hidden="true">
-    <img class="night-scene__poster" src="static/night-scene/lakeside-sprite.webp"
-         width="640" height="360" alt="" fetchpriority="high">
-    <canvas class="night-scene__canvas" width="640" height="360"></canvas>
-  </div>'''
-HOME_ASSETS = (
-    "homepage.css",
-    "night-scene/lakeside-sprite.webp",
-    "night-scene/scene.js",
-    "night-scene/renderer.js",
-    "night-scene/shaders.js",
-)
+HOME_STYLESHEET = "static/homepage.css"
 COOKBOOK_STYLESHEET = "static/cookbook.css"
 
 
@@ -64,13 +51,13 @@ def customize():
             updated = re.sub(r'<span class="lp-reading-time">.*?</span>', "", updated, flags=re.DOTALL)
             if "</head>" not in updated:
                 raise RuntimeError("Expected a head element in the homepage.")
-            for asset in HOME_ASSETS:
-                if not (ROOT / "static" / asset).is_file():
-                    raise RuntimeError(f"Missing homepage asset: {asset}")
-            updated = updated.replace("</head>", f"  {HOME_HEAD}\n</head>", 1)
-            updated, scene_count = re.subn(r"<body\b[^>]*>", lambda match: f"{match[0]}\n  {HOME_SCENE}", updated, count=1)
-            if not scene_count:
-                raise RuntimeError("Expected a body element in the homepage.")
+            if not (ROOT / HOME_STYLESHEET).is_file():
+                raise RuntimeError("Missing homepage stylesheet.")
+            updated = updated.replace(
+                "</head>",
+                f'  <link rel="stylesheet" href="{HOME_STYLESHEET}">\n</head>',
+                1,
+            )
 
         if relative.parts and relative.parts[0] == "cookbook":
             page_kind = "cookbook-index" if len(relative.parts) == 2 else "cookbook-article"
