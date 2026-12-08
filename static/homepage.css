@@ -11,17 +11,17 @@ body.lp-body {
   background:
     linear-gradient(to bottom, #51445d, transparent 24%) bottom / 100% 56.3vw no-repeat,
     #51445d url("sunrise-sanctuary.webp") center bottom / 100% auto no-repeat;
-  padding-bottom: 31vw;
+  padding-bottom: 0;
   display: flex;
   flex-direction: column;
 }
 
 .lp-nav[data-nav-style="sticky"] {
   --lp-text-muted: #e9dacc;
-  background: rgb(30 22 37 / 74%);
+  background: rgb(30 22 37 / 42%);
   border-color: rgb(255 240 231 / 24%);
   box-shadow: inset 0 1px 0 rgb(255 250 240 / 18%);
-  backdrop-filter: blur(16px) saturate(1.1);
+  backdrop-filter: blur(10px) saturate(1.06);
 }
 
 .lp-main {
@@ -32,11 +32,11 @@ body.lp-body {
   padding: 1.15rem clamp(1rem, 2.6vw, 2rem);
   text-align: left;
   color: #fff8ef;
-  background: linear-gradient(145deg, rgb(44 29 53 / 71%), rgb(27 19 34 / 78%));
+  background: linear-gradient(145deg, rgb(44 29 53 / 45%), rgb(27 19 34 / 54%));
   border: 1px solid rgb(255 240 231 / 30%);
   border-radius: 1.15rem;
   box-shadow: inset 0 1px 0 rgb(255 250 240 / 27%), 0 12px 36px rgb(26 17 34 / 24%);
-  backdrop-filter: blur(18px) saturate(1.12);
+  backdrop-filter: blur(12px) saturate(1.08);
 }
 
 .lp-main :is(.lp-article, .lp-section, .lp-page-container) {
