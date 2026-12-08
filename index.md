@@ -23,6 +23,11 @@ Hello! My name is Aniruddha. I'm currently a high schooler, and this is my littl
 [Contact me](mailto:aniruddha.pisolkar@gmail.com)
 
 </div>
+<div class="arc-card-supplement">
+
+*Placeholder note in Markdown:* currently tinkering on this site — browse the [blog](blog/), [cookbook](cookbook/), or [portfolio](portfolio/) whenever you like.
+
+</div>
 </article>
 
 <article class="arc-card">
@@ -31,6 +36,11 @@ Hello! My name is Aniruddha. I'm currently a high schooler, and this is my littl
 ## What I'm focusing on right now
 
 During winter break, I'm planning to self study both AP Physics C courses (Mechanics and Electromagnetism), along with MIT's Linear Algebra course, 18.06. I'm documenting my whole process on here.
+
+</div>
+<div class="arc-card-supplement">
+
+*Placeholder note in Markdown:* follow along with [Mechanics](portfolio/ap-physics-c-mechanics/) and [E&M](portfolio/ap-physics-c-em/) study notes as new units go up.
 
 </div>
 </article>
@@ -47,6 +57,11 @@ Right now, I'm focusing on building the following.
 - [Catlas](https://github.com/aniruddhapisolkar/Catlas): a simple interactive atlas of the world
 
 </div>
+<div class="arc-card-supplement">
+
+*Placeholder note in Markdown:* drop a short build update, link, or screenshot (`![alt](...)`) attached to this card here.
+
+</div>
 </article>
 
 <article class="arc-card">
@@ -56,6 +71,11 @@ Right now, I'm focusing on building the following.
 
 - Accelerating human learning
 - Compressing AI model intelligence
+
+</div>
+<div class="arc-card-supplement">
+
+*Placeholder note in Markdown:* related essays and reading notes will live right under this card.
 
 </div>
 </article>
@@ -70,6 +90,11 @@ When I feel like [touching grass](https://touchgrass.com/), I usually do one of 
 - sprint
 - play violin
 - rock climb
+
+</div>
+<div class="arc-card-supplement">
+
+*Placeholder note in Markdown:* room for a quick caption, favorite piece, or photo outside the screen.
 
 </div>
 </article>
