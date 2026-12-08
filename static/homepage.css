@@ -27,6 +27,7 @@ body.lp-body {
 }
 
 .lp-main {
+  --home-story-gap: clamp(2rem, 9vw, 8rem);
   box-sizing: border-box;
   flex: 1;
   width: min(calc(100% - 2rem), 1440px);
@@ -75,7 +76,6 @@ body.lp-body {
 }
 
 .home-story {
-  --home-story-gap: clamp(2rem, 9vw, 8rem);
   display: grid;
   gap: clamp(1rem, 3vw, 2.5rem);
 }
