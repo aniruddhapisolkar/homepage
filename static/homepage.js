@@ -13,7 +13,38 @@
   const angleStep = 360 / count;
   const degreesToRadians = Math.PI / 180;
   const visibleAngle = 64;
-  const edgeDrop = 1 - Math.cos(visibleAngle * degreesToRadians);
+  const sliceCount = 20;
+  const fullBend = 1.2; // Total sweep in radians for a card one slot off center.
+  const surfaces = copies.map((copy, i) => {
+    const stripWidth = 100 / sliceCount;
+    const fragment = document.createDocumentFragment();
+    const slices = [];
+
+    // All strips show a different window of the same full-width Markdown.
+    // The original remains available for links, focus and screen readers.
+    for (let strip = 0; strip < sliceCount; strip++) {
+      const slice = document.createElement("div");
+      slice.className = "arc-card-slice";
+      slice.setAttribute("aria-hidden", "true");
+      slice.style.left = `${strip * stripWidth}%`;
+      slice.style.setProperty("--slice-width", `${stripWidth}%`);
+      const face = copy.cloneNode(true);
+      face.inert = true;
+      face.removeAttribute("id");
+      face.querySelectorAll("[id]").forEach((node) => node.removeAttribute("id"));
+      face.style.setProperty("--slice-offset", String(-strip / sliceCount));
+      slice.append(face);
+      fragment.append(slice);
+      slices.push({ slice, face, across: (strip + 0.5) / sliceCount - 0.5 });
+    }
+
+    cards[i].append(fragment);
+    copy.addEventListener("scroll", () => {
+      const scrollTop = copy.scrollTop;
+      slices.forEach(({ face }) => { face.scrollTop = scrollTop; });
+    }, { passive: true });
+    return slices;
+  });
 
   let position = 0;
   let target = 0;
@@ -22,7 +53,7 @@
   let previousTime = 0;
   let radius = 0;
   let depth = 0;
-  let arcDrop = 0;
+  let cardWidth = 0;
   let dragDistance = 0;
   let drag = null;
   let suppressClick = false;
@@ -51,14 +82,28 @@
       card.style.visibility = visible ? "visible" : "hidden";
       if (!visible) return;
 
-      // The same arc takes a card from either lower edge up to the center.
       const radians = angle * degreesToRadians;
-      const cosine = Math.cos(radians);
       const x = radius * Math.sin(radians);
-      const y = arcDrop * (1 - cosine) / edgeDrop;
-      const z = depth - radius * cosine;
-      card.style.transform = `translate3d(${x}px, ${y}px, ${z}px) translate(-50%, -50%) rotateY(${-angle}deg)`;
-      card.style.opacity = String(Math.min(1, (visibleAngle - distance) / 12));
+      const z = depth - radius * Math.cos(radians);
+      card.style.transform = `translate3d(${x}px, 0, ${z}px) translate(-50%, -50%) rotateY(${-angle}deg)`;
+      card.style.setProperty("--face-opacity", String(Math.min(1, (visibleAngle - distance) / 12)));
+
+      const flat = distance < 0.4;
+      card.classList.toggle("is-flat", flat);
+      if (flat) return;
+
+      // Place each strip tangent to a cylindrical arc. Ease the cylinder's
+      // curvature down to zero as the card approaches the center.
+      const progress = Math.min(1, distance / angleStep);
+      const bend = fullBend * progress * progress * (3 - 2 * progress);
+      const bendRadius = cardWidth / bend;
+      for (const { slice, across } of surfaces[i]) {
+        const theta = across * bend;
+        const dx = bendRadius * Math.sin(theta) - across * cardWidth;
+        const dz = 2 * bendRadius * Math.sin(theta / 2) ** 2;
+        slice.style.transform =
+          `translate3d(${dx}px, 0, ${dz}px) rotateY(${-theta / degreesToRadians}deg)`;
+      }
     });
   }
 
@@ -92,7 +137,7 @@
     const gap = Math.max(18, width * 0.075);
     radius = (width + gap) / (2 * Math.tan(Math.PI / count));
     depth = radius * 0.56;
-    arcDrop = Math.min(stageHeight * 0.27, width * 0.26, 190);
+    cardWidth = width;
     dragDistance = Math.min(width * 0.58, stageWidth * 0.62);
 
     stage.style.setProperty("--arc-width", `${width}px`);

@@ -148,17 +148,55 @@ body.lp-body:has(.arc-carousel) {
   inline-size: var(--arc-width);
   block-size: var(--arc-height);
   min-height: 0;
+  border: 0;
+  background: transparent;
   backface-visibility: hidden;
-  overflow: hidden;
+  transform-style: preserve-3d;
 }
 
 .arc-carousel.is-ready .arc-card-copy {
+  width: var(--arc-width);
   height: 100%;
-  overflow: hidden;
-}
-
-.arc-carousel.is-ready .arc-card.is-current .arc-card-copy {
+  border: 1px solid rgb(255 255 255 / 11%);
+  border-radius: inherit;
+  background: var(--arc-surface);
   overflow: auto;
   scrollbar-width: thin;
   overscroll-behavior-y: contain;
+}
+
+.arc-carousel.is-ready .arc-card > .arc-card-copy {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.arc-carousel.is-ready .arc-card.is-flat > .arc-card-copy {
+  opacity: var(--face-opacity, 1);
+  pointer-events: auto;
+}
+
+.arc-card-slice {
+  position: absolute;
+  top: 0;
+  width: calc(var(--slice-width) + 0.8px);
+  height: 100%;
+  overflow: hidden;
+  transform-origin: calc(50% - 0.4px) 50%;
+  opacity: var(--face-opacity, 1);
+}
+
+.arc-card-slice:last-child {
+  width: var(--slice-width);
+  transform-origin: center;
+}
+
+.arc-card.is-flat .arc-card-slice {
+  visibility: hidden;
+}
+
+.arc-carousel.is-ready .arc-card-slice .arc-card-copy {
+  position: absolute;
+  top: 0;
+  left: calc(var(--arc-width) * var(--slice-offset));
+  border-radius: 20px;
 }
