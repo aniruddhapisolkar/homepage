@@ -9,7 +9,12 @@ body.lp-body:has(.arc-carousel) {
   min-height: 100svh;
   display: flex;
   flex-direction: column;
-  background: var(--arc-bg);
+  background-color: var(--arc-bg);
+  background-image:
+    linear-gradient(to right, rgb(255 255 255 / 4%) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(255 255 255 / 4%) 1px, transparent 1px);
+  background-size: 32px 32px;
+  background-attachment: fixed;
   color: var(--lp-text);
 }
 
