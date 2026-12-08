@@ -32,6 +32,7 @@ DATE_METADATA = re.compile(
     re.DOTALL,
 )
 HOME_STYLESHEET = "static/homepage.css"
+HOME_SCRIPT = "static/homepage.js"
 COOKBOOK_STYLESHEET = "static/cookbook.css"
 
 
@@ -51,11 +52,14 @@ def customize():
             updated = re.sub(r'<span class="lp-reading-time">.*?</span>', "", updated, flags=re.DOTALL)
             if "</head>" not in updated:
                 raise RuntimeError("Expected a head element in the homepage.")
-            if not (ROOT / HOME_STYLESHEET).is_file():
-                raise RuntimeError("Missing homepage stylesheet.")
+            for asset in (HOME_STYLESHEET, HOME_SCRIPT):
+                if not (ROOT / asset).is_file():
+                    raise RuntimeError(f"Missing homepage asset: {asset}.")
             updated = updated.replace(
                 "</head>",
-                f'  <link rel="stylesheet" href="{HOME_STYLESHEET}">\n</head>',
+                f'  <link rel="stylesheet" href="{HOME_STYLESHEET}">\n'
+                f'  <script src="{HOME_SCRIPT}" defer></script>\n'
+                '</head>',
                 1,
             )
 
