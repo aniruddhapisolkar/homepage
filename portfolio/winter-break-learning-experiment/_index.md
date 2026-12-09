@@ -4,7 +4,11 @@ description: "Self-studying AP Physics C (Mechanics and E&M) and MIT 18.06 Linea
 showList: false
 ---
 
-Self-studying AP Physics C (Mechanics and Electricity & Magnetism) alongside MIT's Linear Algebra course (18.06) over winter break.
+Hello! This is a simple self-experiment that I conducted over winter break of my senior year, because I was really bored. I had 17 days (which is the longest winter break I've EVER had), and so I *had* to take advantage of it somehow. Thus, I took on the challenge to teach myself Linear Algebra and Calculus-Based Physics, both Mechanics and Electromagnetism. This means 3 subjects in total. 
+
+The "experiment" part of this was to see how my brain would adapt to this extreme of a stimulus. My hypothesis is really simple: **extreme stimulus -> extreme adaptaion**.
+
+I've tried to log everything as best I can, to maintain transparency.
 
 ## Experiment Pages
 
