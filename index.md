@@ -13,7 +13,7 @@ description: "My personal corner of the internet — a home for writing, project
 
 **Hello!** My name is Aniruddha. I'm currently a high schooler, and this is my little corner of the internet; a space for the things I'm learning, the things I'm building, and the questions I'm still figuring out.
 
-## Make yourself at home
+### Make yourself at home
 
 - **[Blog](blog/)** — long-form writing, essays, experiments, and reflections
 - **[Cookbook](cookbook/)** — things I bake and brew
@@ -28,7 +28,7 @@ description: "My personal corner of the internet — a home for writing, project
 <article class="arc-card">
 <div class="arc-card-copy">
 
-## What I'm focusing on right now
+### What I'm focusing on right now
 
 During winter break, I'm planning to self study both AP Physics C courses (Mechanics and Electromagnetism), along with MIT's Linear Algebra course, 18.06.
 
@@ -41,7 +41,7 @@ Follow along with that [here](https://aniruddhapisolkar.github.io/homepage/portf
 <article class="arc-card">
 <div class="arc-card-copy">
 
-## Things I'm building
+### Things I'm building
 
 Right now, I'm focusing on building the following.
 
@@ -58,7 +58,7 @@ Right now, I'm focusing on building the following.
 <article class="arc-card">
 <div class="arc-card-copy">
 
-## Ideas I'm exploring
+### Ideas I'm exploring
 
 - Accelerating human learning
 - Compressing AI model intelligence
@@ -72,7 +72,7 @@ Check out the [blog](https://aniruddhapisolkar.github.io/homepage/blog/) for mor
 <article class="arc-card">
 <div class="arc-card-copy">
 
-## Outside the screen
+### Outside the screen
 
 When I feel like [touching grass](https://touchgrass.com/), I usually do one of 3 things:
 
