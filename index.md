@@ -30,14 +30,12 @@ description: "My personal corner of the internet — a home for writing, project
 
 ## What I'm focusing on right now
 
-During winter break, I'm planning to self study both AP Physics C courses (Mechanics and Electromagnetism), along with MIT's Linear Algebra course, 18.06. I'm documenting my whole process on here.
+During winter break, I'm planning to self study both AP Physics C courses (Mechanics and Electromagnetism), along with MIT's Linear Algebra course, 18.06.
+
+Follow along with that [here](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/).
 
 </div>
-<div class="arc-card-supplement">
-
-Follow along with [Mechanics](portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/) and [E&M](portfolio/winter-break-learning-experiment/ap-physics-c-em/) if you'd like.
-
-</div>
+<div class="arc-card-supplement"></div>
 </article>
 
 <article class="arc-card">
