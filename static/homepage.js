@@ -20,49 +20,7 @@
   const wheelIdleMs = 85;
   const wheelTailMs = 45;
   const nudgeThreshold = 0.2;
-  const settleDwellMs = 150;
-  const settlePosEps = 0.028;
-  const settleVelEps = 0.00028;
   const svgNS = "http://www.w3.org/2000/svg";
-
-  function prepareDeferredMedia(container) {
-    if (!container) return [];
-    const media = [];
-    container.querySelectorAll("img").forEach((img) => {
-      const src = img.getAttribute("src");
-      const srcset = img.getAttribute("srcset");
-      if (src) {
-        img.dataset.src = src;
-        img.removeAttribute("src");
-      }
-      if (srcset) {
-        img.dataset.srcset = srcset;
-        img.removeAttribute("srcset");
-      }
-      img.dataset.pending = "true";
-      media.push(img);
-    });
-    return media;
-  }
-
-  function loadDeferredMedia(media) {
-    media.forEach((img) => {
-      if (img.dataset.src && !img.getAttribute("src")) {
-        const markReady = () => { img.dataset.pending = "false"; };
-        img.addEventListener("load", markReady, { once: true });
-        img.addEventListener("error", markReady, { once: true });
-        if (img.dataset.srcset) {
-          img.setAttribute("srcset", img.dataset.srcset);
-          delete img.dataset.srcset;
-        }
-        img.setAttribute("src", img.dataset.src);
-        delete img.dataset.src;
-        if (img.complete) markReady();
-      } else if (img.complete) {
-        img.dataset.pending = "false";
-      }
-    });
-  }
 
   const surfaces = copies.map((copy, i) => {
     const fragment = document.createDocumentFragment();
@@ -95,25 +53,6 @@
     }
     fragment.append(slicesWrap);
 
-    let anchor = null;
-    let supplement = cards[i].querySelector(".arc-card-supplement");
-    let media = [];
-    const hasSupplement = Boolean(
-      supplement &&
-      (supplement.textContent.trim().length > 0 || supplement.querySelector("img, video, iframe, svg, picture")),
-    );
-    if (hasSupplement) {
-      anchor = document.createElement("div");
-      anchor.className = "arc-card-supplement-anchor";
-      anchor.setAttribute("aria-hidden", "true");
-      supplement.inert = true;
-      media = prepareDeferredMedia(supplement);
-      anchor.append(supplement);
-      fragment.append(anchor);
-    } else {
-      supplement = null;
-    }
-
     cards[i].append(fragment);
     copy.addEventListener("scroll", () => {
       const scrollTop = copy.scrollTop;
@@ -124,9 +63,6 @@
       outline,
       slicesWrap,
       slices,
-      anchor,
-      supplement,
-      media,
       visible: true,
       lastSlot: NaN,
       lastBend: NaN,
@@ -140,9 +76,6 @@
   let activeSettleTau = settleTau;
   let mode = "idle"; // "idle" | "drag" | "wheel" | "coast" | "settle"
   let selected = -1;
-  let settled = -1;
-  let settleCandidate = -1;
-  let settleTimer = null;
   let frame = 0;
   let previousTime = 0;
   let layoutVersion = 0;
@@ -152,8 +85,6 @@
   let cardHeight = 0;
   let centerX = 0;
   let centerY = 0;
-  let suppWidth = 0;
-  let suppTop = 0;
   let dragDistance = 0;
   let samplePositions = [];
   let cornerInsets = [];
@@ -188,88 +119,6 @@
       copies[i].inert = !current;
       copies[i].tabIndex = current && !card.classList.contains("arc-card--empty") ? 0 : -1;
     });
-  }
-
-  function clearSettleTimer() {
-    if (settleTimer !== null) {
-      clearTimeout(settleTimer);
-      settleTimer = null;
-    }
-    settleCandidate = -1;
-  }
-
-  function activateSupplement(index) {
-    if (index < 0) return;
-    const surface = surfaces[index];
-    if (!surface?.supplement) return;
-    if (settled >= 0 && settled !== index) hideSupplement();
-    loadDeferredMedia(surface.media);
-    settled = index;
-    surface.supplement.inert = false;
-    surface.anchor.setAttribute("aria-hidden", "false");
-    surface.supplement.classList.add("is-settled");
-  }
-
-  function hideSupplement() {
-    clearSettleTimer();
-    if (settled < 0) return;
-    const prev = surfaces[settled];
-    if (prev?.supplement) {
-      if (prev.supplement.contains(document.activeElement)) stage.focus({ preventScroll: true });
-      prev.supplement.classList.remove("is-settled");
-      prev.supplement.inert = true;
-      prev.anchor.setAttribute("aria-hidden", "true");
-    }
-    settled = -1;
-  }
-
-  function updateSettleState() {
-    const nearestSlot = Math.round(position);
-    const nearestIndex = wrap(nearestSlot);
-    const slotDist = Math.abs(position - nearestSlot);
-    const targetAtRest = mode === "idle" || (mode === "settle" && Math.abs(target - position) < settlePosEps);
-    const atRest = mode !== "drag" && mode !== "wheel" && mode !== "coast" &&
-      targetAtRest && slotDist < settlePosEps && Math.abs(velocity) < settleVelEps;
-
-    if (!atRest) {
-      if (settled >= 0 && (
-        nearestIndex !== settled ||
-        slotDist > 0.04 ||
-        mode === "drag" ||
-        mode === "wheel" ||
-        mode === "coast" ||
-        !targetAtRest ||
-        Math.abs(velocity) > 0.0005
-      )) {
-        hideSupplement();
-      } else {
-        clearSettleTimer();
-      }
-      return;
-    }
-
-    if (settled === nearestIndex) return;
-    if (settled >= 0) hideSupplement();
-    if (!surfaces[nearestIndex]?.supplement) return;
-
-    if (reducedMotion.matches) {
-      activateSupplement(nearestIndex);
-      return;
-    }
-
-    if (settleCandidate !== nearestIndex) {
-      clearSettleTimer();
-      settleCandidate = nearestIndex;
-      settleTimer = setTimeout(() => {
-        settleTimer = null;
-        settleCandidate = -1;
-        const stillRest = mode !== "drag" && mode !== "wheel" && mode !== "coast" &&
-          (mode === "idle" || Math.abs(target - position) < settlePosEps) &&
-          Math.abs(position - Math.round(position)) < settlePosEps &&
-          Math.abs(velocity) < settleVelEps;
-        if (stillRest) activateSupplement(wrap(Math.round(position)));
-      }, settleDwellMs);
-    }
   }
 
   // Project a strip's plane into the stage. Its left and right edges share
@@ -374,11 +223,6 @@
         surface.slicesWrap.style.opacity = "0";
       }
 
-      if (surface.anchor && geomChanged) {
-        const anchorX = centerX + slot * pitch - suppWidth / 2;
-        surface.anchor.style.transform = `translate3d(${anchorX.toFixed(2)}px, ${suppTop.toFixed(2)}px, 0)`;
-      }
-
       surface.lastSlot = slot;
       surface.lastBend = bend;
       surface.lastLayoutVersion = layoutVersion;
@@ -463,7 +307,6 @@
     }
 
     setCurrent(wrap(Math.round(position)));
-    updateSettleState();
     render();
 
     const dragMoving = mode === "drag" && drag?.started && Math.abs(drag.target - position) >= 0.0001;
@@ -492,19 +335,14 @@
     if (!stageWidth || !stageHeight) return;
 
     const narrow = stageWidth < 640;
-    const width = Math.min(narrow ? stageWidth * 1.13 : stageWidth * 0.44, 780);
-    const height = Math.min(width * 1.72, stageHeight * 0.92);
+    const width = Math.min(narrow ? stageWidth * 1.18 : stageWidth * 0.5, 860);
+    const height = Math.min(width * 1.72, stageHeight * 0.97);
     cardWidth = width;
     pitch = width * faceScale + Math.max(9, Math.min(22, stageWidth * 0.015));
     cardHeight = height;
     centerX = stageWidth / 2;
-    centerY = Math.max((height * faceScale) / 2 + 16, stageHeight * 0.425);
+    centerY = Math.max((height * faceScale) / 2 + 16, stageHeight * 0.5);
     dragDistance = Math.min(width * 0.58, stageWidth * 0.62);
-
-    suppWidth = Math.min(width * faceScale, stageWidth - 32);
-    const suppGap = Math.max(14, Math.min(24, stageHeight * 0.025));
-    suppTop = centerY + (height * faceScale) / 2 + suppGap;
-    const suppMaxHeight = Math.max(72, stageHeight - suppTop - 14);
 
     const cornerRadius = Math.min(20 / faceScale, width / 2, height / 2);
     const cornerSteps = 6;
@@ -527,14 +365,11 @@
 
     stage.style.setProperty("--arc-width", `${width}px`);
     stage.style.setProperty("--arc-height", `${height}px`);
-    stage.style.setProperty("--arc-supp-width", `${suppWidth}px`);
-    stage.style.setProperty("--arc-supp-max-height", `${suppMaxHeight}px`);
     render();
   }
 
   function goTo(next, speed = velocity) {
     enterSettle(next, speed);
-    updateSettleState();
     scheduleFrame();
   }
 
@@ -567,7 +402,6 @@
       drag.startPos = position;
       drag.started = true;
       mode = "drag";
-      hideSupplement();
       stage.setPointerCapture(event.pointerId);
       stage.classList.add("is-dragging");
     }
@@ -607,7 +441,6 @@
     if (Math.abs(speed) > 0.0022) {
       velocity = speed;
       mode = "coast";
-      updateSettleState();
       scheduleFrame();
       return;
     }
@@ -637,7 +470,7 @@
     const delta = vertical ? event.deltaY : event.deltaX;
     if (!delta) return;
 
-    const scrollable = event.target.closest(".is-current .arc-card-copy, .arc-card-supplement.is-settled");
+    const scrollable = event.target.closest(".is-current .arc-card-copy");
     if (vertical && scrollable && (delta > 0
       ? scrollable.scrollTop + scrollable.clientHeight < scrollable.scrollHeight - 1
       : scrollable.scrollTop > 0)) return;
@@ -651,7 +484,6 @@
       wheelStartPos = position;
       wheelTarget = position;
       mode = "wheel";
-      hideSupplement();
     }
     wheelTarget += movement;
     lastWheelTime = performance.now();
@@ -673,11 +505,4 @@
   setCurrent(0);
   layout();
   new ResizeObserver(layout).observe(stage);
-  if (reducedMotion.matches) {
-    activateSupplement(0);
-  } else {
-    requestAnimationFrame(() => {
-      if (mode === "idle" && wrap(Math.round(position)) === 0) activateSupplement(0);
-    });
-  }
 })();

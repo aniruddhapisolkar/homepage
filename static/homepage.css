@@ -110,13 +110,6 @@ body.lp-body:has(.arc-carousel) {
   margin-bottom: 0.45em;
 }
 
-.arc-carousel:not(.is-ready) .arc-card-supplement {
-  padding: 0 clamp(1.35rem, 3vw, 3rem) clamp(1.35rem, 3vw, 3rem);
-  color: var(--lp-text-muted);
-  font-size: 0.95rem;
-  line-height: 1.6;
-}
-
 .arc-carousel.is-ready .arc-wave-stage {
   position: relative;
   flex: 1 1 auto;
@@ -231,88 +224,4 @@ body.lp-body:has(.arc-carousel) {
 
 .arc-carousel.is-ready .arc-card-slice .arc-card-copy {
   left: calc(var(--arc-width) * var(--slice-offset));
-}
-
-.arc-carousel.is-ready .arc-card-supplement-anchor {
-  position: absolute;
-  top: 0;
-  left: 0;
-  z-index: 3;
-  width: var(--arc-supp-width);
-  pointer-events: none;
-  will-change: transform;
-}
-
-.arc-carousel.is-ready .arc-card-supplement {
-  box-sizing: border-box;
-  max-height: var(--arc-supp-max-height);
-  overflow-y: auto;
-  scrollbar-width: thin;
-  overscroll-behavior-y: contain;
-  padding: 0.25rem clamp(1rem, 2.25vw, 2.25rem);
-  color: var(--lp-text-muted);
-  font-size: clamp(0.86rem, 1.15vw, 1rem);
-  line-height: 1.55;
-  opacity: 0;
-  visibility: hidden;
-  pointer-events: none;
-  transform: translate3d(0, 8px, 0);
-  transition:
-    opacity 180ms ease-out,
-    transform 180ms ease-out,
-    visibility 0s linear 180ms;
-}
-
-.arc-carousel.is-ready .arc-card-supplement.is-settled {
-  opacity: 1;
-  visibility: visible;
-  pointer-events: auto;
-  transform: translate3d(0, 0, 0);
-  transition:
-    opacity 440ms cubic-bezier(0.22, 1, 0.36, 1),
-    transform 440ms cubic-bezier(0.22, 1, 0.36, 1),
-    visibility 0s linear 0s;
-}
-
-.lp-content .arc-card-supplement > :first-child {
-  margin-top: 0;
-}
-
-.lp-content .arc-card-supplement > :last-child {
-  margin-bottom: 0;
-}
-
-.lp-content .arc-card-supplement :is(p, li) {
-  margin: 0.35em 0;
-  font-size: inherit;
-  line-height: inherit;
-}
-
-.lp-content .arc-card-supplement img {
-  display: block;
-  max-width: 100%;
-  max-height: calc(var(--arc-supp-max-height, 12rem) - 0.75rem);
-  width: auto;
-  height: auto;
-  margin-inline: auto;
-  border-radius: 12px;
-  object-fit: cover;
-}
-
-.lp-content .arc-card-supplement img[data-pending="true"] {
-  opacity: 0;
-  transition: opacity 280ms ease-out;
-}
-
-.lp-content .arc-card-supplement img[data-pending="false"] {
-  opacity: 1;
-  transition: opacity 280ms ease-out;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .arc-carousel.is-ready .arc-card-supplement,
-  .arc-carousel.is-ready .arc-card-supplement.is-settled {
-    transform: none;
-    transition: none;
-  }
 }

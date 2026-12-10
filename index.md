@@ -22,7 +22,6 @@ description: "My personal corner of the internet — a home for writing, project
 [Contact me](mailto:aniruddha.pisolkar@gmail.com)
 
 </div>
-<div class="arc-card-supplement"></div>
 </article>
 
 <article class="arc-card">
@@ -35,7 +34,6 @@ During winter break, I'm planning to self study both AP Physics C courses (Mecha
 Follow along with that [here](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/).
 
 </div>
-<div class="arc-card-supplement"></div>
 </article>
 
 <article class="arc-card">
@@ -48,9 +46,6 @@ Right now, I'm focusing on building the following.
 - [Workspace](https://github.com/aniruddhapisolkar/Workspace): a note taking app, no AI features by default :)
 - [Ensuite](https://github.com/aniruddhapisolkar/Ensuite): all-in-one productivity app, stripped to nothing but the essentials
 - [Catlas](https://github.com/aniruddhapisolkar/Catlas): a simple interactive atlas of the world
-
-</div>
-<div class="arc-card-supplement">
 
 </div>
 </article>
@@ -66,7 +61,6 @@ Right now, I'm focusing on building the following.
 Check out the [blog](https://aniruddhapisolkar.github.io/homepage/blog/) for more info on this.
 
 </div>
-<div class="arc-card-supplement"></div>
 </article>
 
 <article class="arc-card">
@@ -81,7 +75,6 @@ When I feel like [touching grass](https://touchgrass.com/), I usually do one of 
 - rock climb
 
 </div>
-<div class="arc-card-supplement"></div>
 </article>
 
 <article class="arc-card arc-card--empty"><div class="arc-card-copy"></div></article>
