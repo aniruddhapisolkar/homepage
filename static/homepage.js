@@ -11,7 +11,7 @@
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
   const count = cards.length;
   const sliceCount = 20;
-  const faceScale = 0.75;
+  const faceScale = 0.82;
   const fullBend = 1.2; // Total sweep in radians for a card one slot off center.
   const dragFollowTau = 14;
   const wheelFollowTau = 62;
@@ -335,7 +335,7 @@
     if (!stageWidth || !stageHeight) return;
 
     const narrow = stageWidth < 640;
-    const width = Math.min(narrow ? stageWidth * 1.18 : stageWidth * 0.5, 860);
+    const width = Math.min(narrow ? stageWidth * 1.08 : stageWidth * 0.48, 860);
     const height = Math.min(width * 1.72, stageHeight * 0.97);
     cardWidth = width;
     pitch = width * faceScale + Math.max(9, Math.min(22, stageWidth * 0.015));
