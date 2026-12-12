@@ -79,7 +79,7 @@ When I feel like [touching grass](https://touchgrass.com/), I usually do one of 
 
 <article class="arc-card arc-card--empty"><div class="arc-card-copy">
 
-<img src = "static/images/index images/english coast.avif">
+<img src="static/images/index-images/english-coast.avif" alt="English coast" loading="eager">
 
 </div></article>
 

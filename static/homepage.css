@@ -79,6 +79,29 @@ body.lp-body:has(.arc-carousel) {
   min-height: 12rem;
 }
 
+.arc-card--empty .arc-card-copy {
+  padding: 0;
+  overflow: hidden;
+}
+
+.lp-content .arc-card--empty .lp-image-link {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.lp-content .arc-card--empty img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+}
+
+.arc-carousel.is-ready .arc-card--empty .arc-card-copy {
+  overflow: hidden;
+}
+
 .arc-card-copy {
   box-sizing: border-box;
   padding: clamp(1.35rem, 2.7vw, 2.75rem);
