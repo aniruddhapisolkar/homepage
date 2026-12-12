@@ -77,7 +77,11 @@ When I feel like [touching grass](https://touchgrass.com/), I usually do one of 
 </div>
 </article>
 
-<article class="arc-card arc-card--empty"><div class="arc-card-copy"></div></article>
+<article class="arc-card arc-card--empty"><div class="arc-card-copy">
+
+<a><img src = "static/images/index images/placeholder.md"></a>
+
+</div></article>
 
 <article class="arc-card arc-card--empty"><div class="arc-card-copy"></div></article>
 
