@@ -5,7 +5,7 @@ description: "Overview and checkpoint for Part V."
 
 [Guide contents](/homepage/portfolio/tsmt/)
 
-Here you begin with questions instead of assigned methods. Keep a record of examples, guesses, failed arguments, and changes of mind. An exact counterexample or a smaller claim with a proof can be a stronger result than a large claim you cannot defend.
+Now you start from questions, not assigned methods. Keep notes on examples, guesses, failed proofs, and changes of mind. A solid counterexample, or a smaller claim with a proof, can beat a big claim you cannot defend.
 
 ## Chapters in this part
 
@@ -17,8 +17,8 @@ Here you begin with questions instead of assigned methods. Keep a record of exam
 
 ## Part V checkpoint
 
-Choose an earlier result and change one condition. Write a question with a precise domain. Explore small and extreme cases, then state a conjecture and the evidence that would disprove it. Produce a proof, a counterexample, or a partial result with the remaining gap stated explicitly. Ask another person to audit the argument or reread it the next day. Record the strongest claim that survived.
+Take an earlier result and change one condition. Write a precise question with a clear domain. Try small and extreme cases. State a conjecture and what would disprove it. Finish with a proof, a counterexample, or a partial result naming the exact gap. Have someone audit it, or reread it tomorrow. Record the strongest claim that survived.
 
 ### Further challenge
 
-In a row of $n$ squares, how many ways can you choose exactly $k$ squares with no two adjacent? Make a small table and look for a pattern. Try describing a selection by the lengths of the gaps between its chosen squares. Record where your argument uses the fact that the squares form a row. Then investigate what changes when the first and last squares are adjacent too.
+In a row of $n$ squares, how many ways to choose exactly $k$ squares with none adjacent? Make a small table and look for a pattern. Try describing a choice by the gaps between chosen squares. Note where you use that the squares form a row. Then ask what changes if the first and last squares are also adjacent.

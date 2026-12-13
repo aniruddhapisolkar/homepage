@@ -7,26 +7,26 @@ description: "Chapter 33 of The Structure of Mathematical Thought."
 
 ## Start here
 
-How many pieces can $n$ straight cuts make in a sheet of paper? Sketch several cases. For zero through four cuts, the maximum counts are 1, 2, 4, 7, and 11. The increases are 1, 2, 3, and 4. What mechanism could explain them?
+How many pieces can $n$ straight cuts make in a sheet of paper? Sketch cases. For 0 to 4 cuts, the maxima are 1, 2, 4, 7, 11. Increases: 1, 2, 3, 4. What explains them?
 
 ## Worked example
 
-Treat the sheet as a convex region, such as a rectangle, and make each cut a straight line through it. The $k$th cut meets at most $k-1$ earlier cuts at distinct points inside the sheet. These points divide the cut into at most $k$ segments. Each segment splits one existing region. The maximum increase is therefore $k$.
+Take a convex sheet (say a rectangle) and straight cuts across it. Cut $k$ meets earlier cuts at most $k-1$ times inside, at distinct points. Those points split it into at most $k$ segments, and each segment splits one region. So the gain is at most $k$.
 
-To attain the bound for a fixed number of cuts, draw lines of distinct directions through the center, then move each line by a small distance. Move the lines one at a time. When placing a line, avoid the finitely many shifts that would make it pass through an intersection of two already placed lines. For each pair, a sufficiently small shift keeps its intersection near the center because their directions are distinct. There are only finitely many pairs, so you can keep every intersection inside the sheet. Now the increases attain $1,2,\dots,n$. The maximum count is $1+n(n+1)/2$.
+Can every gain be attained? Draw lines with distinct directions through the center, then nudge each line a little. Nudge one at a time, avoiding the finitely many shifts that would pass through an intersection of two placed lines. A small enough nudge keeps each pair's intersection near the center, hence inside (directions differ; pairs are finite). Now gains are $1,2,\dots,n$, total $1+n(n+1)/2$.
 
-The sketches suggested an exact claim. The intersection argument explains both the upper bound and when it is attainable.
+Sketches suggested the claim. Intersections explain the bound and when it is attainable.
 
 ## Try it
 
-- **Practice.** Predict the maximum number of pieces after six cuts. Explain what happens if all six are parallel.
-- **Stretch.** Suppose $n\ge1$ cuts all pass through the center with distinct directions. Find the number of pieces and explain exactly where the maximum-count proof loses pieces.
+- **Practice.** Predict the maximum after six cuts. What if all six are parallel?
+- **Stretch.** $n\ge1$ cuts all through the center, distinct directions. How many pieces? Where exactly does the maximum proof lose pieces?
 
 ## Check your work
 
-**Practice.** The maximum is $1+6\cdot7/2=22$. Six parallel cuts through the interior give seven pieces because each cut adds only one.
+**Practice.** Maximum $1+6\cdot7/2=22$. Six parallel cuts inside give 7 pieces: each adds one.
 
-**Stretch.** The first cut makes two pieces. Each subsequent cut meets all earlier cuts at the same point, producing only two segments and two new pieces. The total is $2n$. The loss comes from several intersections occupying one point.
+**Stretch.** First cut: 2 pieces. Each later cut meets all earlier ones at the same point, making only 2 segments and 2 new pieces. Total $2n$. The loss: many intersections share one point.
 
 ---
 

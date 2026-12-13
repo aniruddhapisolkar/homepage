@@ -7,24 +7,24 @@ description: "Chapter 31 of The Structure of Mathematical Thought."
 
 ## Start here
 
-The rule $n^2+n+41$ gives 41, 43, 47, 53, and 61 at $n=0,1,2,3,4$. Each is prime. Does the rule always give primes? At $n=41$, the value is $41\cdot43$, which is composite.
+$n^2+n+41$ gives 41, 43, 47, 53, 61 at $n=0,1,2,3,4$. All prime. Always? At $n=41$ the value is $41\cdot43$, composite.
 
 ## Worked example
 
-A **conjecture** is a precise mathematical claim you suspect is true and have yet to prove. “This looks prime often” leaves too much unspecified. “For every nonnegative integer $n$, $n^2+n+41$ is prime” has a clear domain and a clear way to fail.
+A **conjecture** is a precise claim you suspect is true but have not proved. "Looks prime often" is too vague. "For every nonnegative integer $n$, $n^2+n+41$ is prime" has a clear domain and a clear way to fail.
 
-The failed guess suggests a new question. When is the expression divisible by 41? Since it is $n(n+1)+41$, divisibility by 41 is equivalent to 41 dividing $n(n+1)$. A prime dividing a product divides at least one factor, so this occurs exactly when $n$ or $n+1$ is a multiple of 41. A guess about all primes became a precise, provable statement about one factor.
+The failure raises a sharper question: when is the expression divisible by 41? It equals $n(n+1)+41$, so 41 divides it exactly when 41 divides $n(n+1)$. A prime dividing a product divides a factor, so this happens exactly when $n$ or $n+1$ is a multiple of 41. A vague guess about all primes became a provable claim about one factor.
 
 ## Try it
 
-- **Practice.** State a precise conjecture about $n^2+n$ for all integers and prove it.
-- **Stretch.** For a prime $p$, characterize all integers $n$ for which $p$ divides $n^2+n+p$. Then find a composite $p$ for which the corresponding statement fails.
+- **Practice.** State a precise conjecture about $n^2+n$ for all integers, and prove it.
+- **Stretch.** For prime $p$, characterize all integers $n$ with $p$ dividing $n^2+n+p$. Then find a composite $p$ where that claim fails.
 
 ## Check your work
 
-**Practice.** $n^2+n=n(n+1)$ is even because one of two consecutive integers is even.
+**Practice.** $n^2+n=n(n+1)$ is even: one of two consecutive integers is even.
 
-**Stretch.** For prime $p$, $p$ divides the expression exactly when $p$ divides $n$ or $n+1$. With $p=6$ and $n=2$, the product $2\cdot3$ is divisible by 6, while neither factor is.
+**Stretch.** Prime $p$ divides the expression exactly when $p$ divides $n$ or $n+1$. Counterexample: $p=6$, $n=2$. Then $6\mid2\cdot3$, but 6 divides neither factor.
 
 ---
 

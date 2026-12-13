@@ -7,24 +7,24 @@ description: "Chapter 32 of The Structure of Mathematical Thought."
 
 ## Start here
 
-“Every odd integer is prime” sounds plausible if you look only at 3, 5, and 7. The integer 9 meets the condition and fails the conclusion. One **counterexample** settles a claim about every member of a group.
+"Every odd integer is prime" looks plausible from 3, 5, 7. But 9 is odd and not prime. One **counterexample** settles a claim about every member of a group.
 
 ## Worked example
 
-Take the statement “If positive integers $a$ and $b$ have no common factor greater than 1, and $a$ divides $bc$, then $a$ divides $c$.” Test the role of the first assumption by dropping it and keeping everything else. Choose $a=6$, $b=4$, and $c=3$. Then 6 divides 12 and 6 does not divide 3. The shared factor 2 in $a$ and $b$ supplies a factor that $c$ lacks.
+Claim: if positive integers $a,b$ share no factor $>1$, and $a$ divides $bc$, then $a$ divides $c$. Test the first assumption by dropping it, keeping the rest. Take $a=6$, $b=4$, $c=3$. Then $6\mid12$ but $6\nmid3$. The shared factor 2 in $a$ and $b$ supplies a factor $c$ lacks.
 
-This is **boundary hunting**. Choose one assumption to remove, keep the others, and search for a case that breaks the conclusion. If a candidate also violates a condition you meant to keep, discard it and try again.
+This is **boundary hunting**: drop one assumption, keep the others, search for a case breaking the conclusion. If a candidate breaks a condition you meant to keep, discard it and retry.
 
 ## Try it
 
-- **Practice.** Find a counterexample to “If $a^2>b^2$, then $a>b$” for integers. Find a restriction on both variables that repairs the implication.
-- **Stretch.** For positive integers $a$ and $b$, prove that whenever they share a factor greater than 1, there is a positive $c$ with $a$ dividing $bc$ and $a$ failing to divide $c$.
+- **Practice.** Disprove "If $a^2>b^2$ then $a>b$" for integers. Find a restriction on both variables that repairs it.
+- **Stretch.** For positive integers $a,b$ sharing a factor $>1$, prove some positive $c$ has $a\mid bc$ but $a\nmid c$.
 
 ## Check your work
 
-**Practice.** $a=-3$ and $b=2$ give $9>4$ but $-3<2$. For nonnegative $a,b$, if $a\le b$ then $a^2\le b^2$, so the implication holds.
+**Practice.** $a=-3$, $b=2$: $9>4$ but $-3<2$. Restrict to $a,b\ge0$: if $a\le b$ then $a^2\le b^2$, so the claim holds.
 
-**Stretch.** Let $d>1$ divide both $a$ and $b$. Choose $c=a/d$. Then $bc=a(b/d)$ is a multiple of $a$, while $0<c<a$ rules out divisibility of $c$ by $a$.
+**Stretch.** Let $d>1$ divide both $a$ and $b$. Take $c=a/d$. Then $bc=a(b/d)$ is a multiple of $a$, while $0<c<a$ rules out $a\mid c$.
 
 ---
 
