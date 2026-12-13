@@ -7,29 +7,29 @@ description: "Chapter 25 of The Structure of Mathematical Thought."
 
 ## Start here
 
-A shuttle carries 20 passengers per trip. In two trips it carried 40. How many will it carry in six trips? A model that assumes every trip fills all seats predicts 120. The prediction depends on demand as well as capacity.
+A shuttle carries 20 per trip, 40 in two trips. Six trips? A model assuming full buses predicts 120. The answer depends on demand, not only capacity.
 
 ## Worked example
 
-A pop-up kitchen can serve at most 30 lunches per hour. Its first two hourly sales counts are 20 and 25. Two models fit exactly.
+A kitchen serves at most 30 lunches an hour. Sales in hours 1–2: 20, then 25. Two models fit:
 
-| Assumption | Sales in hour 3 | Sales in hour 4 |
+| Assumption | Hour 3 | Hour 4 |
 |---|---:|---:|
-| Sales grow by five each hour with unlimited supply | 30 | 35 |
-| Demand grows by five each hour, and supply caps sales at 30 | 30 | 30 |
+| Sales grow by 5 each hour, supply unlimited | 30 | 35 |
+| Demand grows by 5, sales capped at 30 | 30 | 30 |
 
-Hour 3 cannot distinguish the predictions. Hour 4 can. A **model** is a set of assumptions and rules that connects a real question to a calculation. To test a model, look for an observation where plausible alternatives disagree. Also decide what the observation actually measures. Sales count completed purchases. A line of people turned away could reveal additional demand.
+Hour 3 cannot tell them apart. Hour 4 can. A **model** links a real question to a calculation through assumptions and rules. Test it where plausible alternatives disagree. Also ask what the observation measures: sales count completed purchases; a line turned away shows extra demand.
 
 ## Try it
 
-- **Practice.** A tank holds 10 liters at minute 1 and 20 at minute 2. A constant-rate model predicts 40 at minute 4. Make a second model that agrees with both observations and predicts less at minute 4.
-- **Stretch.** In the kitchen example, what additional observations would help distinguish a shortage of meals from a drop in demand when sales are 30?
+- **Practice.** A tank holds 10 L at minute 1, 20 at minute 2. A constant-rate model predicts 40 at minute 4. Build a second model fitting both points but predicting less.
+- **Stretch.** In the kitchen example, sales hit 30. What extra observations would separate "ran out of meals" from "demand dropped"?
 
 ## Check your work
 
-**Practice.** Add a tank capacity of 25 liters and let incoming water spill when full. The model predicts 25 at minute 4.
+**Practice.** Add a 25 L capacity; incoming water spills when full. Prediction at minute 4: 25.
 
-**Stretch.** Record whether the kitchen sold out, how long it stayed sold out, and how many attempted purchases it turned away. Reaching capacity by itself leaves the demand above capacity unknown.
+**Stretch.** Note if it sold out, how long, and how many purchases it turned away. Hitting capacity alone says nothing about demand above it.
 
 ---
 

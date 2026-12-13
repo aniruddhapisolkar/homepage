@@ -7,29 +7,29 @@ description: "Chapter 29 of The Structure of Mathematical Thought."
 
 ## Start here
 
-Two routes have the same average travel time. One is usually steady, and the other alternates between very fast trips and long delays. The average alone hides the difference. Ask how the observations were produced and what statistic answers your question.
+Two routes share an average travel time. One is steady; the other mixes very fast trips with long delays. The average hides this. Ask how data were produced and which statistic answers your question.
 
 ## Worked example
 
-Compare success rates for two practice methods on easy and hard problems.
+Two practice methods, success rates by difficulty:
 
 | Method | Easy | Hard | Total |
 |---|---:|---:|---:|
 | A | 9 of 10 | 30 of 100 | 39 of 110 |
 | B | 80 of 100 | 2 of 10 | 82 of 110 |
 
-A has a higher success rate within each difficulty group. B has a higher pooled rate because B attempted many more easy problems. This reversal is an example of **Simpson's paradox**. A pooled rate weights groups according to how often they appear. Whether you should compare within groups depends on the question. These counts alone also leave open whether a method caused a difference in success.
+A wins in each group. B wins overall, because B attempted far more easy problems. This reversal is **Simpson's paradox**. A pooled rate weights groups by frequency. Compare within groups or pooled depending on your question. These counts alone do not prove a method caused the difference.
 
 ## Try it
 
-- **Practice.** Compute the four within-group percentages and the two pooled percentages.
-- **Stretch.** Imagine each method is assigned to an equal mix of easy and hard problems, and the within-group rates stay the same. Predict each pooled rate. Which assumption would you test before acting on the prediction?
+- **Practice.** Compute the four within-group percentages and both pooled ones.
+- **Stretch.** Give each method an equal easy/hard mix, keeping within-group rates. Predict pooled rates. What assumption would you test before acting?
 
 ## Check your work
 
-**Practice.** For A the rates are 90%, 30%, and about 35.5%. For B they are 80%, 20%, and about 74.5%.
+**Practice.** A: 90%, 30%, $\approx$35.5% pooled. B: 80%, 20%, $\approx$74.5% pooled.
 
-**Stretch.** Equal weights give 60% for A and 50% for B. Test whether the within-group rates carry over to the new population. Check whether assignment, preparation, or differences within the difficulty groups could affect success.
+**Stretch.** Equal weights: A 60%, B 50%. Test whether within-group rates carry to the new mix, and whether assignment, preparation, or hidden differences within groups affect success.
 
 ---
 

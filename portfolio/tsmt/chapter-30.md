@@ -7,30 +7,30 @@ description: "Chapter 30 of The Structure of Mathematical Thought."
 
 ## Start here
 
-A queue grows whenever more people arrive than can be served. Even if the server works at full speed, the queue can keep growing. The result depends on how arrivals, service, and the current backlog interact.
+A queue grows whenever arrivals beat service, even at full speed. The outcome depends on arrivals, service, and the current backlog together.
 
 ## Worked example
 
-At the start of each round there are $q$ waiting customers. Four arrive, and the team serves up to five. The next queue is $\max(0,q-1)$. Starting with six people, the queues after each round are $5,4,3,2,1,0$. Once the queue is zero, arrivals are handled in the same round.
+Start a round with $q$ waiting. Four arrive; serve up to five. Next queue: $\max(0,q-1)$. From 6: $5,4,3,2,1,0$. At zero, arrivals are handled the same round.
 
-Now suppose a long queue attracts walk-up customers who assume the service is popular. When $q\ge5$, six arrive instead of four. Above the threshold the queue grows by one per round, which keeps it above the threshold. The output affects the next input. That is **feedback**. In this model, queues starting at 4 and 5 move in opposite directions.
+Now say a long queue attracts walk-ups who think service is popular: if $q\ge5$, six arrive. Above the threshold the queue grows by one each round, staying above it. Output affects next input: **feedback**. Queues starting at 4 and 5 head opposite ways.
 
 ## Try it
 
-- **Practice.** With the feedback rule, write the next three queue sizes starting from 4 and from 5.
-- **Stretch.** If a second worker raises total service capacity to six, what happens above the threshold? Find the smallest whole-number capacity that reduces every positive queue under this model.
+- **Practice.** With feedback, list the next three queue sizes from 4, and from 5.
+- **Stretch.** A second worker raises capacity to six. What happens above the threshold? Find the smallest whole-number capacity that shrinks every positive queue.
 
 ## Check your work
 
-**Practice.** From 4, the sizes are 3, 2, 1. From 5, they are 6, 7, 8.
+**Practice.** From 4: 3, 2, 1. From 5: 6, 7, 8.
 
-**Stretch.** With capacity six, a queue at or above five stays the same because arrivals equal service. Capacity seven makes every positive queue decrease, regardless of which arrival rate applies.
+**Stretch.** Capacity six: queue stays flat above the threshold (arrivals = service). Capacity seven shrinks every positive queue.
 
 ## When the parts hide the whole
 
-Three voters rank options A, B, and C. Their orders are A–B–C, B–C–A, and C–A–B, with the best option first. A beats B by two votes to one. B beats C by the same margin. C also beats A by that margin. The majority preference cycles even though each person's ranking has a fixed order.
+Three voters rank A, B, C as: A–B–C, B–C–A, C–A–B (best first). A beats B 2–1, B beats C 2–1, and C beats A 2–1. Majority preference cycles, though each ranking is fixed.
 
-This is an example of **emergence**. A rule for combining individual choices produces a property you cannot see by inspecting any one person. To check a claim about a group, write down how the group result is made and test a tiny case.
+This is **emergence**: combining rules produce group behavior no single person shows. To check a group claim, write how the group result is built and test a tiny case.
 
 ---
 

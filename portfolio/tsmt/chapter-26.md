@@ -7,24 +7,24 @@ description: "Chapter 26 of The Structure of Mathematical Thought."
 
 ## Start here
 
-How many ping-pong balls fit in a classroom? Before hunting for an exact answer, get the scale. Break the question into quantities you can estimate and write the units next to each one. This is **Fermi estimation**.
+How many ping-pong balls fit in a classroom? Get the scale first. Split it into estimable parts, with units. This is **Fermi estimation**.
 
 ## Worked example
 
-Take a classroom about 8 m long, 6 m wide, and 3 m tall. Its empty volume is about $144\,\text{m}^3$. Suppose each ball occupies roughly a cube 4 cm on a side in a loose grid. Each cube takes up about $0.04^3=0.000064\,\text{m}^3$. The quotient gives a little over two million balls in that grid model.
+Room: about 8 m by 6 m by 3 m, volume $\approx144\,\text{m}^3$. Give each ball a loose grid cube 4 cm per side: $0.04^3=0.000064\,\text{m}^3$ each. Quotient: a little over two million balls.
 
-Check by another route. You could fit about 200 ball widths along the length, 150 along the width, and 75 along the height. Multiply to get $2{,}250{,}000$. This verifies the units and arithmetic. Both routes share the same packing assumption. To test that assumption, count how many balls fit in a small box and use the count per liter as a separate estimate.
+Check another way: about 200 ball widths along the length, 150 across, 75 up. Product: $2{,}250{,}000$. Units and arithmetic check out, but both routes share the packing assumption. Test it: count balls in a small box, use balls per liter as a fresh estimate.
 
 ## Try it
 
-- **Practice.** Estimate how many one-liter bottles a school of 800 students could fill if each used about 0.6 liters of water each day. State the assumption about days.
-- **Stretch.** Give a plausible low and high daily estimate if the school has 750–850 students present and each uses 0.4–0.8 liters. Which range contributes the larger relative uncertainty?
+- **Practice.** Estimate one-liter bottles a school of 800 students could fill if each uses $\approx$0.6 L of water per day. State your day assumption.
+- **Stretch.** With 750–850 students present and 0.4–0.8 L each, give a low–high range. Which range adds more relative uncertainty?
 
 ## Check your work
 
-**Practice.** One school day gives $800\cdot0.6=480$ liters, or 480 one-liter bottles' worth.
+**Practice.** One day: $800\cdot0.6=480$ L, i.e. 480 one-liter bottles' worth.
 
-**Stretch.** The stated ranges imply 300–680 liters. The per-student estimate varies by a factor of 2. Attendance varies by a factor of $850/750$, so consumption per student accounts for the larger relative variation.
+**Stretch.** Range: 300–680 L. Per-student use varies by a factor of 2; attendance by $850/750$. Per-student use dominates.
 
 ---
 
