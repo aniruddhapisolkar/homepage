@@ -5,7 +5,7 @@ description: "Overview and checkpoint for Part II."
 
 [Guide contents](/homepage/portfolio/tsmt/)
 
-You have the basics of definitions and proof. Now build a set of approaches for problems that give you no method. When you solve one, write down the clue that suggested your first useful move.
+You know definitions and proof. Now build moves for problems that do not tell you the method. When you solve one, note the clue that suggested your first useful step.
 
 ## Chapters in this part
 
@@ -23,10 +23,10 @@ You have the basics of definitions and proof. Now build a set of approaches for 
 
 ## Part II checkpoint
 
-Choose any 11 distinct integers from 1 through 20. Prove that some two sum to 21. Then give ten choices with no such pair. Try to derive the boxes from the desired sum before recalling the method's name. In your review, explain which half proves the guarantee and which shows the number of choices is sharp.
+Pick any 11 distinct integers from 1 to 20. Prove two of them sum to 21. Then give 10 choices with no such pair. Work out the boxes from the target sum before naming the method. In your review, say which half proves the guarantee and which shows 10 is best possible.
 
 ### Further challenge
 
-Start with a row of $n$ tails. A move flips two **adjacent** coins. Characterize exactly which final patterns are reachable. A parity argument gives a necessary condition. For the other direction, pair off the desired heads and ask what happens when you flip every adjacent pair along the interval between two paired positions.
+Start with $n$ tails. A move flips two **adjacent** coins. Which final patterns can you reach? Parity gives a needed condition. For the rest, pair off the wanted heads and flip each adjacent pair between paired positions.
 
 Next: [Part III — Advanced Mathematical Thinking](/homepage/portfolio/tsmt/part-iii/)

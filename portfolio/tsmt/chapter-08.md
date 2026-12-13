@@ -7,24 +7,24 @@ description: "Chapter 8 of The Structure of Mathematical Thought."
 
 ## Start here
 
-A row of coins starts all tails. A move flips exactly two coins. Can you get exactly one head? After any move, the head count changes by $-2$, 0, or 2. It remains even, so one head is unreachable.
+Coins start all tails. A move flips exactly two. Can you get exactly one head? Each move changes the head count by $-2$, 0, or 2. It stays even, so one head is impossible.
 
 ## Worked example
 
-A value preserved by every legal move is an **invariant**. Here the value is parity, which records whether a count is even or odd. Look for a simpler value when the exact state changes too much to track.
+A value that every legal move preserves is an **invariant**. Here it is parity: whether the count is even or odd. Use a simpler value when the full state is too much to track.
 
-A **monovariant** changes only one way. Start with any pile of stones. If every legal move removes at least one stone, the pile size strictly decreases. Since the count is a nonnegative integer, the process must stop. The lower bound and the strict decrease both matter. A real-valued quantity can halve forever.
+A **monovariant** only moves one way. Take a pile of stones. If each move removes at least one stone, the pile strictly shrinks. It cannot shrink forever below 0, so the process must stop. Both facts matter: a real-valued quantity can halve forever.
 
 ## Try it
 
 - **Practice.** Start at 5. Each move adds or subtracts 6. Can you reach 28? Find an invariant that rules it out.
-- **Stretch.** Remove opposite corners from an $8\times8$ chessboard. Can you cover all remaining squares with dominoes, each covering two adjacent squares?
+- **Stretch.** Remove opposite corners from an $8\times8$ chessboard. Can dominoes (each covering two adjacent squares) cover the rest?
 
 ## Check your work
 
-**Practice.** The remainder upon division by 6 is always 5. The remainder of 28 is 4.
+**Practice.** Remainder mod 6 is always 5. But 28 leaves remainder 4.
 
-**Stretch.** The removed corners have the same color. Every domino covers one square of each color, so a tiling would require equal numbers of the two colors. The remaining counts are 30 and 32.
+**Stretch.** The removed corners share a color. Each domino covers one square of each color, so a tiling needs equal counts. But 30 remain of one color, 32 of the other.
 
 ---
 

@@ -7,24 +7,24 @@ description: "Chapter 12 of The Structure of Mathematical Thought."
 
 ## Start here
 
-A **bijection** matches each object on one side to exactly one on the other, and vice versa. For instance, match each subset of a five-item menu with the five yes/no choices that describe it. There are $2^5=32$ subsets.
+A **bijection** pairs each object on one side with exactly one on the other, both ways. Match each subset of a 5-item menu with its five yes/no choices: $2^5=32$ subsets.
 
 ## Worked example
 
-In a club, count attendance across a week. You can count the names on each day's sign-in sheet and add the daily totals. Or you can count the days each person attended and add the personal totals. These methods agree because both count the same pairs $(\text{person},\text{day})$.
+Count club attendance in a week. Add up names on each day's sign-in sheet, or add up each person's days attended. Both count the same pairs $(\text{person},\text{day})$, so they agree.
 
-That is **double counting**. Write down one item you are counting before you count by either method. This makes it easier to catch accidental repeats or gaps.
+That is **double counting**. Name the one thing you are counting first. Then repeats and gaps are easier to spot.
 
 ## Try it
 
-- **Practice.** Six people each send one card to every other person. How many cards are there? Explain why the answer differs from the handshake count.
-- **Stretch.** In a finite group, every person has an integer number of friendships, and friendship is mutual. Prove the number of people with an odd friendship count is even.
+- **Practice.** Six people each send one card to every other person. How many cards? Why is this not the handshake count?
+- **Stretch.** In a finite group with mutual friendship, prove the number of people with an odd friendship count is even.
 
 ## Check your work
 
-**Practice.** There are $6\cdot5=30$ cards. A card from Ana to Bo is distinct from a card from Bo to Ana.
+**Practice.** $6\cdot5=30$ cards. Ana-to-Bo differs from Bo-to-Ana.
 
-**Stretch.** Count friendship ends. The sum of the individual counts is twice the number of friendships, hence even. The even counts contribute an even total, so the number of odd counts must be even.
+**Stretch.** Count friendship ends. The total is twice the number of friendships, hence even. Even counts add to an even total, so odd counts must occur an even number of times.
 
 ---
 

@@ -7,24 +7,24 @@ description: "Chapter 15 of The Structure of Mathematical Thought."
 
 ## Start here
 
-A problem about who can reach whom by road may be easier on a sketch. A problem about area may be easier in algebra. A **representation** is how you choose to describe the objects and relationships.
+"Who can reach whom by road" is easier on a sketch. Area may be easier in algebra. A **representation** is how you describe the objects and links.
 
 ## Worked example
 
-Find real numbers $x,y$ with $x+y=10$ and $xy=21$. The two numbers sit equally far from their average, 5. Write $x=5+t$ and $y=5-t$. The product becomes $25-t^2$. Setting it to 21 gives $t^2=4$, so $t=2$ or $t=-2$. The ordered pairs are $(7,3)$ and $(3,7)$.
+Find $x,y$ with $x+y=10$, $xy=21$. The numbers sit equally far from their average, 5. Write $x=5+t$, $y=5-t$. Their product is $25-t^2$. Set it to 21: $t^2=4$, so $t=\pm2$. Pairs: $(7,3)$ and $(3,7)$.
 
-The new description builds in the sum condition. It covers all solutions because $t=x-5$ and then $y=5-t$. Check the original conditions after translating back. Some transformations, such as squaring both sides, can admit extra candidates.
+The new form builds in the sum rule, and covers every solution ($t=x-5$ gives $y=5-t$). Always recheck the original rules after translating back. Some steps, like squaring, can add false candidates.
 
 ## Try it
 
-- **Practice.** Find two numbers with sum 12 and product 32 using the same representation.
-- **Stretch.** Solve $\sqrt{x+5}=x-1$. State the restriction before squaring and check the candidates in the original equation.
+- **Practice.** Two numbers sum to 12, product 32. Use the same form.
+- **Stretch.** Solve $\sqrt{x+5}=x-1$. State the restriction before squaring; check candidates in the original equation.
 
 ## Check your work
 
-**Practice.** Write them as $6+t$ and $6-t$. Then $36-t^2=32$, so the two numbers are 4 and 8.
+**Practice.** Write $6+t$ and $6-t$. Then $36-t^2=32$, giving 4 and 8.
 
-**Stretch.** The right side must be nonnegative, so $x\ge1$. Squaring gives $x^2-3x-4=0$ and candidates $4,-1$. Only 4 respects the restriction, and $\sqrt9=3=4-1$.
+**Stretch.** The right side must be $\ge0$, so $x\ge1$. Squaring: $x^2-3x-4=0$, candidates $4,-1$. Only 4 works: $\sqrt9=3=4-1$.
 
 ---
 

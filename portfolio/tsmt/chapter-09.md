@@ -7,24 +7,24 @@ description: "Chapter 9 of The Structure of Mathematical Thought."
 
 ## Start here
 
-For two numbers $a$ and $b$, can you assume $a\le b$? You can when swapping the names leaves both the problem and its conclusion unchanged. Check what the labels mean before choosing an order.
+For numbers $a$ and $b$, can you assume $a\le b$? Yes, if swapping the names changes neither the problem nor the conclusion. Check what the labels mean first.
 
 ## Worked example
 
-To show $a+b\le 2\max(a,b)$, suppose $a\le b$. Then $a+b\le b+b$. The other ordering follows by swapping the names. This is what **without loss of generality** means.
+Show $a+b\le 2\max(a,b)$. Assume $a\le b$. Then $a+b\le b+b$. The other case follows by swapping names. That is **without loss of generality**.
 
-Now suppose you are given $a+b=10$ and $a$ is a multiple of 3. Swapping $a$ and $b$ can break the condition about $a$. The pair $(6,4)$ is allowed, but $(4,6)$ is excluded. An apparent symmetry can disappear as soon as one label has a special role.
+But suppose $a+b=10$ and $a$ is a multiple of 3. Swapping can break the rule about $a$: $(6,4)$ is allowed, $(4,6)$ is not. Symmetry vanishes when one label has a special role.
 
 ## Try it
 
-- **Practice.** Two fair coins are flipped. Use symmetry to explain why “first heads, second tails” and “first tails, second heads” have equal probabilities. Assume independent flips.
-- **Stretch.** Show that among any six people, some three are either all mutual acquaintances or all mutual strangers. Assume acquaintance is symmetric. Pick one person and look at their five relationships.
+- **Practice.** Two fair coins flip. By symmetry, why do "first heads, second tails" and "first tails, second heads" have equal probability? Assume independent flips.
+- **Stretch.** Among any six people, some three are all mutual acquaintances or all mutual strangers (assume acquaintance is symmetric). Pick one person and look at their five relationships.
 
 ## Check your work
 
-**Practice.** Swapping the flips exchanges the two outcomes and preserves their probabilities. Each has probability $1/4$.
+**Practice.** Swapping the flips swaps the two outcomes but keeps each probability. Each is $1/4$.
 
-**Stretch.** The chosen person has at least three relationships of one kind. Suppose they know three people. If any two of those three know each other, those two and the chosen person form an acquaintance triple. Otherwise the three form a stranger triple. If the chosen person has three stranger relationships, swap the words “acquaintance” and “stranger” throughout.
+**Stretch.** The person has at least three relationships of one kind. Say they know three people. If two of those know each other, they plus the person form an acquaintance triple. Else those three are mutual strangers. For three stranger relationships, swap the words "acquaintance" and "stranger".
 
 ---
 

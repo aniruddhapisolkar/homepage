@@ -7,26 +7,26 @@ description: "Chapter 13 of The Structure of Mathematical Thought."
 
 ## Start here
 
-If 13 people each choose a favorite month, some month must be chosen by at least two people. If every month were chosen at most once, the total could be at most 12.
+If 13 people each pick a favorite month, some month gets at least two picks. With at most one per month, the total would be at most 12.
 
 ## Worked example
 
-Choose six distinct integers from 1 through 10. At least two are consecutive. To see why, put the integers into five boxes.
+Pick six distinct integers from 1 to 10. Two must be consecutive. Use five boxes:
 
 $$(1,2),\quad(3,4),\quad(5,6),\quad(7,8),\quad(9,10).$$
 
-Six choices in five boxes force one box to contain two choices. Its two members are consecutive. The interesting work was designing boxes that make a collision prove the desired claim.
+Six picks in five boxes put two in one box, and those two are consecutive. The real work was choosing boxes where a collision proves the claim.
 
 ## Try it
 
-- **Practice.** Prove that among eight integers, some two differ by a multiple of 7.
-- **Stretch.** Pick any $n+1$ distinct integers from 1 through $2n$, with $n\ge1$. Prove one picked integer divides another. Try repeatedly dividing each chosen integer by 2 while it is even.
+- **Practice.** Among eight integers, prove two differ by a multiple of 7.
+- **Stretch.** Pick any $n+1$ distinct integers from 1 to $2n$ ($n\ge1$). Prove one divides another. Hint: divide by 2 while even.
 
 ## Check your work
 
-**Practice.** Use the seven possible remainders modulo 7 as boxes. Two integers with the same remainder differ by a multiple of 7.
+**Practice.** Box by remainder mod 7 (seven boxes). Same remainder means difference is a multiple of 7.
 
-**Stretch.** Each chosen number has the form $2^k m$, with $m$ odd. There are only $n$ possible odd values of $m$ up to $2n$. Two choices share $m$, so the smaller divides the larger.
+**Stretch.** Write each pick as $2^k m$ with $m$ odd. Only $n$ odd values of $m$ lie up to $2n$, so two picks share $m$; the smaller then divides the larger.
 
 ---
 

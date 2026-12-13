@@ -7,31 +7,31 @@ description: "Chapter 7 of The Structure of Mathematical Thought."
 
 ## Start here
 
-A pen and a notebook cost $8 together. What does each cost? You can give many answers, such as $2 and $6 or $3 and $5. The information fixes the total and still leaves room to choose a price.
+A pen and notebook cost $8 together. What does each cost? Many answers fit: $2 and $6, $3 and $5. The total is fixed, but a price is still free to choose.
 
 ## Worked example
 
-Now suppose the notebook costs $2 more than the pen. Name the four parts of the problem.
+Now say the notebook costs $2 more than the pen. Name the parts first:
 
 | Part | In this problem |
 |---|---|
-| Given | A total of $8 and a difference of $2 |
+| Given | Total $8; difference $2 |
 | Goal | The two prices |
-| Constraints | Prices must have the stated sum and difference |
-| Freedom | You can choose one price before applying the total |
+| Rules | Sum and difference must match |
+| Freedom | Choose one price, then use the total |
 
-Subtract the notebook's extra $2 from the total. The $6 left is twice the pen price, so the pen costs $3 and the notebook $5. Check both conditions. Ask what form the answer should take before solving. Finding one possibility, listing every possibility, and showing there is no possibility require different arguments.
+Take the extra $2 off the total: $6 left is twice the pen, so pen $3, notebook $5. Check both rules. Before solving, ask what form the answer takes. Finding one possibility, listing all, and showing none each need a different argument.
 
 ## Try it
 
-- **Practice.** There are 12 red and blue tokens, with more red than blue and at least one of each. Is the number of red tokens determined? List every possible count.
-- **Stretch.** Add one condition about the difference between the counts that gives a unique answer. Then choose a different difference that makes the problem impossible. Explain the difference between the two cases.
+- **Practice.** 12 red and blue tokens, more red than blue, at least one of each. Is the red count fixed? List every option.
+- **Stretch.** Add a difference rule that makes the answer unique. Then pick a different difference that makes it impossible. Why do the cases differ?
 
 ## Check your work
 
-**Practice.** The red count can be 7, 8, 9, 10, or 11. Each leaves a smaller positive blue count.
+**Practice.** Red can be 7, 8, 9, 10, or 11. Each leaves a smaller, positive blue count.
 
-**Stretch.** A difference of 2 gives 7 and 5. A difference of 3 is impossible because the difference and the sum of two integers differ by twice the smaller number. They must have the same parity.
+**Stretch.** Difference 2 gives 7 and 5. Difference 3 is impossible: sum and difference of two integers differ by twice the smaller one, so they share parity.
 
 ---
 
