@@ -7,28 +7,28 @@ description: "Chapter 22 of The Structure of Mathematical Thought."
 
 ## Start here
 
-An exact value can be expensive to find. Two simple bounds can still tell you how the value grows when the input gets large. **Asymptotic reasoning** compares growth at large input sizes.
+An exact value can be costly. Two simple bounds can still show how a value grows for large inputs. **Asymptotic reasoning** compares growth at large sizes.
 
 ## Worked example
 
-Let $H_k=1+1/2+\cdots+1/k$. At $k=8$, group the terms after 1 in blocks with indices 2, then 3 through 4, then 5 through 8. Each block after 1 adds between $1/2$ and 1. For example, the last block has four terms, each at least $1/8$ and at most $1/4$.
+Let $H_k=1+1/2+\cdots+1/k$. At $k=8$, group terms after 1 into blocks: indices 2; 3–4; 5–8. Each block adds between $1/2$ and 1. The last block has four terms, each between $1/8$ and $1/4$.
 
-For $k=2^m$ there are $m$ such blocks. Block $j$ has $2^{j-1}$ terms, with denominators greater than $2^{j-1}$ and at most $2^j$. Thus
+For $k=2^m$ there are $m$ blocks. Block $j$ has $2^{j-1}$ terms, denominators above $2^{j-1}$ and at most $2^j$. So
 
 $$1+m/2\le H_{2^m}\le1+m.$$
 
-Doubling the cutoff adds only one block. Both bounds show logarithmic growth, because $m$ is the number of doublings needed to reach $2^m$. Compare an arbitrary cutoff with the powers of two on either side.
+Each doubling adds one block. Both bounds say logarithmic growth: $m$ counts the doublings to reach $2^m$. For other cutoffs, compare with the nearest powers of two.
 
 ## Try it
 
-- **Practice.** Use the bounds above to put $H_{32}$ in an interval.
-- **Stretch.** Prove that $1+1/4+1/9+\cdots+1/n^2\le2$ for every positive integer $n$. Compare $1/k^2$ with $1/(k(k-1))$ when $k\ge2$ and look for cancellation.
+- **Practice.** Bound $H_{32}$ using the formulas above.
+- **Stretch.** Prove $1+1/4+1/9+\cdots+1/n^2\le2$ for every positive integer $n$. Compare $1/k^2$ with $1/(k(k-1))$ for $k\ge2$; look for cancellation.
 
 ## Check your work
 
-**Practice.** Since $32=2^5$, the interval is $[3.5,6]$.
+**Practice.** $32=2^5$, so the interval is $[3.5,6]$.
 
-**Stretch.** $1/k^2\le 1/(k(k-1))=1/(k-1)-1/k$. Summing the differences from 2 to $n$ leaves $1-1/n$. Add the first term to get at most $2-1/n$.
+**Stretch.** $1/k^2\le1/(k(k-1))=1/(k-1)-1/k$. Summing from 2 to $n$ telescopes to $1-1/n$. Add the first term: at most $2-1/n$.
 
 ---
 

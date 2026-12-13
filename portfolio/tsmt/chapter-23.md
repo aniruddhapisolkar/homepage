@@ -7,26 +7,26 @@ description: "Chapter 23 of The Structure of Mathematical Thought."
 
 ## Start here
 
-A drawing can make a fact easy to discover. Algebra can make it easy to generalize. Comparing the two helps you see which step does the work.
+A picture can reveal a fact. Algebra can generalize it. Comparing the two shows which step does the work.
 
 ## Worked example
 
-Take an $n\times n$ square of unit cells. Add a row of $n$ cells, a column of $n$ cells, and one corner cell to make the next square. The extra cells total $2n+1$. Algebra gives the same fact.
+Take an $n\times n$ square of cells. Add a row of $n$, a column of $n$, and one corner cell to get the next square. Extra cells: $2n+1$. Algebra agrees:
 
 $$(n+1)^2-n^2=2n+1.$$
 
-The picture shows why the terms are two strips and a corner. The algebra confirms the equality and suggests a new question. If both sides grow by $k$ units instead of 1, how many cells are added?
+The picture shows the two strips and the corner. Algebra confirms it and raises a question: if the side grows by $k$ instead of 1, how many cells are added?
 
 ## Try it
 
-- **Practice.** Answer the new question in both ways. Assume $n,k$ are positive integers.
-- **Stretch.** Use a pairing argument and a picture of dots to explain why $1+2+\cdots+n=n(n+1)/2$. Explain where the factor of 2 appears in each version.
+- **Practice.** Answer that question both ways. $n,k$ positive integers.
+- **Stretch.** With pairing and a dot picture, explain why $1+2+\cdots+n=n(n+1)/2$. Where does the factor 2 appear in each version?
 
 ## Check your work
 
-**Practice.** The strips have $nk$ cells each and the new corner has $k^2$, so the total is $2nk+k^2$. Expanding $(n+k)^2-n^2$ gives the same expression.
+**Practice.** Two $nk$ strips plus a $k^2$ corner: $2nk+k^2$. Expanding $(n+k)^2-n^2$ gives the same.
 
-**Stretch.** Pair forward and reverse lists to get $n$ pairs of sum $n+1$. For the picture, draw left-aligned rows of lengths $1,2,\dots,n$. A second copy rotated by $180^\circ$ fills the complementary space in an $n\times(n+1)$ rectangle. In each case the construction counts two copies of the original sum.
+**Stretch.** Pair forward and reverse lists: $n$ pairs, each summing to $n+1$. Picture: left-aligned rows of lengths $1,\dots,n$; a copy rotated $180^\circ$ fills the rest of an $n\times(n+1)$ rectangle. Both count two copies of the sum.
 
 ---
 

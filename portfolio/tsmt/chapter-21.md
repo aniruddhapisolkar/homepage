@@ -7,30 +7,30 @@ description: "Chapter 21 of The Structure of Mathematical Thought."
 
 ## Start here
 
-Suppose 1 in 100 emails is spam. A filter flags nearly all spam, but it also flags some ordinary emails. To judge a flag, you need to compare the number of true flags with the total number of flags.
+Suppose 1 in 100 emails is spam. A filter flags nearly all spam, plus some normal mail. To judge a flag, compare true flags with *all* flags.
 
 ## Worked example
 
-Imagine 2,000 emails in the given proportions. Suppose there are 20 spam emails and the filter flags 18 of them. Suppose it also flags 5% of the 1,980 ordinary emails, which is 99. Among 117 flags, only 18 are spam, or about 15%.
+Picture 2,000 emails. Spam: 20, of which the filter flags 18. Normal: 1,980, of which it flags 5%, that is 99. Of 117 flags, only 18 are spam: about 15%.
 
-The spam rate before seeing the flag is the **base rate**. The chance of spam among flagged emails is a **conditional probability**, calculated within the flagged group. Writing down the group in the denominator prevents you from confusing “flagged among spam” with “spam among flagged.”
+The spam rate before seeing a flag is the **base rate**. The spam chance among flagged mail is a **conditional probability**, computed inside the flagged group. Naming the denominator group stops you mixing up "flagged among spam" with "spam among flagged".
 
 ## Try it
 
-- **Practice.** An audit finds 20 faulty parts in a lot of 200. A scanner flags 16 faulty parts and 18 good parts. What fraction of flagged parts are faulty?
-- **Stretch.** You draw two cards without replacement from a deck of ten cards, three of them red. What is the expected number of red cards drawn? The expected number is the long-run average over repeated draws. Does the calculation need the draws to be independent?
+- **Practice.** An audit finds 20 faulty parts in 200. A scanner flags 16 faulty parts and 18 good ones. What fraction of flagged parts are faulty?
+- **Stretch.** Draw two cards without replacement from ten cards, three red. What is the expected number of red cards? (Expected value = long-run average.) Do the draws need to be independent?
 
 ## Check your work
 
-**Practice.** There are 34 flags and 16 flagged faulty parts, so the fraction is $16/34=8/17$.
+**Practice.** 34 flags, 16 faulty: $16/34=8/17$.
 
-**Stretch.** Each draw position has a $3/10$ chance of being red. Count 1 for red and 0 otherwise in each position. The average of the sum is the sum of the averages, $3/10+3/10=3/5$. The draws are dependent, but adding these averages does not require independence.
+**Stretch.** Each position is red with chance $3/10$. Score 1 for red, 0 else. Average of the total = sum of averages $=3/10+3/10=3/5$. No independence needed for adding averages.
 
 ## Use an average to prove existence
 
-Can you color the vertices of any finite graph without loops red or blue so at least half its edges join different colors? Assign the colors independently by fair coin flips. For each edge, the two ends get different colors with probability $1/2$. Count 1 when an edge crosses between colors and 0 otherwise. Adding these averages gives an expected crossing count of half the edges, even though crossing events can depend on one another.
+Can any finite graph's vertices be colored red/blue so at least half its edges join different colors? Color each vertex by fair coin flip. Each edge crosses colors with probability $1/2$. Score 1 for a crossing edge, 0 else; expected crossings = half the edges, even though edges are not independent.
 
-If every coloring had fewer crossings than the average, their average would be smaller too. So at least one coloring reaches half. This is the **probabilistic method**. Use a random construction to prove some choice works. The proof here tells you such a coloring exists.
+If every coloring scored below the average, so would their average. So some coloring reaches half. This is the **probabilistic method**: use a random construction to prove a good choice exists (here, that such a coloring exists).
 
 ---
 

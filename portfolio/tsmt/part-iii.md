@@ -5,7 +5,7 @@ description: "Overview and checkpoint for Part III."
 
 [Guide contents](/homepage/portfolio/tsmt/)
 
-This part combines earlier moves. Work through the first example in each chapter, then try the stretch problem before checking it. When you get stuck, identify the specific thing you need, such as a better bound or a way to translate the problem.
+This part mixes earlier moves. Do the first example in each chapter, try the stretch before checking it, and when stuck name what you lack: a better bound, a translation, and so on.
 
 ## Chapters in this part
 
@@ -19,10 +19,10 @@ This part combines earlier moves. Work through the first example in each chapter
 
 ## Part III checkpoint
 
-Find the largest product of two positive integers whose sum is 17. Prove your result with an exchange argument and then with a bound. Change the sum to an arbitrary integer $n\ge2$ and explain how the best pair depends on whether $n$ is odd or even. Compare what each proof reveals about equality.
+Find the largest product of two positive integers summing to 17. Prove it two ways: an exchange argument, then a bound. Now let the sum be any integer $n\ge2$. How does the best pair depend on odd vs even? Compare what each proof says about equality.
 
 ### Further challenge
 
-Prove the coloring claim from Chapter [21](/homepage/portfolio/tsmt/chapter-21/) without using chance. Pick a coloring with as many crossing edges as possible. What would happen if you changed one vertex's color? Show that each vertex must have at least half its neighbors in the other color, then count the ends of the crossing edges. Compare the local guarantee you get here with the existence argument from probability.
+Prove the coloring claim from Chapter [21](/homepage/portfolio/tsmt/chapter-21/) without chance. Pick a coloring with the most crossing edges. If you flipped one vertex's color, what would happen? Show each vertex has at least half its neighbors in the other color, then count crossing-edge ends. Compare this local guarantee with the probability proof.
 
 Next: [Part IV — Applied Mathematical Reasoning](/homepage/portfolio/tsmt/part-iv/)
