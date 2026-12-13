@@ -82,12 +82,15 @@ body.lp-body:has(.arc-carousel) {
 .arc-card--empty .arc-card-copy {
   padding: 0;
   overflow: hidden;
+  border-radius: 20px;
 }
 
 .lp-content .arc-card--empty .lp-image-link {
   display: block;
   width: 100%;
   height: 100%;
+  border-radius: 20px;
+  overflow: hidden;
 }
 
 .lp-content .arc-card--empty img {
@@ -96,10 +99,19 @@ body.lp-body:has(.arc-carousel) {
   height: 100%;
   max-width: none;
   object-fit: cover;
+  border-radius: 20px;
 }
 
 .arc-carousel.is-ready .arc-card--empty .arc-card-copy {
+  width: var(--arc-width);
+  height: var(--arc-height);
+  border-radius: var(--arc-radius, 20px);
   overflow: hidden;
+}
+
+.arc-carousel.is-ready .arc-card--empty .lp-image-link,
+.arc-carousel.is-ready .arc-card--empty img {
+  border-radius: var(--arc-radius, 20px);
 }
 
 .arc-card-copy {

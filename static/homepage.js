@@ -365,6 +365,7 @@
 
     stage.style.setProperty("--arc-width", `${width}px`);
     stage.style.setProperty("--arc-height", `${height}px`);
+    stage.style.setProperty("--arc-radius", `${cornerRadius}px`);
     render();
   }
 
