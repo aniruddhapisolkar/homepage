@@ -5,7 +5,7 @@ description: "Overview and checkpoint for Part I."
 
 [Guide contents](/homepage/portfolio/tsmt/)
 
-Start with small problems you can work through on paper. By the end of this part, you should be able to say exactly what a claim means, decide what would prove it, and write an argument someone else can check.
+Start with small problems on paper. By the end, you should be able to say what a claim means, what would prove it, and write an argument others can check.
 
 ## Chapters in this part
 
@@ -18,10 +18,10 @@ Start with small problems you can work through on paper. By the end of this part
 
 ## Part I checkpoint
 
-Prove that among any three integers, two have an even sum. First define even and odd. Then explain why some two integers must share a parity (both even or both odd), and prove their sum is even in each case. Finally, show why the claim can fail with two integers. You are ready to move on when your proof covers every case and your counterexample respects the new rules.
+Prove: among any three integers, two have an even sum. First define even and odd. Then show why two of the three must share a parity (both even or both odd), and why their sum is even. Finally, show the claim fails for two integers. You are ready when your proof covers every case and your counterexample obeys the rules.
 
 ### Further challenge
 
-Which positive integers can be written as the difference of two integer squares? Find a rule and prove both directions. Try listing square remainders upon division by 4. For the cases that work, look at differences of squares whose bases are one or two apart.
+Which positive integers are the difference of two integer squares? Find a rule and prove both ways. Hint: list square remainders mod 4. For cases that work, try squares whose bases are 1 or 2 apart.
 
 Next: [Part II — Problem-Solving Principles](/homepage/portfolio/tsmt/part-ii/)
