@@ -45,7 +45,7 @@ Right now, I'm focusing on building the following.
 
 - [Workspace](https://github.com/aniruddhapisolkar/Workspace): a note taking app, no AI features by default :)
 - [Ensuite](https://github.com/aniruddhapisolkar/Ensuite): all-in-one productivity app, stripped to nothing but the essentials
-- [Catlas](https://github.com/aniruddhapisolkar/Catlas): a simple interactive atlas of the world
+- [Catlas](https://aniruddhapisolkar.github.io/Catlas/): a simple interactive atlas of the world
 
 </div>
 </article>
