@@ -1,5 +1,5 @@
 ---
-title: "Engineering mathematical learning"
+title: "Engineering Mathematical Learning"
 ---
 
 Friday - Nov 20 2026
