@@ -56,6 +56,7 @@ code, pre, kbd, samp {
 h1, h2, h3 { letter-spacing: -0.045em; font-weight: 650; }
 h1 { line-height: 1.2; }
 .lp-nav {
+  z-index: 500;
   border-bottom: 1px solid var(--lp-border);
   background: #0d0c0be6;
 }
