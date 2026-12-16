@@ -1,5 +1,5 @@
 ---
-title: "My language learning experiment"
+title: "My Language Learning Experiment"
 ---
 
 Friday - Nov 20 2026
