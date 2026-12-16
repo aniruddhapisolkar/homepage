@@ -70,6 +70,25 @@
     };
   });
 
+  const pagination = document.createElement("nav");
+  pagination.className = "arc-pagination";
+  pagination.setAttribute("aria-label", "Choose a homepage card");
+  const dots = cards.map((card, i) => {
+    const dot = document.createElement("button");
+    dot.type = "button";
+    dot.className = "arc-dot";
+    const label = card.querySelector("h2")?.textContent.trim() || `Card ${i + 1}`;
+    dot.setAttribute("aria-label", `Show ${label}`);
+    dot.addEventListener("click", () => {
+      const anchor = mode === "settle" ? Math.round(target) : Math.round(position);
+      const distance = wrap(i - anchor + count / 2) - count / 2;
+      goTo(anchor + distance);
+    });
+    pagination.append(dot);
+    return dot;
+  });
+  carousel.append(pagination);
+
   let position = 0;
   let target = 0;
   let velocity = 0; // Cards per millisecond.
@@ -118,6 +137,10 @@
       card.setAttribute("aria-hidden", String(!current));
       copies[i].inert = !current;
       copies[i].tabIndex = current && !card.classList.contains("arc-card--empty") ? 0 : -1;
+    });
+    dots.forEach((dot, i) => {
+      if (i === index) dot.setAttribute("aria-current", "true");
+      else dot.removeAttribute("aria-current");
     });
   }
 
@@ -336,7 +359,7 @@
 
     const narrow = stageWidth < 640;
     const width = Math.min(narrow ? stageWidth * 1.08 : stageWidth * 0.48, 860);
-    const height = Math.min(width * 1.72, stageHeight * 0.97);
+    const height = Math.min(width * 1.72, stageHeight * 0.96);
     cardWidth = width;
     pitch = width * faceScale + Math.max(9, Math.min(22, stageWidth * 0.015));
     cardHeight = height;
