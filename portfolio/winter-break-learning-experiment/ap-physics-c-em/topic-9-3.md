@@ -59,6 +59,56 @@ analogous to projectile motion with electric force replacing gravity.
 
 Energy conservation needs only a conservative static field, not a uniform one; time-varying fields can do path-dependent work.
 
+## Practice questions
+
+1. Find the ratio of speeds of an electron and a negative hydrogen ion (one having an extra electron) accelerated through the same voltage, assuming non-relativistic final speeds. Take the mass of the hydrogen ion to be $1.67×10^{-27}kg$.
+
+2. An evacuated tube uses an accelerating voltage of 40 kV to accelerate electrons to hit a copper plate and produce X-rays. Non-relativistically, what would be the maximum speed of these electrons?
+
+3. An electron is to be accelerated in a uniform electric field having a strength of $2.00×10^6V/m$. (a) What energy in keV is given to the electron if it is accelerated through 0.400 m? (b) Over what distance would it have to be accelerated to increase its energy by 50.0 GeV?
+
+4. Singly charged gas ions are accelerated from rest through a voltage of 13.0 V. How would doubling the accelerating voltage affect the final speed for ions starting from rest?
+
+**Questions 5–12**  
+An electron starts from rest at a plate at zero potential and travels to a plate at $+V$ a distance $d$ away in a uniform field. Assume nonrelativistic motion.
+
+5. Determine the change in electric potential energy.
+
+6. Derive the final speed.
+
+7. Find speed halfway across.
+
+8. Sketch kinetic energy against distance.
+
+9. Sketch speed against distance.
+
+10. How does doubling separation at fixed voltage affect transit time?
+
+11. What initial speed would a proton need to just reach the positive plate from the same starting point?
+
+12. Which plot of final electron speed data versus voltage could measure charge-to-mass ratio?
+
+**Questions 13–20**  
+A particle of mass $m$ and charge $+q$ approaches a fixed positive charge $Q$ head-on from far away at speed $u$.
+
+13. Derive the closest approach distance.
+
+14. How does doubling speed affect that distance?
+
+15. Find the speed at twice the minimum radius.
+
+16. Sketch kinetic and potential energies against radius.
+
+17. Determine acceleration at closest approach.
+
+18. Compare incoming and outgoing speeds at the same radius.
+
+19. Could the particle stop momentarily on a path with nonzero angular momentum? Justify.
+
+20. How would allowing the source to recoil change the energy balance?
+
+*Questions 1–4 adapted from OpenStax, University Physics, Vol. 2 ([Ch. 7](https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_%28OpenStax%29/University_Physics_II_-_Thermodynamics_Electricity_and_Magnetism_%28OpenStax%29/07%3A_Electric_Potential/7.09%3A_Electric_Potential_%28Exercises%29) via Physics LibreTexts), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Wording and notation edited.*
+
 ---
 
 Previous: [9.2 Electric Potential](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-em/topic-9-2/)

@@ -55,6 +55,56 @@ In two dimensions, conserve momentum components; kinetic-energy conservation add
 
 Microscopic collisions can be elastic when no internal states are excited. A collision that increases kinetic energy releases stored energy and is an explosion, not an elastic collision.
 
+## Practice questions
+
+1. Two objects of equal mass are moving with equal and opposite velocities when they collide. Can all the kinetic energy be lost in the collision?
+
+2. Describe a system for which momentum is conserved but mechanical energy is not. Now the reverse: Describe a system for which kinetic energy is conserved but momentum is not.
+
+3. A 5.50-kg bowling ball moving at 9.00 m/s collides with a 0.850-kg bowling pin, which is scattered at an angle of 15.8° to the initial direction of the bowling ball and with a speed of 15.0 m/s. (a) Calculate the final velocity (magnitude and direction) of the bowling ball. (b) Is the collision elastic?
+
+4. A 90.0-kg ice hockey player hits a 0.150-kg puck, giving the puck a velocity of 45.0 m/s. If both are initially at rest and if the ice is frictionless, how far does the player recoil in the time it takes the puck to reach the goal 15.0 m away?
+
+5. A 100-g firecracker is launched vertically into the air and explodes into two pieces at the peak of its trajectory. If a 72-g piece is projected horizontally to the left at 20 m/s, what is the speed and direction of the other piece?
+
+6. In an elastic collision, a 400-kg bumper car collides directly from behind with a second, identical bumper car that is traveling in the same direction. The initial speed of the leading bumper car is 5.60 m/s and that of the trailing car is 6.00 m/s. Assuming that the mass of the drivers is much, much less than that of the bumper cars, what are their final speeds?
+
+7. An alpha particle ($^{4}$He) undergoes an elastic collision with a stationary uranium nucleus ($^{235}$U). What percent of the kinetic energy of the alpha particle is transferred to the uranium nucleus? Assume the collision is one-dimensional.
+
+8. You are standing on a very slippery icy surface and throw a 1-kg football horizontally at a speed of 6.7 m/ s. What is your velocity when you release the football? Assume your mass is 65 kg.
+
+9. A boy sleds down a hill and onto a frictionless ice-covered lake at 10.0 m/s. In the middle of the lake is a 1000-kg boulder. When the sled crashes into the boulder, he is propelled over the boulder and continues sliding over the ice. If the boy’s mass is 40.0 kg and the sled’s mass is 2.50 kg, what is the speed of the sled and the boulder after the collision?
+
+**Questions 10–15**  
+A cart of mass $m$ moving at $u$ hits a stationary cart of mass $2m$ on a level frictionless rail.
+
+10. Derive the common velocity if they stick.
+
+11. Find the fraction of kinetic energy lost in that case.
+
+12. Derive both final velocities for an elastic collision.
+
+13. Which collision gives the target more impulse?
+
+14. Sketch both carts’ momenta across the elastic event.
+
+15. Can the incident cart stop while conserving kinetic energy? Justify.
+
+**Questions 16–20**  
+A ball dropped from height $H$ rebounds to $H/4$. Neglect air resistance.
+
+16. Compare its speeds immediately before and after impact.
+
+17. Find the fraction of translational energy dissipated.
+
+18. Calculate the net impulse in terms of mass and height.
+
+19. Infer the average normal force for contact time $T$.
+
+20. How would you test whether the fractional energy loss stays constant across repeated bounces?
+
+*Questions 1–9 adapted from OpenStax, University Physics, Vol. 1 ([Ch. 9](https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_%28OpenStax%29/Book%3A_University_Physics_I_-_Mechanics_Sound_Oscillations_and_Waves_%28OpenStax%29/09%3A_Linear_Momentum_and_Collisions/9.E%3A_Linear_Momentum_and_Collisions_%28Exercises%29) via Physics LibreTexts), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Wording and notation edited.*
+
 ---
 
 Previous: [4.3 Conservation of Linear Momentum](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/topic-4-3/)

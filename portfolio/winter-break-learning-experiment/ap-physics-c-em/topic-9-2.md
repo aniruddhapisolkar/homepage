@@ -103,6 +103,50 @@ $$
 
 Both branches agree at the surface. For positive charge, potential decreases outward even where its chosen value becomes negative.
 
+## Practice questions
+
+1. Discuss how potential difference and electric field strength are related. Give an example.
+
+2. What is the strength of the electric field in a region where the electric potential is constant?
+
+3. If a proton is released from rest in an electric field, will it move in the direction of increasing or decreasing potential? Also answer this question for an electron and a neutron. Explain why.
+
+4. Voltage is the common word for potential difference. Which term is more descriptive, voltage or potential difference?
+
+5. If the voltage between two points is zero, can a test charge be moved between them with zero net work being done? Can this necessarily be done without exerting a force? Explain.
+
+6. What is the relationship between voltage and energy? More precisely, what is the relationship between potential difference and electric potential energy?
+
+7. Voltages are always measured between two points. Why?
+
+8. How are units of volts and electron-volts related? How do they differ?
+
+9. Show that units of V/m and N/C for electric field strength are indeed equivalent.
+
+10. What is the strength of the electric field between two parallel conducting plates separated by 1.00 cm and having a potential difference (voltage) between them of $1.50×10^4V$?
+
+11. The electric field strength between two parallel conducting plates separated by 4.00 cm is $7.50×10^4V$. (a) What is the potential difference between the plates? (b) The plate with the lowest potential is taken to be zero volts. What is the potential 1.00 cm from that plate and 3.00 cm from the other?
+
+12. The voltage across a membrane forming a cell wall is 80.0 mV and the membrane is 9.00 nm thick. What is the electric field strength? (The value is surprisingly large, but correct.) You may assume a uniform electric field.
+
+13. Two parallel conducting plates are separated by 10.0 cm, and one of them is taken to be at zero volts. (a) What is the electric field strength between them, if the potential 8.00 cm from the zero volt plate (and 2.00 cm from the other) is 450 V? (b) What is the voltage between the plates?
+
+14. Find the maximum potential difference between two parallel conducting plates separated by 0.500 cm of air, given the maximum sustainable electric field strength in air to be $3.0×10^6V/m$.
+
+15. Use the definition of potential difference in terms of electric field to deduce the formula for potential difference between $r=r_a$ and $r=r_b$ for a point charge located at the origin. Here r is the spherical radial coordinate.
+
+16. Compare the electric dipole moments of charges $±Q$ separated by a distance d and charges $±Q/2$ separated by a distance d/2.
+
+17. Would Gauss’s law be helpful for determining the electric field of a dipole? Why?
+
+18. In what region of space is the potential due to a uniformly charged sphere the same as that of a point charge? In what region does it differ from that of a point charge?
+
+19. Can the potential of a nonuniformly charged sphere be the same as that of a point charge? Explain.
+
+20. A 0.500-cm-diameter plastic sphere, used in a static electricity demonstration, has a uniformly distributed 40.0-pC charge on its surface. What is the potential near its surface?
+
+*Questions 1–20 adapted from OpenStax, University Physics, Vol. 2 ([Ch. 7](https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_%28OpenStax%29/University_Physics_II_-_Thermodynamics_Electricity_and_Magnetism_%28OpenStax%29/07%3A_Electric_Potential/7.09%3A_Electric_Potential_%28Exercises%29) via Physics LibreTexts), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Wording and notation edited.*
+
 ---
 
 Previous: [9.1 Electric Potential Energy](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-em/topic-9-1/)

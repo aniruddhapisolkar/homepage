@@ -67,6 +67,50 @@ A battery fixes $\Delta V$; an isolated capacitor fixes $Q$. Geometry or dielect
 
 To find capacitance from geometry, assign charges $\pm Q$, find the field, then integrate for the voltage magnitude. Between concentric spherical conductors, $\Delta V=\int_a^b kQ\,dr/r^2=kQ(1/a-1/b)$. Dividing $Q$ by this voltage cancels the arbitrary test charge.
 
+## Practice questions
+
+1. Does the capacitance of a device depend on the applied voltage? Does the capacitance of a device depend on the charge residing on it?
+
+2. Would you place the plates of a parallel-plate capacitor closer together or farther apart to increase their capacitance?
+
+3. The value of the capacitance is zero if the plates are not charged. True or false?
+
+4. If the plates of a capacitor have different areas, will they acquire the same charge when the capacitor is connected across a battery?
+
+5. Does the capacitance of a spherical capacitor depend on which sphere is charged positively or negatively?
+
+6. What charge is stored in a 180.0-μF capacitor when 120.0 V is applied to it?
+
+7. Find the charge stored when 5.50 V is applied to an 8.00-pF capacitor.
+
+8. Calculate the voltage applied to a 2.00-μF capacitor when it holds 3.10μC of charge.
+
+9. What voltage must be applied to an 8.00-nF capacitor to store 0.160 mC of charge?
+
+10. What capacitance is needed to store 3.00μC of charge at a voltage of 120 V?
+
+11. What is the capacitance of a large Van de Graaff generator’s terminal, given that it stores 8.00 mC of charge at a voltage of 12.0 MV?
+
+12. The plates of an empty parallel-plate capacitor of capacitance 5.0 pF are 2.0 mm apart. What is the area of each plate?
+
+13. A 60.0-pF vacuum capacitor has a plate area of $0.010m^2$. What is the separation between its plates?
+
+14. A set of parallel plates has a capacitance of 5.0µF. How much charge must be added to the plates to increase the potential difference between them by 100 V?
+
+15. Consider Earth to be a spherical conductor of radius 6400 km and calculate its capacitance.
+
+16. If the capacitance per unit length of a cylindrical capacitor is 20 pF/m, what is the ratio of the radii of the two cylinders?
+
+17. An empty parallel-plate capacitor has a capacitance of 20µF. How much charge must leak off its plates before the voltage across them is reduced by 100 V?
+
+18. If you wish to store a large amount of charge in a capacitor bank, would you connect capacitors in series or in parallel? Explain.
+
+19. What is the maximum capacitance you can get by connecting three 1.0-μF capacitors? What is the minimum capacitance?
+
+20. A 4.00-pF is connected in series with an 8.00-pF capacitor and a 400-V potential difference is applied across the pair. (a) What is the charge on each capacitor? (b) What is the voltage across each capacitor?
+
+*Questions 1–20 adapted from OpenStax, University Physics, Vol. 2 ([Ch. 8](https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_%28OpenStax%29/University_Physics_II_-_Thermodynamics_Electricity_and_Magnetism_%28OpenStax%29/08%3A_Capacitance/8.08%3A_Capacitance_%28Exercises%29) via Physics LibreTexts), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Wording and notation edited.*
+
 ---
 
 Previous: [10.2 Redistribution of Charge between Conductors](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-em/topic-10-2/)

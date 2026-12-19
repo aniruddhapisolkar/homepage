@@ -35,6 +35,53 @@ because charge cannot accumulate.
 
 Opening a series switch stops current throughout the loop; adding a parallel path lowers equivalent resistance and redistributes current.
 
+## Practice questions
+
+1. What effect will the internal resistance of a rechargeable battery have on the energy being used to recharge the battery?
+
+2. A battery with an internal resistance of r and an emf of 10.00 V is connected to a load resistor R=r. As the battery ages, the internal resistance triples. How much is the current through the load resistor reduced?
+
+3. Show that the power dissipated by the load resistor is maximum when the resistance of the load resistor is equal to the internal resistance of the battery.
+
+4. A car battery with a 12-V emf and an internal resistance of 0.050Ω is being charged with a current of 60 A. Note that in this process, the battery is being charged. (a) What is the potential difference across its terminals? (b) At what rate is thermal energy being dissipated in the battery? (c) At what rate is electric energy being converted into chemical energy?
+
+5. The label on a battery-powered radio recommends the use of rechargeable nickel-cadmium cells (nicads), although they have a 1.25-V emf, whereas alkaline cells have a 1.58-V emf. The radio has a 3.20Ω resistance. (a) Draw a circuit diagram of the radio and its batteries. Now, calculate the power delivered to the radio (b) when using nicad cells, each having an internal resistance of 0.0400Ω, and (c) when using alkaline cells, each having an internal resistance of 0.200Ω. (d) Does this difference seem significant, considering that the radio’s effective resistance is lowered when its volume is turned up?
+
+6. An automobile starter motor has an equivalent resistance of 0.0500Ω and is supplied by a 12.0-V battery with a 0.0100-Ω internal resistance. (a) What is the current to the motor? (b) What voltage is applied to it? (c) What power is supplied to the motor? (d) Repeat these calculations for when the battery connections are corroded and add 0.0900Ω to the circuit. (Significant problems are caused by even small amounts of unwanted resistance in low-voltage, high-current applications.)
+
+7. (a) What is the internal resistance of a voltage source if its terminal potential drops by 2.00 V when the current supplied increases by 5.00 A? (b) Can the emf of the voltage source be found with the information supplied?
+
+8. A 12.0-V emf automobile battery has a terminal voltage of 16.0 V when being charged by a current of 10.0 A. (a) What is the battery’s internal resistance? (b) What power is dissipated inside the battery? (c) At what rate (in °C/min) will its temperature increase if its mass is 20.0 kg and it has a specific heat of 0.300kcal/kg⋅°C, assuming no heat escapes?
+
+9. What would happen if you placed a voltmeter in series with a component to be tested?
+
+10. What is the basic operation of an ohmmeter as it measures a resistor?
+
+**Questions 11–20**  
+A cell of emf $E$ and internal resistance $r$ powers a variable load $R$.
+
+11. Draw the complete circuit.
+
+12. Derive the terminal voltage.
+
+13. Sketch terminal voltage against current.
+
+14. Which intercept gives emf?
+
+15. How can you determine internal resistance from two loaded readings?
+
+16. Predict the reading of an ideal voltmeter across the open cell.
+
+17. What happens to current when load resistance doubles?
+
+18. How does a real ammeter in series affect current?
+
+19. Why does a voltmeter across the load change its voltage?
+
+20. Given 5.8 V at 0.2 A and 5.2 V at 0.8 A, infer the cell parameters.
+
+*Questions 1–10 adapted from OpenStax, University Physics, Vol. 2 ([Ch. 10](https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_%28OpenStax%29/University_Physics_II_-_Thermodynamics_Electricity_and_Magnetism_%28OpenStax%29/10%3A_Direct-Current_Circuits/10.09%3A_Direct-Current_Circuits_%28Exercise%29) via Physics LibreTexts), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Wording and notation edited.*
+
 ---
 
 Previous: [11.1 Electric Current](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-em/topic-11-1/)

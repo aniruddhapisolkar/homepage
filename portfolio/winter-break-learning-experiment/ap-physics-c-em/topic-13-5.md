@@ -51,6 +51,56 @@ The first-order linear equation gives the exponential; initial current, final cu
 
 After switching, find the resistance seen by the inductor with ideal voltage sources replaced by wires. For a single inductor, $I(t)=I_f+(I_0-I_f)e^{-R_\mathrm{eq}t/L}$. The initial slope is $(I_f-I_0)/\tau$, so the tangent at zero meets the final horizontal level at $t=\tau$. A different discharge path can change this time.
 
+## Practice questions
+
+1. Does the time required for the current in an RL circuit to reach any fraction of its steady-state value depend on the emf of the battery?
+
+2. An inductor is connected across the terminals of a battery. Does the current that eventually flows through the inductor depend on the internal resistance of the battery? Does the time required for the current to reach its final value depend on this resistance?
+
+3. A steady current flows through a circuit with a large inductive time constant. When a switch in the circuit is opened, a large spark occurs across the terminals of the switch. Explain.
+
+4. Discuss possible practical applications of RL circuits.
+
+**Questions 5–12**  
+An ideal battery of emf $E$ is connected at time zero to an initially unenergized inductor $L$ and resistor $R$ in series.
+
+5. Write the differential equation for current.
+
+6. Find the initial current slope.
+
+7. Determine steady current.
+
+8. Solve for current versus time.
+
+9. Sketch voltage across each element.
+
+10. When does current reach 90% of its final value?
+
+11. Find stored energy after one time constant.
+
+12. Predict the effect of doubling resistance on initial slope and final current.
+
+**Questions 13–20**  
+A coil carrying current $I_0$ discharges through a resistor $R$ in a closed loop. The coil has inductance $L$ and winding resistance $r$.
+
+13. Derive the decay law.
+
+14. Find the current half-life.
+
+15. Determine initial power in the external resistor.
+
+16. Find the total heat released in that resistor.
+
+17. Sketch the logarithm of normalized current versus time.
+
+18. How can two decay trials with different resistors determine both coil parameters?
+
+19. How does neglecting winding resistance bias the inductance inferred from one decay time?
+
+20. Explain why abruptly breaking the loop can produce a large voltage.
+
+*Questions 1–4 adapted from OpenStax, University Physics, Vol. 2 ([Ch. 14](https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_%28OpenStax%29/University_Physics_II_-_Thermodynamics_Electricity_and_Magnetism_%28OpenStax%29/14%3A_Inductance/14.09%3A_Inductance_%28Exercise%29) via Physics LibreTexts), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Wording and notation edited.*
+
 ---
 
 Previous: [13.4 Inductance](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-em/topic-13-4/)

@@ -41,6 +41,57 @@ A spark can cross a small gap when the field exceeds air's breakdown strength, a
 
 Redistribution conserves charge but lowers energy; the difference becomes heat and radiation in the connecting wire.
 
+## Practice questions
+
+**Questions 1–10**  
+Two distant conducting spheres of radii $R$ and $3R$ initially carry $Q$ and zero charge respectively. They are connected by a fine wire of negligible capacitance. Ignore mutual influence.
+
+1. Which way do electrons initially move for positive $Q$?
+
+2. Write the final potential equality.
+
+3. Find both final charges.
+
+4. Compare final surface charge densities.
+
+5. Compare final surface field magnitudes.
+
+6. Compute the common potential relative to infinity.
+
+7. Determine the decrease in electrostatic energy.
+
+8. Where can the missing energy go?
+
+9. What changes if the wire has twice the resistance?
+
+10. How would initial charge $-Q$ on the larger sphere change the final charges?
+
+**Questions 11–16**  
+Two identical isolated metal spheres A and B initially carry $+8q$ and $-2q$. A third identical neutral sphere C touches A, separates, then touches B and separates. Keep uninvolved spheres far away.
+
+11. Find A’s charge after the first contact.
+
+12. Determine B’s final charge.
+
+13. Verify total charge conservation.
+
+14. Repeat with the contact order reversed.
+
+15. If C is grounded far away between contacts, what changes?
+
+16. How much charge flows to or from Earth in that variation?
+
+**Questions 17–20**  
+Two large parallel conducting plates of equal area carry net charges $+3Q$ and $-Q$. Neglect edge effects and external fields.
+
+17. Use the zero field inside each conductor to relate facing surface charges.
+
+18. Determine the charges on the outer faces.
+
+19. Find the field in the gap.
+
+20. What happens to the four surface charges if the plates are connected by wire?
+
 ---
 
 Previous: [10.1 Electrostatics with Conductors](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-em/topic-10-1/)

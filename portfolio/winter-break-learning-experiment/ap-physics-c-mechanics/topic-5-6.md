@@ -53,6 +53,53 @@ Rotational inertia is measured by applying known torque through a string on a pu
 
 Wind a string around an axle of radius $r$ and hang a mass $m$. Measure its downward acceleration $a$. Since $T=m(g-a)$, plotting $m(g-a)r$ against $a/r$ gives slope $I$ and a positive intercept for constant opposing axle friction. Using $mgr$ would overestimate the driving torque.
 
+## Practice questions
+
+1. If you were to stop a spinning wheel with a constant force, where on the wheel would you apply the force to produce the maximum negative acceleration?
+
+2. A rod is pivoted about one end. Two forces $\vec{F}$ and $- \vec{F}$ are applied to it. Under what circumstances will the rod not rotate?
+
+3. You have a grindstone (a disk) that is 90.0 kg, has a 0.340-m radius, and is turning at 90.0 rpm, and you press a steel axe against it with a radial force of 20.0 N. (a) Assuming the kinetic coefficient of friction between steel and stone is 0.20, calculate the angular acceleration of the grindstone. (b) How many turns will the stone make before coming to rest?
+
+4. Suppose you exert a force of 180 N tangential to a 0.280-m-radius, 75.0-kg grindstone (a solid disk). (a)What torque is exerted? (b) What is the angular acceleration assuming negligible opposing friction? (c) What is the angular acceleration if there is an opposing frictional force of 20.0 N exerted 1.50 cm from the axis?
+
+5. A flywheel (I = 50 kg • m$^{2}$) starting from rest acquires an angular velocity of 200.0 rad/s while subject to a constant torque from a motor for 5 s. (a) What is the angular acceleration of the flywheel? (b) What is the magnitude of the torque?
+
+6. A constant torque is applied to a rigid body whose moment of inertia is 4.0 kg • m$^{2}$ around the axis of rotation. If the wheel starts from rest and attains an angular velocity of 20.0 rad/s in 10.0 s, what is the applied torque?
+
+7. A torque of 50.0 N • m is applied to a grinding wheel (I = 20.0 kg • m$^{2}$) for 20 s. (a) If it starts from rest, what is the angular velocity of the grinding wheel after the torque is removed? (b) Through what angle does the wheel move through while the torque is applied?
+
+8. A flywheel (I = 100.0 kg • m$^{2}$) rotating at 500.0 rev/ min is brought to rest by friction in 2.0 min. What is the frictional torque on the flywheel?
+
+9. A uniform cylindrical grinding wheel of mass 50.0 kg and diameter 1.0 m is turned on by an electric motor. The friction in the bearings is negligible. (a) What torque must be applied to the wheel to bring it from rest to 120 rev/min in 20 revolutions? (b) A tool whose coefficient of kinetic friction with the wheel is 0.60 is pressed perpendicularly against the wheel with a force of 40.0 N. What torque must be supplied by the motor to keep the wheel rotating at a constant angular velocity?
+
+10. Suppose when Earth was created, it was not rotating. However, after the application of a uniform torque after 6 days, it was rotating at 1 rev/day. (a) What was the angular acceleration during the 6 days? (b) What torque was applied to Earth during this period? (c) What force tangent to Earth at its equator would produce this torque?
+
+**Questions 11–20**  
+A hanging block of mass $m$ unwinds a light string from a fixed pulley of radius $R$ and inertia $I$ without slipping.
+
+11. Write the rotational equation for the pulley.
+
+12. Write the translational equation for the block.
+
+13. Derive the downward acceleration.
+
+14. Find string tension.
+
+15. Check the limit as inertia approaches zero.
+
+16. How does doubling radius at fixed inertia change acceleration?
+
+17. Include a constant opposing bearing torque and derive the revised acceleration.
+
+18. Determine the threshold mass for descent given a maximum static bearing torque.
+
+19. Design a linear plot to measure inertia with several masses and negligible friction.
+
+20. Predict how unaccounted friction biases the inertia inferred from one drop.
+
+*Questions 1–10 adapted from OpenStax, University Physics, Vol. 1 ([Ch. 10](https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_%28OpenStax%29/Book%3A_University_Physics_I_-_Mechanics_Sound_Oscillations_and_Waves_%28OpenStax%29/10%3A_Fixed-Axis_Rotation__Introduction/10.E%3A_Fixed-Axis_Rotation_Introduction_%28Exercises%29) via Physics LibreTexts), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Wording and notation edited.*
+
 ---
 
 Previous: [5.5 Rotational Equilibrium and Newton’s First Law](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/topic-5-5/)

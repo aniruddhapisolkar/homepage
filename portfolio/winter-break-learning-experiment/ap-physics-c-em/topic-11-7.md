@@ -37,6 +37,57 @@ The rule concerns charge flow, not energy, and holds at every instant for branch
 
 For a capacitor plate, $I=dq/dt$; the junction rule relates the charging current to the surrounding branches. A continuous unbranched wire carries the same current throughout. Together with the loop rule, the junction rule gives enough equations for all branch currents. It is exact for steady currents and remains valid instant by instant because charge does not accumulate at a node.
 
+## Practice questions
+
+**Questions 1–7**  
+At junction A, 5 A enters from the left, 2 A exits upward, and a wire runs to junction B. At B a further 4 A enters and one wire leads to C. Assume steady currents.
+
+1. Draw the network with current arrows.
+
+2. Find the signed current from A to B.
+
+3. Find the current toward C.
+
+4. Apply charge conservation to both nodes as one region.
+
+5. What changes if the 4 A branch reverses?
+
+6. How much charge passes from A to B in 30 s under the original conditions?
+
+7. If only 6 A leaves B toward C under the original input conditions, how rapidly is charge accumulating at B?
+
+**Questions 8–14**  
+A current $I$ splits among three parallel resistors $R,2R,4R$ before recombining.
+
+8. Write the junction equation.
+
+9. Determine the ratio of branch currents.
+
+10. Find current in the largest resistor.
+
+11. How much current returns to the source?
+
+12. At fixed total current, how does opening the middle branch affect current in the smallest resistor?
+
+13. Repeat for fixed supply voltage.
+
+14. Explain why the second junction equation is redundant.
+
+**Questions 15–20**  
+Currents $3t$ and $6-t$ in amperes enter a node for $0\le t\le 6$ seconds. One outgoing branch carries 8 A and another carries unknown signed current $i(t)$ outward. Neglect charge storage.
+
+15. Determine $i(t)$.
+
+16. When does this branch reverse?
+
+17. Sketch its signed current.
+
+18. Find its net outward charge transfer.
+
+19. Find the total absolute charge passing through it.
+
+20. How could synchronized current measurements test the negligible-storage assumption?
+
 ---
 
 Previous: [11.6 Kirchhoff’s Loop Rule](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-em/topic-11-6/)
