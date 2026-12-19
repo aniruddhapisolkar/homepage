@@ -5,51 +5,105 @@ description: "1.2 What a matrix does in the MIT 18.06 Linear Algebra guide."
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 1](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-1/)
 
-Imagine recording only the sum of two scores. The pairs $(3,1)$ and $(2,2)$ both give four. The rule $T(x,y)=x+y$ loses information. Their difference $(1,-1)$ gives zero. That hidden direction explains every tie.
+You took two quizzes. Your teacher remembers that your scores added up to four. Can you tell what you scored on each?
 
-A matrix acts by mixing its columns. Feed it the unit inputs $e_1=(1,0)$ and $e_2=(0,1)$ to see those columns separately. Since $(x,y)=xe_1+ye_2$, the output is $xT(e_1)+yT(e_2)$. This is **linearity**. It lets us predict a whole rule from a few tests.
+Maybe you got three points and one point. Maybe you got two on each. The problem is that the teacher saved only the sum. Several different answers look exactly alike once we add them.
 
-![Parallel lines of inputs with equal sums](/homepage/static/images/linear-algebra/1.2.svg)
+![Three different score pairs all have a total of four.](/homepage/static/images/linear-algebra/1.2.svg)
 
-Record the difference as well. Now $T(x,y)=(x+y,x-y)$. Given outputs $s,d$, adding gives $2x=s+d$ and subtracting gives $2y=s-d$. Every output has one input. The two columns point in independent directions. We call the number of independent output directions the **rank**.
+Compare the first two rows. The first score went down by one and the second went up by one. The change $(-1,1)$ has a total of zero. You can add that change to any pair without affecting its sum.
+
+## Think of a matrix as a rule
+
+Let's write $T(x,y)=x+y$. The letter $T$ names the rule. The two numbers in parentheses go in and one number comes out.
+
+To discover what each score contributes, try one point at a time. First feed in $(1,0)$. The answer is 1. Next feed in $(0,1)$. The answer is also 1. Put those answers into columns. We get a matrix with just one row.
+
+$$\begin{bmatrix}1&1\end{bmatrix}\begin{bmatrix}3\\1\end{bmatrix}=1\cdot3+1\cdot1=4.$$
+
+Why do these two tests tell us so much? We can build $(3,1)$ out of three copies of $(1,0)$ and one copy of $(0,1)$. For this rule, we can also build the answer out of the corresponding outputs. A rule is **linear** when this works for any sums and any numerical multiples.
+
+## Save one more piece of information
+
+Suppose the teacher also remembers that your first score beat your second by two. Now we know $x+y=4$ and $x-y=2$. Add those equations. We get $2x=6$, so $x=3$ and $y=1$.
+
+Let's build the new matrix. One point on the first quiz increases both the total and the difference by one. Its column is $(1,1)$. One point on the second quiz increases the total by one but decreases the difference by one. Its column is $(1,-1)$.
+
+$$\begin{bmatrix}1&1\\1&-1\end{bmatrix}\begin{bmatrix}3\\1\end{bmatrix}=\begin{bmatrix}4\\2\end{bmatrix}.$$
+
+The two columns now point in different directions. By combining them we can reach any pair of real numbers. The **rank** counts how many independent output directions we have. It rose from one to two.
+
+Saving twice the total instead of the difference would have given us two readings, but we could predict the second from the first. The rank would still be one.
+
+## Try it yourself
+
+A rule returns $(x+y,3x+3y)$. Which inputs give $(4,12)$?
+
+**Check your work.** Pick any first score $t$. The other must be $4-t$. The second reading merely confirms that three times four is twelve.
 
 [MIT OpenCourseWare lesson](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/ax-b-and-the-four-subspaces/an-overview-of-key-ideas/) · [Gilbert Strang, *Introduction to Linear Algebra*, 5th ed.](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html), Ch. 1–3
 
 ## Practice questions
 
-*Original problems. Read tuples as column vectors unless specified. A semicolon inside a matrix starts a new row.*
+*Work through one set at a time. Each set uses the same information for four questions. The last four are challenges.*
 
-1. For $T(x,y)=(x+2y,2x+4y)$, build the matrix from unit inputs.
+### Questions 1–4
 
-2. For $T(x,y)=(x+2y,2x+4y)$, describe all inputs hidden at zero.
+$$
+T(x,y)=(x+2y,2x+4y)
+$$
 
-3. For $T(x,y)=(x+2y,2x+4y)$, find every input sharing the output of $(2,-1)$.
+1. Build the matrix from unit inputs.
 
-4. For $T(x,y)=(x+2y,2x+4y)$, find the rank and decide whether every output in the stated coordinate space is possible.
+2. Describe all inputs hidden at zero.
 
-5. For $T(x,y)=(x-y,y,x)$, build the matrix from unit inputs.
+3. Find every input sharing the output of $(2,-1)$.
 
-6. For $T(x,y)=(x-y,y,x)$, describe all inputs hidden at zero.
+4. Find the rank and decide whether every output in the stated coordinate space is possible.
 
-7. For $T(x,y)=(x-y,y,x)$, find every input sharing the output of $(2,-1)$.
+### Questions 5–8
 
-8. For $T(x,y)=(x-y,y,x)$, find the rank and decide whether every output in the stated coordinate space is possible.
+$$
+T(x,y)=(x-y,y,x)
+$$
 
-9. For $T(x,y)=(0,0)$, build the matrix from unit inputs.
+5. Build the matrix from unit inputs.
 
-10. For $T(x,y)=(0,0)$, describe all inputs hidden at zero.
+6. Describe all inputs hidden at zero.
 
-11. For $T(x,y)=(0,0)$, find every input sharing the output of $(2,-1)$.
+7. Find every input sharing the output of $(2,-1)$.
 
-12. For $T(x,y)=(0,0)$, find the rank and decide whether every output in the stated coordinate space is possible.
+8. Find the rank and decide whether every output in the stated coordinate space is possible.
 
-13. For $T(x,y)=(3x+y,x-y)$, build the matrix from unit inputs.
+### Questions 9–12
 
-14. For $T(x,y)=(3x+y,x-y)$, describe all inputs hidden at zero.
+$$
+T(x,y)=(0,0)
+$$
 
-15. For $T(x,y)=(3x+y,x-y)$, find every input sharing the output of $(2,-1)$.
+9. Build the matrix from unit inputs.
 
-16. For $T(x,y)=(3x+y,x-y)$, find the rank and decide whether every output in the stated coordinate space is possible.
+10. Describe all inputs hidden at zero.
+
+11. Find every input sharing the output of $(2,-1)$.
+
+12. Find the rank and decide whether every output in the stated coordinate space is possible.
+
+### Questions 13–16
+
+$$
+T(x,y)=(3x+y,x-y)
+$$
+
+13. Build the matrix from unit inputs.
+
+14. Describe all inputs hidden at zero.
+
+15. Find every input sharing the output of $(2,-1)$.
+
+16. Find the rank and decide whether every output in the stated coordinate space is possible.
+
+### Challenges
 
 17. Can three scores be recovered from two linear totals? Explain geometrically.
 
