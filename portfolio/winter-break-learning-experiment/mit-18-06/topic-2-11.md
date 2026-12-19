@@ -45,13 +45,45 @@ Divide by the squared length of the wave, $\int_{-\pi}^{\pi}\sin^2t\,dt=\pi$. We
 
 For any wave $g$ in the list, its coefficient is $\langle f,g\rangle/\pi$. For the constant 1, divide by $2\pi$ instead. This gives the average value of the function.
 
+## Why a Markov matrix always has the eigenvalue one
+
+Multiplying by the row of ones adds up each column. That row is unchanged by $M$, which makes its transpose an eigenvector of $M^T$. Transposing doesn't change a determinant, so $M$ and $M^T$ have the same characteristic polynomial. This proves 1 is also an eigenvalue of $M$. The steady population is a **right** eigenvector. Find it by solving $(M-I)p=0$ and normalizing its entries to total one.
+
+No eigenvalue can have magnitude greater than one. Distributing an input among destinations with nonnegative weights can't increase the sum of its absolute values. Use the triangle inequality at each destination and then add the column totals. If every entry of a finite Markov matrix is strictly positive, the steady probability vector is unique and the other eigenvalues have magnitude below one. Zeros can allow separate groups or periodic swaps.
+
+## Find a whole series of coefficients
+
+Try the function $f(t)=t$ on $[-\pi,\pi]$, repeated periodically. Its average is zero. Every cosine coefficient vanishes because an odd function times an even function integrates to zero over a symmetric interval.
+
+For a positive integer $n$, use integration by parts on the sine coefficient. Differentiating $t$ gives 1 and integrating $\sin(nt)$ gives $-\cos(nt)/n$.
+
+$$b_n=\frac1\pi\left[-\frac{t\cos(nt)}n+\frac{\sin(nt)}{n^2}\right]_{-\pi}^{\pi}=\frac{2(-1)^{n+1}}n.$$
+
+The first three terms are $2\sin t-\sin(2t)+(2/3)\sin(3t)$. These give the least squares fit using those three waves. At the jump between periods the series takes the midpoint of the two limiting values, zero. To project on any interval of length $2\pi$, keep the same normalization and integrate over that full period.
+
+## Population growth and production
+
+If each generation produces new individuals, the columns needn't sum to one. Suppose a positive population matrix has eigenvector $(2,1)$ with multiplier $1.1$. Starting with $(200,100)$ gives $(220,110)$ next period. The proportions stay fixed even though the population grows. For a strictly positive matrix, the largest positive eigenvalue controls long-term growth from a nonzero nonnegative start.
+
+Now let $C$ describe how much production the industries themselves consume per unit produced. To deliver outside demand $d$, total production must cover both uses, $x=Cx+d$. If the input requirements shrink under repeated multiplication and $C^k$ tends to zero, then $x=(I-C)^{-1}d=d+Cd+C^2d+\cdots$. Each term pays for the inputs needed to produce the preceding one. In a single industry that consumes a fifth of its output, outside demand 80 requires production 100.
+
+## Check the scale of a Fourier coefficient
+
+The constant function has squared length $2\pi$ and each positive-frequency sine or cosine has squared length $\pi$. Divide by the square roots of those numbers to get orthonormal functions. For example, the product of two cosines is half the sum of cosines at their difference and sum frequencies. For distinct positive integer frequencies both integrals vanish over a full period. This is why measuring one frequency leaves the others out.
+
 ## Try it yourself
 
 If $f(t)=4-3\cos(2t)$, what coefficient would the first sine test give?
 
 **Check your work.** Zero. The constant and the second cosine are both orthogonal to the first sine. Projecting onto $\cos(2t)$ instead returns $-3$.
 
-[MIT OpenCourseWare lesson](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/least-squares-determinants-and-eigenvalues/markov-matrices-fourier-series/) · [Gilbert Strang, *Introduction to Linear Algebra*, 5th ed.](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html), §§ 10.3, 10.5
+## Read and practice
+
+[MIT lesson and recitation](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/least-squares-determinants-and-eigenvalues/markov-matrices-fourier-series/) · [Lecture summary](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses2-11sum/) · [Problems](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses2-11prob/) · [Solutions](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses2-11sol/)
+
+**MIT’s assigned reading** in Strang’s [fifth edition](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html) is §§10.3 and 10.5. Printed pages 474–482, 490–495 correspond to PDF pages 485–493, 501–506 in the 585-page copy. See the [reading on OCW](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/least-squares-determinants-and-eigenvalues/markov-matrices-fourier-series/#suggested-reading).
+
+**Sixth-edition match** from the [book contents](https://math.mit.edu/~gs/linearalgebra/ila6/indexila6.html) — Appendix 8 for Markov matrices and the [Fourier supplement PDF](https://math.mit.edu/~gs/linearalgebra/ila6/ila5fourierseries.pdf).
 
 ## Practice questions
 
