@@ -5,49 +5,111 @@ description: "1.3 Elimination with matrices in the MIT 18.06 Linear Algebra guid
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 1](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-1/)
 
-How can we remove one unknown without losing a solution? Take $2x+y=5$ and $6x+5y=17$. Three copies of the first row have exactly the six we want to cancel. Subtract them from the second row, including the right side. This leaves $2y=2$. Work back to get $y=1,x=2$.
+You want to solve two equations. Either equation would be easy if it had just one unknown. Can we make that happen?
 
-The first leading number, 2, is a **pivot**. The ratio $6/2=3$ is the multiplier. Adding three copies back undoes the step, so the new equations have exactly the old solutions. On a column of row values the operation sends $(a,b)$ to $(a,b-3a)$. Its matrix has rows $(1,0),(-3,1)$.
+$$2x+y=5 \qquad 6x+5y=17.$$
 
-For larger systems, clear below each pivot in turn. Swap in a lower row if the proposed pivot is zero. If the entire remaining column is zero, move right. At the end read $0=0$ as redundant and $0=4$ as impossible.
+Look at the $x$ terms. The second equation has six copies of $x$. The first has two. If we take three copies of the first equation, we'll have exactly the amount we want to remove.
+
+## Subtract equal amounts
+
+Three times the first equation says $6x+3y=15$. Subtract this from the second equation, including the numbers on the right.
+
+$$(6x+5y)-(6x+3y)=17-15.$$
+
+That leaves $2y=2$, so $y=1$. Put this back into the first equation and you get $2x+1=5$. Thus $x=2$. Check the original second equation. Six times two plus five times one really is seventeen.
+
+We kept the first equation. That matters. If you ever want the old second equation back, add three copies of the first one to the new second equation. We haven't lost any information.
+
+## Keep the numbers and drop the repeated letters
+
+Write a column for the $x$ coefficients, another for the $y$ coefficients and a final column for the totals. The vertical bar reminds us where the equals signs were. This is an **augmented matrix**.
+
+$$\left[\begin{array}{cc|c}2&1&5\\6&5&17\end{array}\right]\longrightarrow\left[\begin{array}{cc|c}2&1&5\\0&2&2\end{array}\right].$$
+
+The top left 2 is our **pivot**, the number we're using to clear the entries below it. The **multiplier** is $6/2=3$. It tells us how many copies of the pivot row to subtract.
+
+The same instruction works on each column. It keeps the top number $a$ and changes the bottom number $b$ to $b-3a$. That instruction has its own matrix.
+
+$$E\begin{bmatrix}a\\b\end{bmatrix}=\begin{bmatrix}1&0\\-3&1\end{bmatrix}\begin{bmatrix}a\\b\end{bmatrix}=\begin{bmatrix}a\\b-3a\end{bmatrix}.$$
+
+Try it on the totals $(5,17)$. You get $(5,2)$. Multiplying on the left by $E$ does the subtraction for the whole table at once.
+
+## When a pivot is missing
+
+If the proposed pivot is zero, look below for a nonzero number and swap those rows. If the column is already zero from this row down, go to the next column. Never divide by zero.
+
+At the end translate any empty-looking row back into words. $0x+0y=0$ is always true. $0x+0y=4$ is impossible. That single number on the right can change the entire answer.
+
+## Try it yourself
+
+For $3x+y=7$ and $9x+2y=19$, what multiplier clears $9x$?
+
+**Check your work.** Use $9/3=3$. The second equation becomes $-y=-2$. Then $y=2$ and $x=5/3$.
 
 [MIT OpenCourseWare lesson](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/ax-b-and-the-four-subspaces/elimination-with-matrices/) · [Gilbert Strang, *Introduction to Linear Algebra*, 5th ed.](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html), Ch. 2
 
 ## Practice questions
 
-*Original problems. Read tuples as column vectors unless specified. A semicolon inside a matrix starts a new row.*
+*Work through one set at a time. Each set uses the same information for four questions. The last four are challenges.*
 
-1. For $x+y=3,\,2x+5y=9$, write the augmented matrix and identify the first usable pivot.
+### Questions 1–4
 
-2. For $x+y=3,\,2x+5y=9$, give elementary matrices for the first column operations.
+$$
+x+y=3,\,2x+5y=9
+$$
 
-3. For $x+y=3,\,2x+5y=9$, finish elimination and classify the solution set.
+1. Write the augmented matrix and identify the first usable pivot.
 
-4. For $x+y=3,\,2x+5y=9$, replace the last right side by $t$ and determine consistency.
+2. Give elementary matrices for the first column operations.
 
-5. For $2x-4y=6,\,-x+2y=1$, write the augmented matrix and identify the first usable pivot.
+3. Finish elimination and classify the solution set.
 
-6. For $2x-4y=6,\,-x+2y=1$, give elementary matrices for the first column operations.
+4. Replace the last right side by $t$ and determine consistency.
 
-7. For $2x-4y=6,\,-x+2y=1$, finish elimination and classify the solution set.
+### Questions 5–8
 
-8. For $2x-4y=6,\,-x+2y=1$, replace the last right side by $t$ and determine consistency.
+$$
+2x-4y=6,\,-x+2y=1
+$$
 
-9. For $y+z=1,\,x+y=2,\,2x+y+z=5$, write the augmented matrix and identify the first usable pivot.
+5. Write the augmented matrix and identify the first usable pivot.
 
-10. For $y+z=1,\,x+y=2,\,2x+y+z=5$, give elementary matrices for the first column operations.
+6. Give elementary matrices for the first column operations.
 
-11. For $y+z=1,\,x+y=2,\,2x+y+z=5$, finish elimination and classify the solution set.
+7. Finish elimination and classify the solution set.
 
-12. For $y+z=1,\,x+y=2,\,2x+y+z=5$, replace the last right side by $t$ and determine consistency.
+8. Replace the last right side by $t$ and determine consistency.
 
-13. For $x+y+z=2,\,2x+3y+z=5,\,3x+4y+2z=7$, write the augmented matrix and identify the first usable pivot.
+### Questions 9–12
 
-14. For $x+y+z=2,\,2x+3y+z=5,\,3x+4y+2z=7$, give elementary matrices for the first column operations.
+$$
+y+z=1,\,x+y=2,\,2x+y+z=5
+$$
 
-15. For $x+y+z=2,\,2x+3y+z=5,\,3x+4y+2z=7$, finish elimination and classify the solution set.
+9. Write the augmented matrix and identify the first usable pivot.
 
-16. For $x+y+z=2,\,2x+3y+z=5,\,3x+4y+2z=7$, replace the last right side by $t$ and determine consistency.
+10. Give elementary matrices for the first column operations.
+
+11. Finish elimination and classify the solution set.
+
+12. Replace the last right side by $t$ and determine consistency.
+
+### Questions 13–16
+
+$$
+x+y+z=2,\,2x+3y+z=5,\,3x+4y+2z=7
+$$
+
+13. Write the augmented matrix and identify the first usable pivot.
+
+14. Give elementary matrices for the first column operations.
+
+15. Finish elimination and classify the solution set.
+
+16. Replace the last right side by $t$ and determine consistency.
+
+### Challenges
 
 17. Why does multiplying a row by zero fail?
 
