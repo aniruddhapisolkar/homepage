@@ -61,4 +61,4 @@ Write $A=2I+N$. Since $N^2=0$, expansion gives $A^k=2^kI+k2^{k-1}N$ for $k\ge1$.
 
 Previous: [3.3 Positive definite matrices and minima](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-3-3/)
 
-Next: [Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/)
+Next: [3.5 Singular value decomposition](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-3-5/)
