@@ -37,13 +37,37 @@ Keep the distinction clear. The first answer tells you how many steps. The secon
 
 Project a point that already lies on the road and it stays put. That's why $P^2=P$. For a plane, the leftover vector must be perpendicular to both directions spanning it. We'll use that idea to fit a line to data.
 
+## Find the nearest point on a plane
+
+Let the plane be spanned by $a_1=(1,0,1)$ and $a_2=(0,1,1)$. We want the point closest to $b=(1,1,0)$. Any point on the plane looks like $p=(s,t,s+t)$. The remaining walk is $(1-s,1-t,-s-t)$.
+
+Force that walk to be perpendicular to $a_1$. We get $1-s-s-t=0$. Using $a_2$ instead gives $1-t-s-t=0$. So $2s+t=1$ and $s+2t=1$. Subtract to get $s=t$, then $s=t=1/3$.
+
+Our closest point is $(1,1,2)/3$. The leftover $(2,2,-2)/3$ has zero dot product with both columns. Adding separate projections onto the two lines would give the wrong answer here because the two spanning directions aren't perpendicular.
+
+## Project many targets with one matrix
+
+With $A$ built from the spanning columns, the tests above say $A^T(b-Ax)=0$. Independent columns let us solve for $x$ and multiply by $A$.
+
+$$P=A(A^TA)^{-1}A^T,\qquad p=Pb.$$
+
+This matrix is symmetric and $P^2=P$. The first fact distinguishes an orthogonal projection from a slanted one. The second says projecting twice adds nothing. The complementary matrix $I-P$ keeps the leftover. Check that $P(I-P)=0$.
+
+For a shifted plane containing a known point $c$, subtract $c$ before projecting and add it back afterward. The answer is $c+P(b-c)$. If the columns are dependent, pick a basis of the plane first.
+
 ## Try it yourself
 
 Change the road direction to $(2,2)$. Does the closest point change?
 
 **Check your work.** Each step is twice as big. The formula gives $t=12/8=1.5$, and $1.5(2,2)$ still gives $(3,3)$.
 
-[MIT OpenCourseWare lesson](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/least-squares-determinants-and-eigenvalues/projections-onto-subspaces/) · [Gilbert Strang, *Introduction to Linear Algebra*, 5th ed.](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html), Ch. 4
+## Read and practice
+
+[MIT lesson and recitation](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/least-squares-determinants-and-eigenvalues/projections-onto-subspaces/) · [Lecture summary](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses2-2sum/) · [Problems](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses2-2prob/) · [Solutions](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses2-2sol/)
+
+**MIT’s assigned reading** in Strang’s [fifth edition](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html) is §4.2. Printed pages 206–218 correspond to PDF pages 217–229 in the 585-page copy. See the [reading on OCW](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/least-squares-determinants-and-eigenvalues/projections-onto-subspaces/#suggested-reading).
+
+**Sixth-edition match** from the [book contents](https://math.mit.edu/~gs/linearalgebra/ila6/indexila6.html) — §4.2.
 
 ## Practice questions
 
