@@ -41,13 +41,33 @@ If the proposed pivot is zero, look below for a nonzero number and swap those ro
 
 At the end translate any empty-looking row back into words. $0x+0y=0$ is always true. $0x+0y=4$ is impossible. That single number on the right can change the entire answer.
 
+## Clear a three-by-three system yourself
+
+Keep the totals in the last column. The first pivot is 2. Use multipliers 2 and 1 on the next two rows.
+
+$$\left[\begin{array}{ccc|c}2&1&1&7\\4&3&3&17\\2&2&3&13\end{array}\right]\longrightarrow\left[\begin{array}{ccc|c}2&1&1&7\\0&1&1&3\\0&1&2&6\end{array}\right].$$
+
+Now subtract the new second row from the third. You get $z=3$. Work upward. The middle row says $y+3=3$, so $y=0$. The first says $2x+3=7$, so $x=2$. This upward sweep is **back substitution**.
+
+## Keep the operations in order
+
+Call the matrix that clears position $(2,1)$ by subtracting twice row one $E_{21}$. It's an identity matrix with $-2$ in that position. Likewise $E_{31}$ and $E_{32}$ each have a $-1$ in their corresponding positions. The combined operation is $E_{32}E_{31}E_{21}$. The first instruction sits closest to the original table.
+
+If you clear position $(3,2)$ before updating row two, you'll subtract a row that still has a 4 in the first column. You can spoil a zero you just made. To retrace the steps, undo the last subtraction first, using addition with the same multiplier.
+
 ## Try it yourself
 
 For $3x+y=7$ and $9x+2y=19$, what multiplier clears $9x$?
 
 **Check your work.** Use $9/3=3$. The second equation becomes $-y=-2$. Then $y=2$ and $x=5/3$.
 
-[MIT OpenCourseWare lesson](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/ax-b-and-the-four-subspaces/elimination-with-matrices/) · [Gilbert Strang, *Introduction to Linear Algebra*, 5th ed.](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html), Ch. 2
+## Read and practice
+
+[MIT lesson and recitation](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/ax-b-and-the-four-subspaces/elimination-with-matrices/) · [Lecture summary](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses1-2sum/) · [Problems](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses1-2prob/) · [Solutions](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses1-2sol/)
+
+**MIT’s assigned reading** in Strang’s [fifth edition](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html) is §§2.2–2.3. Printed pages 46–69 correspond to PDF pages 57–80 in the 585-page copy. See the [reading on OCW](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/ax-b-and-the-four-subspaces/elimination-with-matrices/#suggested-reading).
+
+**Sixth-edition match** from the [book contents](https://math.mit.edu/~gs/linearalgebra/ila6/indexila6.html) — §2.1 and [§2.2 PDF](https://math.mit.edu/~gs/linearalgebra/ila6/ila6_2_2.pdf).
 
 ## Practice questions
 
