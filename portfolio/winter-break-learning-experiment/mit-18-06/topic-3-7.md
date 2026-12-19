@@ -43,13 +43,35 @@ A two-by-two example is too small to save space. For a 100-by-100 picture we nor
 
 For any image, keep the largest $k$ singular values and their matching directions. This gives the smallest total squared pixel error among matrices of rank at most $k$. Add the squares of the discarded singular values to measure the loss. For nonsymmetric images the left and right directions can differ.
 
+## Compress a short signal with averages and differences
+
+Imagine four neighboring pixels with brightnesses $(8,8,2,2)$. The left half is bright and the right half is dark. Within each half nothing changes. Can we store that fact directly?
+
+Average each pair and keep half its difference. For the first pair you get 8 and 0. For the second pair you get 2 and 0. Repeat with the averages 8 and 2. Their average is 5 and their half-difference is 3. Now only two numbers are nonzero.
+
+$$\begin{bmatrix}8\\8\\2\\2\end{bmatrix}=5\begin{bmatrix}1\\1\\1\\1\end{bmatrix}+3\begin{bmatrix}1\\1\\-1\\-1\end{bmatrix}+0\begin{bmatrix}1\\-1\\0\\0\end{bmatrix}+0\begin{bmatrix}0\\0\\1\\-1\end{bmatrix}.$$
+
+These four perpendicular patterns are an unnormalized **Haar wavelet basis**. Rebuild the pair averages with $5+3$ and $5-3$. Add and subtract the local details to rebuild the individual pixels. Dividing the four basis vectors by lengths $2,2,\sqrt2,\sqrt2$ makes the basis orthonormal. The coefficients then become $10,6,0,0$.
+
+## Choose a basis that fits the signal
+
+Fourier waves cover the whole signal and work well for repeating patterns. Haar details can describe a sudden change near one location. Both have fast transforms. The SVD learns directions from the image itself, which means we also have to store those directions.
+
+For a fixed orthonormal basis $W$, transform an image along columns and rows with $W^TAW$. Set small coefficients to zero. Reconstruct by multiplying on the left by $W$ and on the right by $W^T$. The sum of squares of the dropped coefficients gives the squared pixel error. Discarding an entry of size 2 costs four times as much as discarding one of size 1.
+
 ## Try it yourself
 
 If an image has singular values 8, 3 and 1, what error remains after keeping just the first term?
 
 **Check your work.** The discarded squared values add to $3^2+1^2=10$. Keeping the second term too brings that down to 1.
 
-[MIT OpenCourseWare lesson](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/positive-definite-matrices-and-applications/change-of-basis-image-compression/) · [Gilbert Strang, *Introduction to Linear Algebra*, 5th ed.](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html), Ch. 7–8
+## Read and practice
+
+[MIT lesson and recitation](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/positive-definite-matrices-and-applications/change-of-basis-image-compression/) · [Lecture summary](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses3-7sum/) · [Problems](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses3-7prob/) · [Solutions](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses3-7sol/)
+
+**MIT’s assigned reading** in Strang’s [fifth edition](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html) is §8.2. Printed pages 411–420 correspond to PDF pages 422–431 in the 585-page copy. See the [reading on OCW](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/positive-definite-matrices-and-applications/change-of-basis-image-compression/#suggested-reading).
+
+**Sixth-edition match** from the [book contents](https://math.mit.edu/~gs/linearalgebra/ila6/indexila6.html) — §§7.2 and 8.2–8.3.
 
 ## Practice questions
 
