@@ -65,14 +65,6 @@ If an image has singular values 8, 3 and 1, what error remains after keeping jus
 
 **Check your work.** The discarded squared values add to $3^2+1^2=10$. Keeping the second term too brings that down to 1.
 
-## Read and practice
-
-[MIT lesson and recitation](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/positive-definite-matrices-and-applications/change-of-basis-image-compression/) · [Lecture summary](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses3-7sum/) · [Problems](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses3-7prob/) · [Solutions](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses3-7sol/)
-
-**MIT’s assigned reading** in Strang’s [fifth edition](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html) is §8.2. Printed pages 411–420 correspond to PDF pages 422–431 in the 585-page copy. See the [reading on OCW](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/positive-definite-matrices-and-applications/change-of-basis-image-compression/#suggested-reading).
-
-**Sixth-edition match** from the [book contents](https://math.mit.edu/~gs/linearalgebra/ila6/indexila6.html) — §§7.2 and 8.2–8.3.
-
 ## Practice questions
 
 *Work through one set at a time. Each set uses the same information for four questions. The last four are challenges.*
