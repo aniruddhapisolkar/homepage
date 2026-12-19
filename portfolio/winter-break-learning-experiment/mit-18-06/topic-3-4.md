@@ -3,7 +3,7 @@ title: "3.4 Similar matrices and Jordan form"
 description: "3.4 Similar matrices and Jordan form in the MIT 18.06 Linear Algebra guide."
 ---
 
-[Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 3](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-3/)
+[Guide contents](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 3](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-3/)
 
 A machine takes a point $(x,y)$ and returns $(2x,3y)$. Describe it in a coordinate system that lists the vertical direction first. You'd now write the rule as $(3a,2b)$, where $a$ is vertical and $b$ is horizontal. Did the machine change?
 
@@ -135,6 +135,6 @@ $$
 
 ---
 
-Previous: [3.3 Positive definite matrices and minima](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-3-3/)
+Previous: [3.3 Positive definite matrices and minima](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-3-3/)
 
-Next: [3.5 Singular value decomposition](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-3-5/)
+Next: [3.5 Singular value decomposition](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-3-5/)

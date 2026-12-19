@@ -3,7 +3,7 @@ title: "1.8 Pivot variables and special solutions"
 description: "1.8 Pivot variables and special solutions in the MIT 18.06 Linear Algebra guide."
 ---
 
-[Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 1](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-1/)
+[Guide contents](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 1](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-1/)
 
 Two people split a bill. One person pays twice as much per ticket as the other. How could you change the ticket counts without changing the total?
 
@@ -135,6 +135,6 @@ $$
 
 ---
 
-Previous: [1.7 Column space and nullspace](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-1-7/)
+Previous: [1.7 Column space and nullspace](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-1-7/)
 
-Next: [1.9 All solutions of Ax = b](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-1-9/)
+Next: [1.9 All solutions of Ax = b](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-1-9/)

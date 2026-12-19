@@ -3,7 +3,7 @@ title: "2.9 Diagonalization and powers"
 description: "2.9 Diagonalization and powers in the MIT 18.06 Linear Algebra guide."
 ---
 
-[Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 2](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-2/)
+[Guide contents](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 2](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-2/)
 
 Apply the rule $A=\begin{bmatrix}2&1\\1&2\end{bmatrix}$ to $(1,0)$. You get $(2,1)$. Apply it again. Now you have $(5,4)$. What would you get after fifty steps?
 
@@ -139,6 +139,6 @@ $$
 
 ---
 
-Previous: [2.8 Eigenvalues and eigenvectors](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-2-8/)
+Previous: [2.8 Eigenvalues and eigenvectors](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-2-8/)
 
-Next: [2.10 Differential equations and the matrix exponential](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-2-10/)
+Next: [2.10 Differential equations and the matrix exponential](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-2-10/)

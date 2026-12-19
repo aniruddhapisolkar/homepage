@@ -3,7 +3,7 @@ title: "1.6 Transposes, permutations and vector spaces"
 description: "1.6 Transposes, permutations and vector spaces in the MIT 18.06 Linear Algebra guide."
 ---
 
-[Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 1](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-1/)
+[Guide contents](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 1](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-1/)
 
 Three runners finish in order Ana, Ben, Cam. Someone lists them as Ben, Cam, Ana. How would you put them back?
 
@@ -127,6 +127,6 @@ $$
 
 ---
 
-Previous: [1.5 Saving elimination in LU](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-1-5/)
+Previous: [1.5 Saving elimination in LU](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-1-5/)
 
-Next: [1.7 Column space and nullspace](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-1-7/)
+Next: [1.7 Column space and nullspace](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-1-7/)

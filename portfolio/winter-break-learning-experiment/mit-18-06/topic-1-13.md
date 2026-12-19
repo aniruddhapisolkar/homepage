@@ -3,11 +3,11 @@ title: "1.13 Graphs, networks and incidence matrices"
 description: "1.13 Graphs, networks and incidence matrices in the MIT 18.06 Linear Algebra guide."
 ---
 
-[Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 1](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-1/)
+[Guide contents](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 1](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-1/)
 
 A trail starts at height 2, passes a lookout at height 5 and ends at height 9. Another trail goes straight from the start to the finish. How much height do you gain on each route?
 
-![A climb from 2 to 5 and then 9 gains seven units, just like the direct route.](/homepage/static/images/linear-algebra/1.13.svg)
+![A climb from 2 to 5 and then 9 gains seven units, just like the direct route.](https://aniruddhapisolkar.github.io/homepage/static/images/linear-algebra/1.13.svg)
 
 The first climb gains $5-2=3$. The next gains $9-5=4$. Together they gain seven, just like the direct trail. This small observation lets us check measurements across an entire network.
 
@@ -127,6 +127,6 @@ $$
 
 ---
 
-Previous: [1.12 Matrix spaces, rank one and small worlds](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-1-12/)
+Previous: [1.12 Matrix spaces, rank one and small worlds](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-1-12/)
 
-Next: [2.1 Orthogonal vectors and subspaces](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-2-1/)
+Next: [2.1 Orthogonal vectors and subspaces](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-2-1/)

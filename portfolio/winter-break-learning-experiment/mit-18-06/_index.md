@@ -6,15 +6,15 @@ showList: false
 
 How do you solve a system when the equations disagree? How can you predict a thousand steps without doing them one at a time? Follow the [MIT 18.06SC](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/) sequence in the winter break schedule.
 
-[← Back to Winter Break Learning Experiment](/homepage/portfolio/winter-break-learning-experiment/)
+[← Back to Winter Break Learning Experiment](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/)
 
-[Start reading](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-1-1/) · 3 units / 32 topics · [View source on GitHub](https://github.com/aniruddhapisolkar/homepage/tree/main/portfolio/winter-break-learning-experiment/mit-18-06)
+[Start reading](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-1-1/) · 3 units / 32 topics · [View source on GitHub](https://github.com/aniruddhapisolkar/homepage/tree/main/portfolio/winter-break-learning-experiment/mit-18-06)
 
 ## Contents
 
-- [Unit 1: Ax = b and the Four Subspaces](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-1/)
-- [Unit 2: Least Squares, Determinants and Eigenvalues](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-2/)
-- [Unit 3: Positive Definite Matrices and Applications](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-3/)
+- [Unit 1: Ax = b and the Four Subspaces](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-1/)
+- [Unit 2: Least Squares, Determinants and Eigenvalues](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-2/)
+- [Unit 3: Positive Definite Matrices and Applications](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-3/)
 
 ## How to check your progress
 

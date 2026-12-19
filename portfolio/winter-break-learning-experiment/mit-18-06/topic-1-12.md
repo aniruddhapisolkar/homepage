@@ -3,7 +3,7 @@ title: "1.12 Matrix spaces, rank one and small worlds"
 description: "1.12 Matrix spaces, rank one and small worlds in the MIT 18.06 Linear Algebra guide."
 ---
 
-[Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 1](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-1/)
+[Guide contents](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 1](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-1/)
 
 A café sells three drinks. On Monday it sells three teas, no coffees and one juice. On Tuesday it sells twice as much of each. How many numbers do you really need to describe the pattern?
 
@@ -131,6 +131,6 @@ $$
 
 ---
 
-Previous: [1.11 The four fundamental subspaces](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-1-11/)
+Previous: [1.11 The four fundamental subspaces](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-1-11/)
 
-Next: [1.13 Graphs, networks and incidence matrices](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-1-13/)
+Next: [1.13 Graphs, networks and incidence matrices](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-1-13/)

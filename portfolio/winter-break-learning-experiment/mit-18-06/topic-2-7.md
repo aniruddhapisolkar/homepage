@@ -3,7 +3,7 @@ title: "2.7 Cramer’s rule, inverse and volume"
 description: "2.7 Cramer’s rule, inverse and volume in the MIT 18.06 Linear Algebra guide."
 ---
 
-[Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 2](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-2/)
+[Guide contents](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 2](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-2/)
 
 Suppose you can walk in two directions, $a_1=(2,1)$ and $a_2=(1,3)$. You want to reach $b=(5,5)$. How far should you walk in each direction?
 
@@ -13,7 +13,7 @@ We could solve two equations. Let's see how an area measurement can also give th
 
 Start with the parallelogram formed by $a_1$ and $a_2$. Its signed area is $2(3)-1(1)=5$. Now replace only the first side with the destination arrow $b$. The new area is $5(3)-1(5)=10$.
 
-![Both shapes keep the same green side (1,3). Replacing (2,1) with (5,5) doubles the area.](/homepage/static/images/linear-algebra/2.7.svg)
+![Both shapes keep the same green side (1,3). Replacing (2,1) with (5,5) doubles the area.](https://aniruddhapisolkar.github.io/homepage/static/images/linear-algebra/2.7.svg)
 
 Why did the area double? Think of the green side as the base. Sliding the other arrow along the base doesn't change the height. Only the part that moves away from the base matters.
 
@@ -133,6 +133,6 @@ $$
 
 ---
 
-Previous: [2.6 Determinant formulas and cofactors](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-2-6/)
+Previous: [2.6 Determinant formulas and cofactors](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-2-6/)
 
-Next: [2.8 Eigenvalues and eigenvectors](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-2-8/)
+Next: [2.8 Eigenvalues and eigenvectors](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-2-8/)

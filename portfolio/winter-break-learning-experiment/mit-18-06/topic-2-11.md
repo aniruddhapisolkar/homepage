@@ -3,13 +3,13 @@ title: "2.11 Markov matrices and Fourier series"
 description: "2.11 Markov matrices and Fourier series in the MIT 18.06 Linear Algebra guide."
 ---
 
-[Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 2](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-2/)
+[Guide contents](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 2](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-2/)
 
 Two towns each start with 100 people. Each day 20 percent of town A moves to B, and 10 percent of town B moves to A. Which town grows on the first day?
 
 Twenty people leave A and ten arrive. So A has 90 and B has 110. Tomorrow the percentages stay the same, but the numbers they apply to change.
 
-![Twenty move from A to B and ten from B to A. Totals become 90 and 110.](/homepage/static/images/linear-algebra/2.11.svg)
+![Twenty move from A to B and ten from B to A. Totals become 90 and 110.](https://aniruddhapisolkar.github.io/homepage/static/images/linear-algebra/2.11.svg)
 
 ## Follow one starting town at a time
 
@@ -149,6 +149,6 @@ $$
 
 ---
 
-Previous: [2.10 Differential equations and the matrix exponential](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-2-10/)
+Previous: [2.10 Differential equations and the matrix exponential](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-2-10/)
 
-Next: [3.1 Symmetric matrices and positive definiteness](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-3-1/)
+Next: [3.1 Symmetric matrices and positive definiteness](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-3-1/)

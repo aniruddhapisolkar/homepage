@@ -3,7 +3,7 @@ title: "3.7 Change of basis and image compression"
 description: "3.7 Change of basis and image compression in the MIT 18.06 Linear Algebra guide."
 ---
 
-[Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 3](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-3/)
+[Guide contents](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 3](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-3/)
 
 You want to reach $(5,1)$. On a regular grid, walk five steps right and one up. Now suppose your two available steps are $(1,1)$ and $(1,-1)$. Can you reach the same place?
 
@@ -21,7 +21,7 @@ Going backward means solving for the counts, so use $B^{-1}$. If you want to swi
 
 Take a tiny grayscale picture. Each entry is a pixel brightness. Look for a pattern that's almost the same everywhere and a smaller detail that makes the pixels different.
 
-![Four pixels with alternating values 5 and 4 become four copies of 4.5.](/homepage/static/images/linear-algebra/3.7.svg)
+![Four pixels with alternating values 5 and 4 become four copies of 4.5.](https://aniruddhapisolkar.github.io/homepage/static/images/linear-algebra/3.7.svg)
 
 The four numbers average 4.5. Subtract that from each pixel. The two diagonal pixels are half a unit brighter, and the others are half a unit darker.
 
@@ -137,6 +137,6 @@ $$
 
 ---
 
-Previous: [3.6 Linear transformations and their matrices](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-3-6/)
+Previous: [3.6 Linear transformations and their matrices](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-3-6/)
 
-Next: [3.8 Left and right inverses and the pseudoinverse](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-3-8/)
+Next: [3.8 Left and right inverses and the pseudoinverse](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-3-8/)

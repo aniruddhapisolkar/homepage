@@ -3,7 +3,7 @@ title: "1.11 The four fundamental subspaces"
 description: "1.11 The four fundamental subspaces in the MIT 18.06 Linear Algebra guide."
 ---
 
-[Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 1](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-1/)
+[Guide contents](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 1](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-1/)
 
 A quiz has three questions worth one, two and three points. A teacher records your score and a second number equal to twice your score. What has the teacher learned about which questions you answered?
 
@@ -129,6 +129,6 @@ $$
 
 ---
 
-Previous: [1.10 Independence, basis and dimension](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-1-10/)
+Previous: [1.10 Independence, basis and dimension](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-1-10/)
 
-Next: [1.12 Matrix spaces, rank one and small worlds](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-1-12/)
+Next: [1.12 Matrix spaces, rank one and small worlds](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-1-12/)

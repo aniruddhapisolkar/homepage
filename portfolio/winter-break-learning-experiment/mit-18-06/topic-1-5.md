@@ -3,7 +3,7 @@ title: "1.5 Saving elimination in LU"
 description: "1.5 Saving elimination in LU in the MIT 18.06 Linear Algebra guide."
 ---
 
-[Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 1](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-1/)
+[Guide contents](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 1](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-1/)
 
 Yesterday you solved $2x+y=5$ and $6x+5y=17$. Today the totals are 8 and 28. Do you have to figure out the elimination steps again?
 
@@ -125,6 +125,6 @@ $$
 
 ---
 
-Previous: [1.4 Products and inverses](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-1-4/)
+Previous: [1.4 Products and inverses](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-1-4/)
 
-Next: [1.6 Transposes, permutations and vector spaces](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-1-6/)
+Next: [1.6 Transposes, permutations and vector spaces](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-1-6/)

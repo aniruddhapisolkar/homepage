@@ -3,11 +3,11 @@ title: "2.5 Properties of determinants"
 description: "2.5 Properties of determinants in the MIT 18.06 Linear Algebra guide."
 ---
 
-[Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 2](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-2/)
+[Guide contents](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 2](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-2/)
 
 Draw a square one unit wide and one unit tall. Pull it sideways until it's three units wide. Then stretch it upward until it's two units tall. How many copies of the original square fit inside?
 
-![A single unit square becomes a rectangle three units wide and two high.](/homepage/static/images/linear-algebra/2.5.svg)
+![A single unit square becomes a rectangle three units wide and two high.](https://aniruddhapisolkar.github.io/homepage/static/images/linear-algebra/2.5.svg)
 
 The area grew by a factor of six. The matrix for that stretch has columns $(3,0)$ and $(0,2)$. Its **determinant** is 6.
 
@@ -127,6 +127,6 @@ $$
 
 ---
 
-Previous: [2.4 Orthogonal matrices and Gram–Schmidt](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-2-4/)
+Previous: [2.4 Orthogonal matrices and Gram–Schmidt](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-2-4/)
 
-Next: [2.6 Determinant formulas and cofactors](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-2-6/)
+Next: [2.6 Determinant formulas and cofactors](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-2-6/)

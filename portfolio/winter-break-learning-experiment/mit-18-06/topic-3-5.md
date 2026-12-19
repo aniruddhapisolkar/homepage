@@ -3,13 +3,13 @@ title: "3.5 Singular value decomposition"
 description: "3.5 Singular value decomposition in the MIT 18.06 Linear Algebra guide."
 ---
 
-[Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 3](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-3/)
+[Guide contents](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 3](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-3/)
 
 Draw a circle of radius one. Pick a point $(x,y)$ on the circle, add its coordinates, and put the answer on the horizontal axis. In other words, send $(x,y)$ to $(x+y,0)$.
 
 Where does the circle go? The point $(1,0)$ lands at $(1,0)$. The point $(0,1)$ lands there too. A point with opposite coordinates, like $(1/\sqrt2,-1/\sqrt2)$, lands at zero.
 
-![The rule (x,y) goes to (x+y,0). Opposite points on the falling diagonal both land at zero.](/homepage/static/images/linear-algebra/3.5.svg)
+![The rule (x,y) goes to (x+y,0). Opposite points on the falling diagonal both land at zero.](https://aniruddhapisolkar.github.io/homepage/static/images/linear-algebra/3.5.svg)
 
 The circle flattens into a segment. How long is the segment? Which direction got stretched the most and which disappeared? These questions lead to the **singular value decomposition**, usually called the SVD.
 
@@ -143,6 +143,6 @@ $$
 
 ---
 
-Previous: [3.4 Similar matrices and Jordan form](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-3-4/)
+Previous: [3.4 Similar matrices and Jordan form](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-3-4/)
 
-Next: [3.6 Linear transformations and their matrices](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-3-6/)
+Next: [3.6 Linear transformations and their matrices](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-3-6/)

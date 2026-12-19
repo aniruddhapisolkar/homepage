@@ -3,13 +3,13 @@ title: "2.2 Projections onto subspaces"
 description: "2.2 Projections onto subspaces in the MIT 18.06 Linear Algebra guide."
 ---
 
-[Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 2](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-2/)
+[Guide contents](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 2](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-2/)
 
 You're standing at $(4,2)$. A straight road follows the diagonal $y=x$. Where should you step onto the road if you want the shortest walk?
 
 You could walk left to $(2,2)$ or up to $(4,4)$. Each trip is two units long. Try walking one unit left and one up at the same time. You reach $(3,3)$ in just $\sqrt2$ units.
 
-![From (4, 2) the shortest path goes up one and left one to (3, 3).](/homepage/static/images/linear-algebra/2.2.svg)
+![From (4, 2) the shortest path goes up one and left one to (3, 3).](https://aniruddhapisolkar.github.io/homepage/static/images/linear-algebra/2.2.svg)
 
 ## Why can't we do better?
 
@@ -133,6 +133,6 @@ $$
 
 ---
 
-Previous: [2.1 Orthogonal vectors and subspaces](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-2-1/)
+Previous: [2.1 Orthogonal vectors and subspaces](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-2-1/)
 
-Next: [2.3 Least squares and projection matrices](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-2-3/)
+Next: [2.3 Least squares and projection matrices](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-2-3/)

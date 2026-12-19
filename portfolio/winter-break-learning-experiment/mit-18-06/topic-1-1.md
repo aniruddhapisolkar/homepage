@@ -3,7 +3,7 @@ title: "1.1 The geometry of linear equations"
 description: "1.1 The geometry of linear equations in the MIT 18.06 Linear Algebra guide."
 ---
 
-[Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 1](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-1/)
+[Guide contents](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 1](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-1/)
 
 A shop sells fruit in two kinds of bags. Bag A contains two apples and one pear. Bag B contains one apple and two pears. You want seven apples and five pears. How many bags of each kind should you buy?
 
@@ -25,7 +25,7 @@ How could we find it without guessing? Double the apple equation to get $4x+2y=1
 
 A **vector** here is simply an ordered list of two numbers. Agree to put apples first. Bag A is $(2,1)$ and bag B is $(1,2)$. Adding these lists means adding apples to apples and pears to pears.
 
-![Each blue step adds two apples and one pear. The last step adds one apple and two pears.](/homepage/static/images/linear-algebra/1.1.svg)
+![Each blue step adds two apples and one pear. The last step adds one apple and two pears.](https://aniruddhapisolkar.github.io/homepage/static/images/linear-algebra/1.1.svg)
 
 The axes have changed. Here a point tells you how much fruit you have. Each step adds a bag. Follow the first two blue steps to $(4,2)$, then the third to $(6,3)$. The orange step finishes the order.
 
@@ -145,6 +145,6 @@ $$
 
 ---
 
-Previous: [Unit 1](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-1/)
+Previous: [Unit 1](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-1/)
 
-Next: [1.2 What a matrix does](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-1-2/)
+Next: [1.2 What a matrix does](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-1-2/)

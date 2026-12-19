@@ -14,7 +14,8 @@ from urllib.parse import urlsplit, unquote
 ROOT = Path(__file__).resolve().parent.parent
 SOURCE = ROOT / "portfolio" / "tsmt"
 SITE = ROOT / "_site"
-BASE = urlsplit(json.loads((ROOT / "leafpress.json").read_text())["site"]["baseURL"]).path.rstrip("/")
+SITE_URL = urlsplit(json.loads((ROOT / "leafpress.json").read_text())["site"]["baseURL"])
+BASE = SITE_URL.path.rstrip("/")
 PREFIX = BASE + "/portfolio/tsmt/"
 CONTENT = re.compile(r'<div\b[^>]*\bclass="lp-content"[^>]*>')
 DIV = re.compile(r"</?div\b[^>]*>")
@@ -138,19 +139,25 @@ PHYSICS = {
 MATH = re.compile(r"\$\$[\s\S]*?\$\$|(?<!\$)\$[^\n$]+\$(?!\$)")
 
 
+def site_paths(urls):
+    for url in urls:
+        target = urlsplit(url)
+        if not target.netloc or target.netloc == SITE_URL.netloc:
+            yield target.path
+
+
 def check_physics_links(page, html, required, project_path):
     parsed = Links()
     parsed.feed(html)
-    missing = set(required).difference(parsed.links)
+    missing = set(required).difference(site_paths(parsed.links))
     if missing:
         raise ValueError(f"{page}: missing navigation {sorted(missing)}")
-    for href in parsed.links:
-        target = urlsplit(href).path
+    for target in site_paths(parsed.links):
         if target.startswith(project_path) and not (
             SITE / target.removeprefix(BASE + "/") / "index.html"
         ).is_file():
-            raise ValueError(f"{page}: invalid link {href}")
-    return parsed.images
+            raise ValueError(f"{page}: invalid link {target}")
+    return list(site_paths(parsed.images))
 
 
 def render_math_article(source, page):

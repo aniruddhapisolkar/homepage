@@ -3,13 +3,13 @@ title: "1.9 All solutions of Ax = b"
 description: "1.9 All solutions of Ax = b in the MIT 18.06 Linear Algebra guide."
 ---
 
-[Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 1](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-1/)
+[Guide contents](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 1](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-1/)
 
 You have four hours to spend on reading and practice. How many ways can you split the time?
 
 Let $x$ be reading hours and $y$ practice hours. One plan is $(0,4)$. Move an hour from practice to reading and you get $(1,3)$. Do it again and you get $(2,2)$.
 
-![The table gives three solutions of x + y = 4. Moving right by one and down by one keeps the sum fixed.](/homepage/static/images/linear-algebra/1.9.svg)
+![The table gives three solutions of x + y = 4. Moving right by one and down by one keeps the sum fixed.](https://aniruddhapisolkar.github.io/homepage/static/images/linear-algebra/1.9.svg)
 
 Two pieces describe every plan. Start with one plan that works. Then make any change that preserves the total.
 
@@ -131,6 +131,6 @@ $$
 
 ---
 
-Previous: [1.8 Pivot variables and special solutions](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-1-8/)
+Previous: [1.8 Pivot variables and special solutions](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-1-8/)
 
-Next: [1.10 Independence, basis and dimension](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-1-10/)
+Next: [1.10 Independence, basis and dimension](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-1-10/)

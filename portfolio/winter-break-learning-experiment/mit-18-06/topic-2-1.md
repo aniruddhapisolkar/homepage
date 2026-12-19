@@ -3,11 +3,11 @@ title: "2.1 Orthogonal vectors and subspaces"
 description: "2.1 Orthogonal vectors and subspaces in the MIT 18.06 Linear Algebra guide."
 ---
 
-[Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 2](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-2/)
+[Guide contents](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 2](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-2/)
 
 Walk three blocks east and four north. Now imagine turning your whole route a quarter turn to the left. East becomes north, and north becomes west. Your new trip goes four west and three north.
 
-![The arrows point three right and four up, and four left and three up. They meet at a right angle.](/homepage/static/images/linear-algebra/2.1.svg)
+![The arrows point three right and four up, and four left and three up. They meet at a right angle.](https://aniruddhapisolkar.github.io/homepage/static/images/linear-algebra/2.1.svg)
 
 The arrows have the same length, five blocks. They meet at a right angle. How could you check that angle using only the numbers $(3,4)$ and $(-4,3)$?
 
@@ -133,6 +133,6 @@ $$
 
 ---
 
-Previous: [1.13 Graphs, networks and incidence matrices](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-1-13/)
+Previous: [1.13 Graphs, networks and incidence matrices](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-1-13/)
 
-Next: [2.2 Projections onto subspaces](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-2-2/)
+Next: [2.2 Projections onto subspaces](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-2-2/)

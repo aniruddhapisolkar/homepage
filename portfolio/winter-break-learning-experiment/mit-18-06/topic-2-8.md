@@ -3,13 +3,13 @@ title: "2.8 Eigenvalues and eigenvectors"
 description: "2.8 Eigenvalues and eigenvectors in the MIT 18.06 Linear Algebra guide."
 ---
 
-[Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 2](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-2/)
+[Guide contents](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 2](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-2/)
 
 Swap the two numbers in $(2,1)$. You get $(1,2)$. Draw arrows from the origin to those two points and you'll see that the arrow has turned.
 
 Now swap the numbers in $(1,1)$. Nothing happens. Try $(1,-1)$. It becomes $(-1,1)$, exactly the same arrow pointing backward.
 
-![The first point stays fixed. The second reverses direction. The third changes direction.](/homepage/static/images/linear-algebra/2.8.svg)
+![The first point stays fixed. The second reverses direction. The third changes direction.](https://aniruddhapisolkar.github.io/homepage/static/images/linear-algebra/2.8.svg)
 
 What makes the last two arrows special? Both stay on the same line through the origin. We could describe the whole change just by multiplying the original arrow by a number.
 
@@ -127,6 +127,6 @@ $$
 
 ---
 
-Previous: [2.7 Cramer’s rule, inverse and volume](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-2-7/)
+Previous: [2.7 Cramer’s rule, inverse and volume](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-2-7/)
 
-Next: [2.9 Diagonalization and powers](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-2-9/)
+Next: [2.9 Diagonalization and powers](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-2-9/)

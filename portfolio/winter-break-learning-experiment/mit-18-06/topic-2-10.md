@@ -3,13 +3,13 @@ title: "2.10 Differential equations and the matrix exponential"
 description: "2.10 Differential equations and the matrix exponential in the MIT 18.06 Linear Algebra guide."
 ---
 
-[Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 2](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-2/)
+[Guide contents](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 2](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-2/)
 
 Two rooms share a wall. One starts at 30 degrees and the other at 10. Heat flows from the warmer room to the cooler one. Suppose the rooms lose no heat to the outside and have equal heat capacities. Where do the temperatures end up?
 
 You might guess 20 degrees in each. Let's find out what happens along the way.
 
-![Both temperatures approach 20 degrees. Their sum stays at 40.](/homepage/static/images/linear-algebra/2.10.svg)
+![Both temperatures approach 20 degrees. Their sum stays at 40.](https://aniruddhapisolkar.github.io/homepage/static/images/linear-algebra/2.10.svg)
 
 ## Read the equations as rates
 
@@ -135,6 +135,6 @@ $$
 
 ---
 
-Previous: [2.9 Diagonalization and powers](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-2-9/)
+Previous: [2.9 Diagonalization and powers](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-2-9/)
 
-Next: [2.11 Markov matrices and Fourier series](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-2-11/)
+Next: [2.11 Markov matrices and Fourier series](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-2-11/)

@@ -3,7 +3,7 @@ title: "2.3 Least squares and projection matrices"
 description: "2.3 Least squares and projection matrices in the MIT 18.06 Linear Algebra guide."
 ---
 
-[Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 2](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-2/)
+[Guide contents](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 2](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-2/)
 
 At times 0, 1 and 2, a sensor reads 1, 2 and 5. You'd like a simple rule for predicting the reading. Could a straight line hit all three?
 
@@ -15,7 +15,7 @@ Try the line through the first and last points. It predicts 1, 3 and 5. Subtract
 
 We square so positive and negative errors can't cancel, and so a large miss costs more than a small one. **Least squares** means choosing the line with the smallest such score.
 
-![The readings are 1, 2 and 5. At the middle time the fit is two thirds too high.](/homepage/static/images/linear-algebra/2.3.svg)
+![The readings are 1, 2 and 5. At the middle time the fit is two thirds too high.](https://aniruddhapisolkar.github.io/homepage/static/images/linear-algebra/2.3.svg)
 
 The blue line misses all three readings, yet it scores better. Here's how we find it.
 
@@ -145,6 +145,6 @@ $$
 
 ---
 
-Previous: [2.2 Projections onto subspaces](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-2-2/)
+Previous: [2.2 Projections onto subspaces](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-2-2/)
 
-Next: [2.4 Orthogonal matrices and Gram–Schmidt](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-2-4/)
+Next: [2.4 Orthogonal matrices and Gram–Schmidt](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-2-4/)

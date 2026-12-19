@@ -3,7 +3,7 @@ title: "1.10 Independence, basis and dimension"
 description: "1.10 Independence, basis and dimension in the MIT 18.06 Linear Algebra guide."
 ---
 
-[Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 1](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-1/)
+[Guide contents](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 1](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-1/)
 
 Imagine giving directions on a street grid. You can say “walk three blocks east and two north.” You could also say “walk two blocks northeast and one east,” where a northeast step moves one block each way.
 
@@ -125,6 +125,6 @@ $$
 
 ---
 
-Previous: [1.9 All solutions of Ax = b](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-1-9/)
+Previous: [1.9 All solutions of Ax = b](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-1-9/)
 
-Next: [1.11 The four fundamental subspaces](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-1-11/)
+Next: [1.11 The four fundamental subspaces](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-1-11/)

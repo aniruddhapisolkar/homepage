@@ -3,13 +3,13 @@ title: "1.7 Column space and nullspace"
 description: "1.7 Column space and nullspace in the MIT 18.06 Linear Algebra guide."
 ---
 
-[Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 1](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-1/)
+[Guide contents](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 1](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-1/)
 
 A machine accepts two numbers. It adds the first to twice the second. Call that result $s$. Then it prints $s$ and $2s$.
 
 Try $(1,1)$. We get $s=1+2=3$, then the machine prints $(3,6)$. Could you get it to print $(3,7)$ by choosing a cleverer input?
 
-![The first two inputs both give zero. The last two give outputs with the second number twice the first.](/homepage/static/images/linear-algebra/1.7.svg)
+![The first two inputs both give zero. The last two give outputs with the second number twice the first.](https://aniruddhapisolkar.github.io/homepage/static/images/linear-algebra/1.7.svg)
 
 No. Once the first number is three, the second has to be six. We can learn quite a bit about this machine without trying every input.
 
@@ -133,6 +133,6 @@ $$
 
 ---
 
-Previous: [1.6 Transposes, permutations and vector spaces](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-1-6/)
+Previous: [1.6 Transposes, permutations and vector spaces](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-1-6/)
 
-Next: [1.8 Pivot variables and special solutions](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-1-8/)
+Next: [1.8 Pivot variables and special solutions](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-1-8/)

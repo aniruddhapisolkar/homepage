@@ -3,13 +3,13 @@ title: "1.2 What a matrix does"
 description: "1.2 What a matrix does in the MIT 18.06 Linear Algebra guide."
 ---
 
-[Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 1](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-1/)
+[Guide contents](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 1](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-1/)
 
 You took two quizzes. Your teacher remembers that your scores added up to four. Can you tell what you scored on each?
 
 Maybe you got three points and one point. Maybe you got two on each. The problem is that the teacher saved only the sum. Several different answers look exactly alike once we add them.
 
-![Three different score pairs all have a total of four.](/homepage/static/images/linear-algebra/1.2.svg)
+![Three different score pairs all have a total of four.](https://aniruddhapisolkar.github.io/homepage/static/images/linear-algebra/1.2.svg)
 
 Compare the first two rows. The first score went down by one and the second went up by one. The change $(-1,1)$ has a total of zero. You can add that change to any pair without affecting its sum.
 
@@ -129,6 +129,6 @@ $$
 
 ---
 
-Previous: [1.1 The geometry of linear equations](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-1-1/)
+Previous: [1.1 The geometry of linear equations](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-1-1/)
 
-Next: [1.3 Elimination with matrices](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-1-3/)
+Next: [1.3 Elimination with matrices](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-1-3/)

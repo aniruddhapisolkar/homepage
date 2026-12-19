@@ -3,7 +3,7 @@ title: "3.2 Complex matrices and the fast Fourier transform"
 description: "3.2 Complex matrices and the fast Fourier transform in the MIT 18.06 Linear Algebra guide."
 ---
 
-[Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 3](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-3/)
+[Guide contents](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 3](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-3/)
 
 A sound recorder gives you four numbers in time order. You'd like to know whether they describe a steady sound or a pattern that alternates rapidly. Try adding the samples. Then try adding with signs $+,-,+,-$.
 
@@ -15,7 +15,7 @@ The two tests above use weights that stay fixed or flip halfway around a circle.
 
 The number $i$ satisfies $i^2=-1$. Multiplying by $i$ rotates a point a quarter turn counterclockwise. Multiplying by $-i$ goes clockwise. Starting at 1, four clockwise steps bring you back to 1.
 
-![Read clockwise starting on the right at 1, then minus i, minus one and i.](/homepage/static/images/linear-algebra/3.2.svg)
+![Read clockwise starting on the right at 1, then minus i, minus one and i.](https://aniruddhapisolkar.github.io/homepage/static/images/linear-algebra/3.2.svg)
 
 For samples $a,b,c,d$ write $p(z)=a+bz+cz^2+dz^3$. Substitute $z=1$ for the ordinary sum and $z=-1$ for the alternating sum. With $z=-i$ the weights are $1,-i,-1,i$. Each weight is a quarter turn past the last one.
 
@@ -135,6 +135,6 @@ $$
 
 ---
 
-Previous: [3.1 Symmetric matrices and positive definiteness](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-3-1/)
+Previous: [3.1 Symmetric matrices and positive definiteness](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-3-1/)
 
-Next: [3.3 Positive definite matrices and minima](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-3-3/)
+Next: [3.3 Positive definite matrices and minima](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-3-3/)

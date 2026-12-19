@@ -3,11 +3,11 @@ title: "3.1 Symmetric matrices and positive definiteness"
 description: "3.1 Symmetric matrices and positive definiteness in the MIT 18.06 Linear Algebra guide."
 ---
 
-[Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 3](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-3/)
+[Guide contents](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 3](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-3/)
 
 Imagine drawing a circle on a rubber sheet. Pull the sheet from the sides until the circle is three times as wide. Leave its height alone. You can describe what happened in a sentence because we picked directions that line up with the stretch.
 
-![In eigenvector coordinates a unit circle becomes an ellipse with radii three and one.](/homepage/static/images/linear-algebra/3.1.svg)
+![In eigenvector coordinates a unit circle becomes an ellipse with radii three and one.](https://aniruddhapisolkar.github.io/homepage/static/images/linear-algebra/3.1.svg)
 
 What if the stretch happened along a diagonal? The arithmetic in our usual horizontal and vertical coordinates would look more complicated. We can make it simple again by finding the directions of the stretch.
 
@@ -135,6 +135,6 @@ $$
 
 ---
 
-Previous: [2.11 Markov matrices and Fourier series](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-2-11/)
+Previous: [2.11 Markov matrices and Fourier series](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-2-11/)
 
-Next: [3.2 Complex matrices and the fast Fourier transform](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-3-2/)
+Next: [3.2 Complex matrices and the fast Fourier transform](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-3-2/)

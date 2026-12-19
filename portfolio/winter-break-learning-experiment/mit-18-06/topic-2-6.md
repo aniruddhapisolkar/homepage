@@ -3,7 +3,7 @@ title: "2.6 Determinant formulas and cofactors"
 description: "2.6 Determinant formulas and cofactors in the MIT 18.06 Linear Algebra guide."
 ---
 
-[Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 2](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-2/)
+[Guide contents](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 2](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-2/)
 
 A three-by-three determinant can take a few elimination steps. But what if the first row is almost all zeros? We can use those zeros to turn the whole problem into one two-by-two calculation.
 
@@ -131,6 +131,6 @@ $$
 
 ---
 
-Previous: [2.5 Properties of determinants](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-2-5/)
+Previous: [2.5 Properties of determinants](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-2-5/)
 
-Next: [2.7 Cramer’s rule, inverse and volume](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-2-7/)
+Next: [2.7 Cramer’s rule, inverse and volume](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-2-7/)

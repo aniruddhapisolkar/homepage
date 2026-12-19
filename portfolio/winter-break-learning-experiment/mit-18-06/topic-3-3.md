@@ -3,7 +3,7 @@ title: "3.3 Positive definite matrices and minima"
 description: "3.3 Positive definite matrices and minima in the MIT 18.06 Linear Algebra guide."
 ---
 
-[Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 3](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-3/)
+[Guide contents](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 3](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-3/)
 
 If you know how to complete a square, you already know how to find the bottom of some curved surfaces. Start with $x^2-6x$. Rewrite it as $(x-3)^2-9$. A square can't go below zero, so the lowest value is $-9$ at $x=3$.
 
@@ -23,7 +23,7 @@ $$2x+y=3,\qquad x+2y=0.$$
 
 The second equation gives $x=-2y$. Put that into the first to get $-3y=3$. So $y=-1$ and $x=2$. Substituting into the original expression gives $8-4+2-12=-6$.
 
-![The low point is (2, −1). The smaller ellipse is one unit above it, the larger four units above.](/homepage/static/images/linear-algebra/3.3.svg)
+![The low point is (2, −1). The smaller ellipse is one unit above it, the larger four units above.](https://aniruddhapisolkar.github.io/homepage/static/images/linear-algebra/3.3.svg)
 
 A flat spot could also be a hilltop or a saddle. We still have to check what happens when we move away.
 
@@ -141,6 +141,6 @@ $$
 
 ---
 
-Previous: [3.2 Complex matrices and the fast Fourier transform](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-3-2/)
+Previous: [3.2 Complex matrices and the fast Fourier transform](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-3-2/)
 
-Next: [3.4 Similar matrices and Jordan form](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-3-4/)
+Next: [3.4 Similar matrices and Jordan form](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-3-4/)

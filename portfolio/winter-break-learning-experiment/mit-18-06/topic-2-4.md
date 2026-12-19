@@ -3,13 +3,13 @@ title: "2.4 Orthogonal matrices and Gram–Schmidt"
 description: "2.4 Orthogonal matrices and Gram–Schmidt in the MIT 18.06 Linear Algebra guide."
 ---
 
-[Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 2](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-2/)
+[Guide contents](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 2](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-2/)
 
 Imagine measuring a room with two rulers fixed at an awkward angle. A step along the second ruler also moves you partway along the first. How do you separate the two movements?
 
 Keep the first direction. Break the second arrow into the part that follows the first and the part that's perpendicular. Keep just the perpendicular part.
 
-![A vector splits into its shadow along the first axis and the perpendicular remainder.](/homepage/static/images/linear-algebra/2.4.svg)
+![A vector splits into its shadow along the first axis and the perpendicular remainder.](https://aniruddhapisolkar.github.io/homepage/static/images/linear-algebra/2.4.svg)
 
 This is the idea behind **Gram–Schmidt**. We want perpendicular directions that still reach all the points the original arrows could reach.
 
@@ -133,6 +133,6 @@ $$
 
 ---
 
-Previous: [2.3 Least squares and projection matrices](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-2-3/)
+Previous: [2.3 Least squares and projection matrices](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-2-3/)
 
-Next: [2.5 Properties of determinants](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-2-5/)
+Next: [2.5 Properties of determinants](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-2-5/)

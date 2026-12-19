@@ -3,7 +3,7 @@ title: "3.8 Left and right inverses and the pseudoinverse"
 description: "3.8 Left and right inverses and the pseudoinverse in the MIT 18.06 Linear Algebra guide."
 ---
 
-[Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 3](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-3/)
+[Guide contents](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 3](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-3/)
 
 A sensor measures one number $x$ and prints two readings, $x$ and $2x$. One day the display says $(1,3)$. The first reading suggests $x=1$. The second suggests $x=1.5$. Which value should we use?
 
@@ -23,7 +23,7 @@ Our recovery rule is the row $(1,2)/5$. Apply it to any perfect pair $(x,2x)$ an
 
 Now suppose the sensor takes two numbers and prints just $x_1+2x_2$. It prints 7. The pairs $(7,0)$ and $(1,3)$ both work. Which solution has the smallest length?
 
-![The shortest path from zero to x + 2y = 7 ends at (1.4, 2.8).](/homepage/static/images/linear-algebra/3.8.svg)
+![The shortest path from zero to x + 2y = 7 ends at (1.4, 2.8).](https://aniruddhapisolkar.github.io/homepage/static/images/linear-algebra/3.8.svg)
 
 The shortest trip from zero to the line meets it at a right angle. To move along the line we could add $(2,-1)$, since that changes the reading by zero. The direction $(1,2)$ is perpendicular to that move. So look for a solution of the form $t(1,2)$.
 
@@ -149,6 +149,6 @@ $$
 
 ---
 
-Previous: [3.7 Change of basis and image compression](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-3-7/)
+Previous: [3.7 Change of basis and image compression](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-3-7/)
 
-Next: [Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/)
+Next: [Guide contents](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/)

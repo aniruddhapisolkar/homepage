@@ -3,7 +3,7 @@ title: "3.6 Linear transformations and their matrices"
 description: "3.6 Linear transformations and their matrices in the MIT 18.06 Linear Algebra guide."
 ---
 
-[Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 3](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-3/)
+[Guide contents](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 3](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-3/)
 
 Can a matrix take a derivative? Try differentiating $4+3t+2t^2$ by hand. The constant disappears, $3t$ becomes 3 and $2t^2$ becomes $4t$. The answer is $3+4t$.
 
@@ -137,6 +137,6 @@ $$
 
 ---
 
-Previous: [3.5 Singular value decomposition](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-3-5/)
+Previous: [3.5 Singular value decomposition](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-3-5/)
 
-Next: [3.7 Change of basis and image compression](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-3-7/)
+Next: [3.7 Change of basis and image compression](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-3-7/)
