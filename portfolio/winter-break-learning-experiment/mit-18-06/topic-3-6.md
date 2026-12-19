@@ -43,13 +43,35 @@ The **range** is the collection of possible answers. Want $r+st$? Start with $rt
 
 In the practice problems we sometimes keep the same three-element basis on both sides. If the answer has no $t^2$ term, record a zero in that position. This lets you apply the same matrix twice.
 
+## Test a rule before you build its matrix
+
+A rule that adds a fixed nonzero vector fails immediately. It moves zero, while every linear map must send zero to zero. Passing that first test isn't enough. Squaring sends zero to zero, but $T(2)=4$ differs from $2T(1)=2$.
+
+For a rule that passes, try rotating the plane through angle $\theta$. The horizontal unit arrow goes to $(\cos\theta,\sin\theta)$. The vertical unit arrow points a quarter turn farther, so it goes to $(-\sin\theta,\cos\theta)$. These are the columns of the rotation matrix.
+
+$$R_\theta=\begin{bmatrix}\cos\theta&-\sin\theta\\\sin\theta&\cos\theta\end{bmatrix}.$$
+
+Two successive rotations add their angles. Multiply $R_\alpha R_\beta$ and read the top left entry to recover $\cos(\alpha+\beta)=\cos\alpha\cos\beta-\sin\alpha\sin\beta$.
+
+## Change the basis on just one side
+
+Project onto the diagonal $y=x$. In standard coordinates both unit arrows land at $(1/2,1/2)$. The matrix has four entries equal to $1/2$. In axes along and perpendicular to the diagonal, the very same operation keeps the first coordinate and zeros the second.
+
+More generally, let $V$ contain the input basis and $W$ the output basis in ordinary coordinates. Convert the input with $V$, apply $A$, then convert back with $W^{-1}$. The new matrix is $W^{-1}AV$. The two bases needn't match. That's how the SVD can simplify a rectangular transformation.
+
 ## Try it yourself
 
 What matrix column corresponds to $t^3$ if we extend the input basis by one term and use $1,t,t^2$ for the output?
 
 **Check your work.** The derivative is $3t^2$. Write $(0,0,3)$ in the fourth column.
 
-[MIT OpenCourseWare lesson](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/positive-definite-matrices-and-applications/linear-transformations-and-their-matrices/) · [Gilbert Strang, *Introduction to Linear Algebra*, 5th ed.](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html), Ch. 8
+## Read and practice
+
+[MIT lesson and recitation](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/positive-definite-matrices-and-applications/linear-transformations-and-their-matrices/) · [Lecture summary](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses3-6sum/) · [Problems](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses3-6prob/) · [Solutions](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses3-6sol/)
+
+**MIT’s assigned reading** in Strang’s [fifth edition](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html) is §8.1. Printed pages 401–410 correspond to PDF pages 412–421 in the 585-page copy. See the [reading on OCW](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/positive-definite-matrices-and-applications/linear-transformations-and-their-matrices/#suggested-reading).
+
+**Sixth-edition match** from the [book contents](https://math.mit.edu/~gs/linearalgebra/ila6/indexila6.html) — §§8.1–8.2.
 
 ## Practice questions
 
