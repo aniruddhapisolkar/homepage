@@ -5,57 +5,115 @@ description: "1.4 Products and inverses in the MIT 18.06 Linear Algebra guide."
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 1](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-1/)
 
-First double the horizontal coordinate with $B(x,y)=(2x,y)$. Then shear with $A(x,y)=(x+y,y)$. The result $AB(x,y)=(2x+y,y)$ differs from $BA(x,y)=(2x+2y,y)$. Read the rightmost action first.
+Start with the point $(2,3)$. Double its first coordinate. You get $(4,3)$. Now add the second coordinate to the first. You finish at $(7,3)$.
 
-To build $AB$, apply $A$ to each column of $B$. Each output entry pairs a row of $A$ with a column of $B$, multiplying corresponding entries and adding. The inner sizes must match. An $m$ by $n$ matrix times an $n$ by $p$ matrix gives $m$ by $p$.
+Do those instructions in the other order. Adding first gives $(5,3)$. Doubling next gives $(10,3)$. Same instructions, different result. That's the main thing to remember about multiplying matrices.
 
-Undo the shear first, then halve. The inverse sends $(s,t)$ to $((s-t)/2,t)$. Thus $(AB)^{-1}=B^{-1}A^{-1}$ when both inverses exist. To find a square inverse by rows, reduce $[A\mid I]$ to $[I\mid A^{-1}]$. The same operations that undo $A$ act on every column of the identity $I$.
+## Read a product from the right
+
+Call the doubling rule $B$ and the adding rule $A$. Here are their matrices.
+
+$$B=\begin{bmatrix}2&0\\0&1\end{bmatrix},\qquad A=\begin{bmatrix}1&1\\0&1\end{bmatrix}.$$
+
+Doing $B$ first and $A$ second gives $A(Bx)$. We shorten this to $ABx$. To build a single matrix for the whole trip, ask where the two unit steps go.
+
+The first step $(1,0)$ becomes $(2,0)$ under $B$. Adding zero changes nothing. Write $(2,0)$ in column one.
+
+The second step $(0,1)$ stays $(0,1)$ under $B$. Then $A$ makes it $(1,1)$. Write that in column two.
+
+$$AB=\begin{bmatrix}2&1\\0&1\end{bmatrix}.$$
+
+Check our starting point. The first row gives $2\cdot2+1\cdot3=7$. This row-times-column calculation works because each column of $AB$ is $A$ applied to the corresponding column of $B$. The number of outputs from $B$ must match the number of inputs to $A$.
+
+## How do we get home?
+
+From $(7,3)$ undo the last instruction first. Subtract three to recover four. Then halve four to recover two. For any final point $(s,t)$ the original was $((s-t)/2,t)$.
+
+The rule that takes you back is the **inverse**, written $(AB)^{-1}$. We just saw why $(AB)^{-1}=B^{-1}A^{-1}$.
+
+For a square matrix you can find the inverse by elimination. Put a copy of the identity $I$ (ones on the diagonal, zeros elsewhere) beside it. Perform the same row operations on both halves until the left side becomes $I$.
+
+$$\left[\begin{array}{cc|cc}2&1&1&0\\0&1&0&1\end{array}\right]\longrightarrow\left[\begin{array}{cc|cc}1&0&1/2&-1/2\\0&1&0&1\end{array}\right].$$
+
+Here we subtracted row two from row one, then halved row one. The right half records exactly how to undo the original rule. If you run out of pivots, two inputs can produce the same output. No inverse can tell them apart.
+
+## Try it yourself
+
+What does $BA$ do to $(1,1)$?
+
+**Check your work.** Apply $A$ first to get $(2,1)$, then $B$ to get $(4,1)$. Compare that with $AB(1,1)=(3,1)$.
 
 [MIT OpenCourseWare lesson](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/ax-b-and-the-four-subspaces/multiplication-and-inverse-matrices/) · [Gilbert Strang, *Introduction to Linear Algebra*, 5th ed.](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html), Ch. 2
 
 ## Practice questions
 
-*Original problems. Read tuples as column vectors unless specified. A semicolon inside a matrix starts a new row.*
+*Work through one set at a time. Each set uses the same information for four questions. The last four are challenges.*
 
-1. For $A=[1,2;0,1],B=[2,0;0,3]$, compute $AB$ by columns.
+### Questions 1–4
 
-2. For $A=[1,2;0,1],B=[2,0;0,3]$, compute $BA$ and compare its action or size.
+$$
+A=\begin{bmatrix}1&2\\0&1\end{bmatrix},B=\begin{bmatrix}2&0\\0&3\end{bmatrix}
+$$
 
-3. For $A=[1,2;0,1],B=[2,0;0,3]$, invert $AB$ by elimination or exhibit a hidden input.
+1. Compute $AB$ by columns.
 
-4. For $A=[1,2;0,1],B=[2,0;0,3]$, solve $BAx=e_1$ completely.
+2. Compute $BA$ and compare its action or size.
 
-5. For $A=[1,2;2,4],B=[0,1;1,0]$, compute $AB$ by columns.
+3. Invert $AB$ by elimination or exhibit a hidden input.
 
-6. For $A=[1,2;2,4],B=[0,1;1,0]$, compute $BA$ and compare its action or size.
+4. Solve $BAx=e_1$ completely.
 
-7. For $A=[1,2;2,4],B=[0,1;1,0]$, invert $AB$ by elimination or exhibit a hidden input.
+### Questions 5–8
 
-8. For $A=[1,2;2,4],B=[0,1;1,0]$, solve $BAx=e_1$ completely.
+$$
+A=\begin{bmatrix}1&2\\2&4\end{bmatrix},B=\begin{bmatrix}0&1\\1&0\end{bmatrix}
+$$
 
-9. For $A=[1,0,1;0,1,1],B=[1,0;0,1;0,0]$, compute $AB$ by columns.
+5. Compute $AB$ by columns.
 
-10. For $A=[1,0,1;0,1,1],B=[1,0;0,1;0,0]$, compute $BA$ and compare its action or size.
+6. Compute $BA$ and compare its action or size.
 
-11. For $A=[1,0,1;0,1,1],B=[1,0;0,1;0,0]$, invert $AB$ by elimination or exhibit a hidden input.
+7. Invert $AB$ by elimination or exhibit a hidden input.
 
-12. For $A=[1,0,1;0,1,1],B=[1,0;0,1;0,0]$, solve $BAx=e_1$ completely.
+8. Solve $BAx=e_1$ completely.
 
-13. For $A=[1,1;1,-1],B=[0,-1;1,0]$, compute $AB$ by columns.
+### Questions 9–12
 
-14. For $A=[1,1;1,-1],B=[0,-1;1,0]$, compute $BA$ and compare its action or size.
+$$
+A=\begin{bmatrix}1&0&1\\0&1&1\end{bmatrix},B=\begin{bmatrix}1&0\\0&1\\0&0\end{bmatrix}
+$$
 
-15. For $A=[1,1;1,-1],B=[0,-1;1,0]$, invert $AB$ by elimination or exhibit a hidden input.
+9. Compute $AB$ by columns.
 
-16. For $A=[1,1;1,-1],B=[0,-1;1,0]$, solve $BAx=e_1$ completely.
+10. Compute $BA$ and compare its action or size.
+
+11. Invert $AB$ by elimination or exhibit a hidden input.
+
+12. Solve $BAx=e_1$ completely.
+
+### Questions 13–16
+
+$$
+A=\begin{bmatrix}1&1\\1&-1\end{bmatrix},B=\begin{bmatrix}0&-1\\1&0\end{bmatrix}
+$$
+
+13. Compute $AB$ by columns.
+
+14. Compute $BA$ and compare its action or size.
+
+15. Invert $AB$ by elimination or exhibit a hidden input.
+
+16. Solve $BAx=e_1$ completely.
+
+### Challenges
 
 17. Prove the reverse order rule by multiplying both ways.
 
 18. Find nonzero square matrices with zero product.
 
-19. Which two by two matrices commute with $[1,0;0,2]$?
+19. Which two by two matrices commute with $\begin{bmatrix}1&0\\0&2\end{bmatrix}$?
 
-20. Derive the inverse of $[a,b;c,d]$ when $ad-bc$ is nonzero.
+20. Derive the inverse of $\begin{bmatrix}a&b\\c&d\end{bmatrix}$ when $ad-bc$ is nonzero.
 
 ---
 
