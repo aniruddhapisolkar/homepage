@@ -5,51 +5,107 @@ description: "2.8 Eigenvalues and eigenvectors in the MIT 18.06 Linear Algebra g
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 2](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-2/)
 
-Exchange the coordinates of every point in a plane. Most arrows change direction. But $(1,1)$ stays put and $(1,-1)$ flips. Both stay on their original lines. A nonzero vector satisfying $Av=\lambda v$ is an **eigenvector**. The multiplier $\lambda$ is its eigenvalue, here 1 or $-1$.
+Swap the two numbers in $(2,1)$. You get $(1,2)$. Draw arrows from the origin to those two points and you'll see that the arrow has turned.
 
-Move everything to one side. We want $(A-\lambda I)v=0$ to have more than the zero answer. That requires a missing pivot. For the swap matrix the determinant is $\lambda^2-1$, so the two directions above account for all possibilities.
+Now swap the numbers in $(1,1)$. Nothing happens. Try $(1,-1)$. It becomes $(-1,1)$, exactly the same arrow pointing backward.
 
-![Swapping coordinates fixes the rising diagonal and reverses the falling one](/homepage/static/images/linear-algebra/2.8.svg)
+![The first point stays fixed. The second reverses direction. The third changes direction.](/homepage/static/images/linear-algebra/2.8.svg)
 
-For each root solve the nullspace problem separately. Keep every independent direction you find. A repeated root may give fewer directions than its multiplicity. Check your roots with their sum, the trace (sum of diagonal entries), and their product, the determinant, counting repetitions.
+What makes the last two arrows special? Both stay on the same line through the origin. We could describe the whole change just by multiplying the original arrow by a number.
+
+## Give the arrow and the multiplier names
+
+A nonzero vector $v$ is an **eigenvector** of $A$ when applying $A$ has the same effect as multiplying $v$ by a single number $\lambda$. That number is the **eigenvalue**.
+
+$$Av=\lambda v.$$
+
+For the swap, $(1,1)$ has eigenvalue 1. The arrow $(1,-1)$ has eigenvalue $-1$. Any nonzero multiple of either arrow also works. An eigenvalue of zero means the arrow collapses to zero. We exclude the zero input because it would satisfy the equation for every multiplier.
+
+## Find the multipliers without guessing
+
+The swap matrix is $A=\begin{bmatrix}0&1\\1&0\end{bmatrix}$. We want $Av-\lambda v=0$. Since the identity matrix $I$ leaves $v$ unchanged, we can write this as $(A-\lambda I)v=0$.
+
+We need a nonzero answer. That means the new matrix must lose a direction. From determinants we know exactly how to test this.
+
+$$\det \begin{bmatrix} -\lambda&1\\1&-\lambda\end{bmatrix}=\lambda^2-1=0.$$
+
+This expression before setting it to zero is a **characteristic polynomial** (using the $\det(A-\lambda I)$ convention). Factor it into $(\lambda-1)(\lambda+1)$. The only possible multipliers are 1 and $-1$.
+
+## Return to the arrows
+
+For $\lambda=1$, the first row says $-x+y=0$. So $y=x$, which gives the line through $(1,1)$. For $\lambda=-1$, the first row says $x+y=0$, giving the other diagonal. Each solution space, including zero, is an **eigenspace**.
+
+As a check, the eigenvalues sum to the trace, the sum of the diagonal entries. Here $1-1=0$. Their product is the determinant, here $-1$. Count repeated roots each time they occur.
+
+## Try it yourself
+
+A matrix doubles the horizontal coordinate and triples the vertical one. Is $(1,1)$ an eigenvector?
+
+**Check your work.** No. The output $(2,3)$ would need the same scale factor in both positions. The two coordinate axes do supply eigenvectors.
 
 [MIT OpenCourseWare lesson](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/least-squares-determinants-and-eigenvalues/eigenvalues-and-eigenvectors/) · [Gilbert Strang, *Introduction to Linear Algebra*, 5th ed.](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html), Ch. 6
 
 ## Practice questions
 
-*Original problems. Read tuples as column vectors unless specified. A semicolon inside a matrix starts a new row.*
+*Work through one set at a time. Each set uses the same information for four questions. The last four are challenges.*
 
-1. For $A=[2,1;1,2]$, find the characteristic polynomial and its roots over the complex numbers.
+### Questions 1–4
 
-2. For $A=[2,1;1,2]$, find bases for the eigenspaces.
+$$
+A=\begin{bmatrix}2&1\\1&2\end{bmatrix}
+$$
 
-3. For $A=[2,1;1,2]$, check trace and determinant and count independent real eigenvectors.
+1. Find the characteristic polynomial and its roots over the complex numbers.
 
-4. For $A=[2,1;1,2]$, predict the eigenvalues of $A^2-2A$ and test for extra eigenvectors.
+2. Find bases for the eigenspaces.
 
-5. For $A=[3,1;0,3]$, find the characteristic polynomial and its roots over the complex numbers.
+3. Check trace and determinant and count independent real eigenvectors.
 
-6. For $A=[3,1;0,3]$, find bases for the eigenspaces.
+4. Predict the eigenvalues of $A^2-2A$ and test for extra eigenvectors.
 
-7. For $A=[3,1;0,3]$, check trace and determinant and count independent real eigenvectors.
+### Questions 5–8
 
-8. For $A=[3,1;0,3]$, predict the eigenvalues of $A^2-2A$ and test for extra eigenvectors.
+$$
+A=\begin{bmatrix}3&1\\0&3\end{bmatrix}
+$$
 
-9. For $A=[1,2,3;0,0,4;0,0,-1]$, find the characteristic polynomial and its roots over the complex numbers.
+5. Find the characteristic polynomial and its roots over the complex numbers.
 
-10. For $A=[1,2,3;0,0,4;0,0,-1]$, find bases for the eigenspaces.
+6. Find bases for the eigenspaces.
 
-11. For $A=[1,2,3;0,0,4;0,0,-1]$, check trace and determinant and count independent real eigenvectors.
+7. Check trace and determinant and count independent real eigenvectors.
 
-12. For $A=[1,2,3;0,0,4;0,0,-1]$, predict the eigenvalues of $A^2-2A$ and test for extra eigenvectors.
+8. Predict the eigenvalues of $A^2-2A$ and test for extra eigenvectors.
 
-13. For $A=[0,-1;1,0]$, find the characteristic polynomial and its roots over the complex numbers.
+### Questions 9–12
 
-14. For $A=[0,-1;1,0]$, find bases for the eigenspaces.
+$$
+A=\begin{bmatrix}1&2&3\\0&0&4\\0&0&-1\end{bmatrix}
+$$
 
-15. For $A=[0,-1;1,0]$, check trace and determinant and count independent real eigenvectors.
+9. Find the characteristic polynomial and its roots over the complex numbers.
 
-16. For $A=[0,-1;1,0]$, predict the eigenvalues of $A^2-2A$ and test for extra eigenvectors.
+10. Find bases for the eigenspaces.
+
+11. Check trace and determinant and count independent real eigenvectors.
+
+12. Predict the eigenvalues of $A^2-2A$ and test for extra eigenvectors.
+
+### Questions 13–16
+
+$$
+A=\begin{bmatrix}0&-1\\1&0\end{bmatrix}
+$$
+
+13. Find the characteristic polynomial and its roots over the complex numbers.
+
+14. Find bases for the eigenspaces.
+
+15. Check trace and determinant and count independent real eigenvectors.
+
+16. Predict the eigenvalues of $A^2-2A$ and test for extra eigenvectors.
+
+### Challenges
 
 17. Why is zero excluded as an eigenvector but allowed as an eigenvalue?
 
