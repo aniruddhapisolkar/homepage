@@ -5,51 +5,113 @@ description: "1.1 The geometry of linear equations in the MIT 18.06 Linear Algeb
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 1](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-1/)
 
-A bag of type A holds two apples and one pear. Type B holds one apple and two pears. Can you get seven apples and five pears? Call the numbers of bags $x,y$. Counting each fruit gives $2x+y=7$ and $x+2y=5$. Each equation draws a line of possible orders. Their intersection satisfies both.
+A shop sells fruit in two kinds of bags. Bag A contains two apples and one pear. Bag B contains one apple and two pears. You want seven apples and five pears. How many bags of each kind should you buy?
 
-Now read down. Write pairs as columns, with apples first. One A gives $u=(2,1)$ and one B gives $v=(1,2)$. The order is a **linear combination** $xu+yv$. Twice the first equation minus the second gives $3x=9$, so $x=3,y=1$. Walk three copies of $u$, then one of $v$. You land at $(7,5)$.
+Try three bags of A. You now have six apples and three pears. You still need one apple and two pears. That's exactly one bag of B.
 
-![Three steps of (2,1) followed by (1,2) reach (7,5)](/homepage/static/images/linear-algebra/1.1.svg)
+You just solved a system of linear equations. Let's see what the symbols say about the shopping you did.
 
-Put the two columns side by side in a matrix $A$. With $z=(x,y)$ and target $b$, both pictures say $Az=b$. In algebra we allow negative and fractional steps. Two nonparallel directions reach every point exactly once. Parallel steps keep you on one line, even if you walk backward.
+## Count one fruit at a time
+
+Call the number of A bags $x$ and the number of B bags $y$. Each A contributes two apples, so $x$ of them contribute $2x$ apples. Each B contributes one more. That gives the first line below. Count pears the same way to get the second.
+
+$$2x+y=7 \qquad x+2y=5.$$
+
+If you draw the first equation on a graph with bags A and B on the axes, every point on its line gives seven apples. Some of those orders have the wrong number of pears. The second line tells us which orders give five pears. We need the point on both lines.
+
+How could we find it without guessing? Double the apple equation to get $4x+2y=14$. Subtract the pear equation. The $2y$ terms cancel, leaving $3x=9$. So $x=3$. Go back to $2x+y=7$ and you get $6+y=7$, or $y=1$.
+
+## Now count one bag at a time
+
+A **vector** here is simply an ordered list of two numbers. Agree to put apples first. Bag A is $(2,1)$ and bag B is $(1,2)$. Adding these lists means adding apples to apples and pears to pears.
+
+![Each blue step adds two apples and one pear. The last step adds one apple and two pears.](/homepage/static/images/linear-algebra/1.1.svg)
+
+The axes have changed. Here a point tells you how much fruit you have. Each step adds a bag. Follow the first two blue steps to $(4,2)$, then the third to $(6,3)$. The orange step finishes the order.
+
+$$3\begin{bmatrix}2\\1\end{bmatrix}+1\begin{bmatrix}1\\2\end{bmatrix}=\begin{bmatrix}7\\5\end{bmatrix}.$$
+
+Multiplying vectors by numbers and adding the results is called a **linear combination**. A **matrix** puts the available vectors side by side. The same order can now be written
+
+$$\underbrace{\begin{bmatrix}2&1\\1&2\end{bmatrix}}_{A}\underbrace{\begin{bmatrix}3\\1\end{bmatrix}}_{z}=\underbrace{\begin{bmatrix}7\\5\end{bmatrix}}_{b}.$$
+
+Read $Az=b$ as “use the amounts in $z$ to combine the columns of $A$ and reach $b$.” In this equation $A$ names the whole table. The first column describes the first bag.
+
+## What could go wrong?
+
+Suppose bag B instead held twice as much of everything as bag A. Every order would have twice as many apples as pears. No order could give seven apples and five pears. Drawing the steps explains why. Both steps now follow the same line.
+
+In the exercises, allow negative and fractional amounts unless a question restricts them. A negative amount means walking backward.
+
+## Try it yourself
+
+Could you reach $(5,4)$ with the original bags?
+
+**Check your work.** Two A bags give $(4,2)$. One B adds $(1,2)$, so the answer is yes. The order is $(2,1)$ and the fruit total is $(5,4)$.
 
 [MIT OpenCourseWare lesson](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/ax-b-and-the-four-subspaces/the-geometry-of-linear-equations/) · [Gilbert Strang, *Introduction to Linear Algebra*, 5th ed.](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html), Ch. 1–2
 
 ## Practice questions
 
-*Original problems. Read tuples as column vectors unless specified. A semicolon inside a matrix starts a new row.*
+*Work through one set at a time. Each set uses the same information for four questions. The last four are challenges.*
 
-1. For $u=(1,2),v=(2,1),b=(4,5)$, write the row equations for $xu+yv=b$.
+### Questions 1–4
 
-2. For $u=(1,2),v=(2,1),b=(4,5)$, find every real solution or prove impossibility.
+$$
+u=(1,2),v=(2,1),b=(4,5)
+$$
 
-3. For $u=(1,2),v=(2,1),b=(4,5)$, describe all reachable targets by equations.
+1. Write the row equations for $xu+yv=b$.
 
-4. For $u=(1,2),v=(2,1),b=(4,5)$, which solutions survive if both weights must be nonnegative integers?
+2. Find every real solution or prove impossibility.
 
-5. For $u=(1,3),v=(-2,-6),b=(2,6)$, write the row equations for $xu+yv=b$.
+3. Describe all reachable targets by equations.
 
-6. For $u=(1,3),v=(-2,-6),b=(2,6)$, find every real solution or prove impossibility.
+4. Which solutions survive if both weights must be nonnegative integers?
 
-7. For $u=(1,3),v=(-2,-6),b=(2,6)$, describe all reachable targets by equations.
+### Questions 5–8
 
-8. For $u=(1,3),v=(-2,-6),b=(2,6)$, which solutions survive if both weights must be nonnegative integers?
+$$
+u=(1,3),v=(-2,-6),b=(2,6)
+$$
 
-9. For $u=(2,4),v=(1,2),b=(3,5)$, write the row equations for $xu+yv=b$.
+5. Write the row equations for $xu+yv=b$.
 
-10. For $u=(2,4),v=(1,2),b=(3,5)$, find every real solution or prove impossibility.
+6. Find every real solution or prove impossibility.
 
-11. For $u=(2,4),v=(1,2),b=(3,5)$, describe all reachable targets by equations.
+7. Describe all reachable targets by equations.
 
-12. For $u=(2,4),v=(1,2),b=(3,5)$, which solutions survive if both weights must be nonnegative integers?
+8. Which solutions survive if both weights must be nonnegative integers?
 
-13. For $u=(1,1,0),v=(0,1,1),b=(2,5,3)$, write the row equations for $xu+yv=b$.
+### Questions 9–12
 
-14. For $u=(1,1,0),v=(0,1,1),b=(2,5,3)$, find every real solution or prove impossibility.
+$$
+u=(2,4),v=(1,2),b=(3,5)
+$$
 
-15. For $u=(1,1,0),v=(0,1,1),b=(2,5,3)$, describe all reachable targets by equations.
+9. Write the row equations for $xu+yv=b$.
 
-16. For $u=(1,1,0),v=(0,1,1),b=(2,5,3)$, which solutions survive if both weights must be nonnegative integers?
+10. Find every real solution or prove impossibility.
+
+11. Describe all reachable targets by equations.
+
+12. Which solutions survive if both weights must be nonnegative integers?
+
+### Questions 13–16
+
+$$
+u=(1,1,0),v=(0,1,1),b=(2,5,3)
+$$
+
+13. Write the row equations for $xu+yv=b$.
+
+14. Find every real solution or prove impossibility.
+
+15. Describe all reachable targets by equations.
+
+16. Which solutions survive if both weights must be nonnegative integers?
+
+### Challenges
 
 17. Prove that two different orders for one target give a nonzero order for zero.
 

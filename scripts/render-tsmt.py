@@ -181,7 +181,7 @@ def render_linear_algebra():
             for image in images:
                 if not (SITE / image.removeprefix(BASE + "/")).is_file():
                     raise ValueError(f"{source}: missing diagram {image}")
-            if content.split("Practice questions", 1)[-1].split("</ol>", 1)[0].count("<li>") != 20:
+            if content.split("Practice questions", 1)[-1].split("<hr", 1)[0].count("<li>") != 20:
                 raise ValueError(f"{source}: expected 20 practice questions")
             page.write_text(content, encoding="utf-8")
             equations += count
