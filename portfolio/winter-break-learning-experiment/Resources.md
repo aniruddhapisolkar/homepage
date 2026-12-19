@@ -4,7 +4,7 @@ description: "Courses, books, and materials for the Winter Break Learning Experi
 ---
 
 Linear Algebra
-- https://ocw.mit.edu/ as a one-stop-shop for the whole course (search up 18.06SC)
+- [18.06 guide](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [MIT 18.06SC](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/)
 
 Physics
 - The 2 guides on this website for the actual learning
