@@ -41,13 +41,33 @@ With a third arrow, subtract its projection on each earlier unit direction befor
 
 Because $Q^TQ=I$, multiplying by $Q^T$ reads off the amounts along each direction. A square $Q$ with this property is called an orthogonal matrix.
 
+## A matrix that preserves distances
+
+Take $Q=\frac1{\sqrt2}\begin{bmatrix}1&1\\1&-1\end{bmatrix}$. Its columns are perpendicular unit vectors. It turns two measurements into a scaled sum and a scaled difference. On $(3,1)$ the result is $(4,2)/\sqrt2$. Before the change the squared length is 10. Afterward it's $(16+4)/2=10$.
+
+For any orthonormal columns, $(Qx)^T(Qy)=x^TQ^TQy=x^Ty$. This preserves dot products, so it preserves lengths and angles too. Our example is a normalized **Hadamard matrix**. Larger examples can be built by arranging four copies of an unscaled sign matrix in a square, reversing the signs in the lower right copy and normalizing the columns.
+
+## Use QR to solve a least squares problem
+
+Return to our two columns $a,b$ and fit the target $d=(1,1,1)$. The perpendicular axes make the closest prediction $QQ^Td$. To get the original column weights solve $Rx=Q^Td$.
+
+The two dot products give $\sqrt2$ and $2/\sqrt6$. The bottom equation is $(\sqrt6/2)x_2=2/\sqrt6$, so $x_2=2/3$. The top equation gives $2x_1+x_2=2$, hence $x_1=2/3$.
+
+Check the fit. The prediction is $(4/3,2/3,2/3)$ and the error $(-1,1,1)/3$ is perpendicular to both original columns. For this tall $Q$, $Q^TQ$ is the two-by-two identity while $QQ^T$ projects onto a plane in three dimensions.
+
 ## Try it yourself
 
 Start with $(2,0)$ and $(3,4)$. What's left of the second arrow after removing its projection?
 
 **Check your work.** The first unit direction is $(1,0)$. Remove $(3,0)$, leaving $(0,4)$. Dividing by four gives $(0,1)$.
 
-[MIT OpenCourseWare lesson](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/least-squares-determinants-and-eigenvalues/orthogonal-matrices-and-gram-schmidt/) · [Gilbert Strang, *Introduction to Linear Algebra*, 5th ed.](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html), Ch. 4
+## Read and practice
+
+[MIT lesson and recitation](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/least-squares-determinants-and-eigenvalues/orthogonal-matrices-and-gram-schmidt/) · [Lecture summary](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses2-4sum/) · [Problems](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses2-4prob/) · [Solutions](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses2-4sol/)
+
+**MIT’s assigned reading** in Strang’s [fifth edition](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html) is §4.4. Printed pages 233–246 correspond to PDF pages 244–257 in the 585-page copy. See the [reading on OCW](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/least-squares-determinants-and-eigenvalues/orthogonal-matrices-and-gram-schmidt/#suggested-reading).
+
+**Sixth-edition match** from the [book contents](https://math.mit.edu/~gs/linearalgebra/ila6/indexila6.html) — §4.4.
 
 ## Practice questions
 
