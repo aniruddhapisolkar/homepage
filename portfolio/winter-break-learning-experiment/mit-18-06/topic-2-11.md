@@ -13,7 +13,7 @@ At equilibrium the two flows agree. Solve $0.2x_1=0.1x_2$ with total one to get 
 
 A **Fourier series** also separates a complicated object into simple pieces. For functions use $\langle f,g\rangle=\int_{-\pi}^{\pi}fg\,dt$. The constant, sines and cosines of positive integer frequencies are mutually orthogonal. Divide each dot product by the corresponding squared length, $2\pi$ for 1 and $\pi$ for each wave. For $f(t)=t$ oddness removes constants and cosines. Integration by parts gives first sine coefficient $[-t\cos t+\sin t]_{-\pi}^{\pi}/\pi=2$.
 
-[MIT OpenCourseWare lesson](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/least-squares-determinants-and-eigenvalues/markov-matrices-fourier-series/) · [Gilbert Strang, *Introduction to Linear Algebra*, 5th ed.](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html), Ch. 6, 8
+[MIT OpenCourseWare lesson](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/least-squares-determinants-and-eigenvalues/markov-matrices-fourier-series/) · [Gilbert Strang, *Introduction to Linear Algebra*, 5th ed.](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html), §§ 10.3, 10.5
 
 ## Practice questions
 
@@ -63,4 +63,4 @@ A **Fourier series** also separates a complicated object into simple pieces. For
 
 Previous: [2.10 Differential equations and the matrix exponential](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-2-10/)
 
-Next: [Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/)
+Next: [3.1 Symmetric matrices and positive definiteness](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-3-1/)

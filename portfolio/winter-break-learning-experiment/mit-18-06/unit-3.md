@@ -1,0 +1,14 @@
+---
+title: "Unit 3: Positive Definite Matrices and Applications"
+description: "Unit 3: Positive Definite Matrices and Applications in the MIT 18.06 Linear Algebra guide."
+---
+
+[Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/)
+
+## Topics
+
+- [3.1 Symmetric matrices and positive definiteness](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-3-1/)
+
+---
+
+[Start this unit](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-3-1/)
