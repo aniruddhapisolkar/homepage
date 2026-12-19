@@ -63,4 +63,4 @@ Repeat with each column, subtracting its projections on all earlier unit directi
 
 Previous: [2.3 Least squares and projection matrices](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-2-3/)
 
-Next: [Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/)
+Next: [2.5 Properties of determinants](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-2-5/)
