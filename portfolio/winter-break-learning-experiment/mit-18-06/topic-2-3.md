@@ -43,13 +43,43 @@ The errors are $1/3,-2/3,1/3$. Their squared sum is $6/9=2/3$. That beats our fi
 
 In general, put the adjustment columns in $A$ and the unknown coefficients in $x$. The two dot product tests together say $A^T(b-Ax)=0$. Rearranging gives the **normal equations** $A^TAx=A^Tb$. If the columns are independent, the solution is unique.
 
+## Why the normal equations really minimize error
+
+Let $p=A\hat x$ be the prediction we found and $e=b-p$. Another choice of coefficients changes the prediction by some vector $Ah$. The old error is perpendicular to every such change. The Pythagorean theorem gives
+
+$$\|b-A(\hat x+h)\|^2=\|e\|^2+\|Ah\|^2.$$
+
+The extra term can't be negative. This proves the fitted prediction is best. If $Ah=0$ for a nonzero change, several coefficient lists give that same prediction. For example, when every measurement is at time 2, we learn only $C+2D$. A slope and intercept can't be separated from those data.
+
+## Make a line fit easier by moving time zero
+
+For the readings $1,2,5$, subtract the mean time 1 from every time. The new time column is $(-1,0,1)$. It is perpendicular to $(1,1,1)$ because its entries sum to zero.
+
+Now use two ordinary line projections. The constant coefficient is the mean reading $8/3$. The slope is $(-1+5)/(1+1)=2$. The result $8/3+2(t-1)$ simplifies to the line we found above. In general a least squares line with an intercept passes through the mean time and mean reading.
+
+To fit a parabola, add a column of squared times. To give the last error twice the weight, multiply the last row of both $A$ and $b$ by $\sqrt2$ before fitting. Squaring that error supplies the factor of two.
+
+## Get the same answer using calculus
+
+For data $(t_i,b_i)$ let $e_i=b_i-C-Dt_i$. The score is $E=\sum_i e_i^2$. Increasing $C$ changes each error at rate $-1$. Increasing $D$ changes error $i$ at rate $-t_i$. The chain rule gives
+
+$$\frac{\partial E}{\partial C}=-2\sum_i e_i,\qquad \frac{\partial E}{\partial D}=-2\sum_i t_i e_i.$$
+
+Set both derivatives to zero. Those sums are exactly the two perpendicularity tests. For $m$ observations, expanding them gives $mC+D\sum t_i=\sum b_i$ and $C\sum t_i+D\sum t_i^2=\sum t_i b_i$. The earlier right-triangle argument proves the stationary point is a minimum.
+
 ## Try it yourself
 
 If the prediction has to be constant, what value works best?
 
 **Check your work.** Only the column of ones remains. The errors must sum to zero, so $8-3C=0$. The best constant is the mean, $8/3$.
 
-[MIT OpenCourseWare lesson](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/least-squares-determinants-and-eigenvalues/projection-matrices-and-least-squares/) · [Gilbert Strang, *Introduction to Linear Algebra*, 5th ed.](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html), Ch. 4
+## Read and practice
+
+[MIT lesson and recitation](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/least-squares-determinants-and-eigenvalues/projection-matrices-and-least-squares/) · [Lecture summary](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses2-3sum/) · [Problems](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses2-3prob/) · [Solutions](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses2-3sol/)
+
+**MIT’s assigned reading** in Strang’s [fifth edition](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html) is §4.3. Printed pages 219–232 correspond to PDF pages 230–243 in the 585-page copy. See the [reading on OCW](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/least-squares-determinants-and-eigenvalues/projection-matrices-and-least-squares/#suggested-reading).
+
+**Sixth-edition match** from the [book contents](https://math.mit.edu/~gs/linearalgebra/ila6/indexila6.html) — §4.3.
 
 ## Practice questions
 
