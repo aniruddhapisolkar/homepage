@@ -75,15 +75,7 @@ A machine sends $(x,y)$ to $(2x,0)$. What does its pseudoinverse return for $(6,
 
 **Check your work.** Match the 6 by taking $x=3$. No input can reproduce the 5. The second input changes nothing, so choose $y=0$ for the shortest answer, $(3,0)$.
 
-For more on the calculation itself, revisit fifth-edition §7.2, printed pages 371–381 (PDF pages 382–392), and the MIT lecture summary below.
-
-## Read and practice
-
-[MIT lesson and recitation](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/positive-definite-matrices-and-applications/left-and-right-inverses-pseudoinverse/) · [Lecture summary](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses3-8sum/) · [Problems](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses3-8prob/) · [Solutions](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses3-8sol/)
-
-**MIT’s assigned reading** in Strang’s [fifth edition](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html) is §8.3. Printed pages 421–430 correspond to PDF pages 432–441 in the 585-page copy. See the [reading on OCW](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/positive-definite-matrices-and-applications/left-and-right-inverses-pseudoinverse/#suggested-reading).
-
-**Sixth-edition match** from the [book contents](https://math.mit.edu/~gs/linearalgebra/ila6/indexila6.html) — §4.5 and §7.1. MIT’s summary treats the pseudoinverse directly.
+For more on the calculation itself, revisit fifth-edition §7.2, printed pages 371–381 (PDF pages 382–392).
 
 ## Practice questions
 
