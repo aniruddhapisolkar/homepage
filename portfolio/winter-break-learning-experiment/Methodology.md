@@ -3,13 +3,7 @@ title: "Methodology"
 description: "Learning methodology for the Winter Break Learning Experiment."
 ---
 
-Daily Study: 4-5 hours
-Structure: 3 80-minute blocks, one for each subject (Linear Algebra, Mechanics, Electromagnetism)
-
-Per block:
-- 20 min learning
-- 45 min solving problems
-- 15 min correcting and logging errors
+Daily Study: 3-5 hours, depending on how long I need. 3 blocks (of variable time, as needed) of learning the content, solving problems, and correcting/logging my errors.
 
 The courses that I actually used for my curricula are:
 - Linear Algebra → 18.06SC, MIT
