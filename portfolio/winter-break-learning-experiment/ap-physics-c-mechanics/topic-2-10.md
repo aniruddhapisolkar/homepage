@@ -117,7 +117,7 @@ Solve by choosing a radial axis toward the center, summing radial force componen
 
 20. A car rounds a curve and encounters a patch of ice with a very low coefficient of kinetic fiction. The car slides off the road. Describe the path of the car as it leaves the road.
 
-*Questions 1–20 adapted from OpenStax, University Physics, Vol. 1 ([Ch. 4](https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_%28OpenStax%29/Book%3A_University_Physics_I_-_Mechanics_Sound_Oscillations_and_Waves_%28OpenStax%29/04%3A_Motion_in_Two_and_Three_Dimensions/4.E%3A_Motion_in_Two_and_Three_Dimensions_%28Exercises%29), [Ch. 6](https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_%28OpenStax%29/Book%3A_University_Physics_I_-_Mechanics_Sound_Oscillations_and_Waves_%28OpenStax%29/06%3A_Applications_of_Newton's_Laws/6.E%3A_Applications_of_Newton's_Laws_%28Exercises%29) via Physics LibreTexts), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Wording and notation edited.*
+*Questions 1–20 adapted from OpenStax, University Physics, Vol. 1 ([Ch. 4](https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_%28OpenStax%29/Book%3A_University_Physics_I_-_Mechanics_Sound_Oscillations_and_Waves_%28OpenStax%29/04%3A_Motion_in_Two_and_Three_Dimensions/4.E%3A_Motion_in_Two_and_Three_Dimensions_%28Exercises%29), [Ch. 6](https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_%28OpenStax%29/Book%3A_University_Physics_I_-_Mechanics_Sound_Oscillations_and_Waves_%28OpenStax%29/06%3A_Applications_of_Newton%27s_Laws/6.E%3A_Applications_of_Newton%27s_Laws_%28Exercises%29) via Physics LibreTexts), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Wording and notation edited.*
 
 ---
 

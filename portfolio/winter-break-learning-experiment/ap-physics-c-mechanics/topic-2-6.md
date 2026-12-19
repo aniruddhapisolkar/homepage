@@ -93,7 +93,7 @@ Gravitational mass equals inertial mass experimentally, which is the equivalence
 
 20. Which of the following statements is accurate? Mass and weight are the same thing expressed in different units. If an object has no weight, it must have no mass. If the weight of an object varies, so must the mass. Mass and inertia are different concepts. Weight is always proportional to mass.
 
-*Questions 1–20 adapted from OpenStax, University Physics, Vol. 1 ([Ch. 13](https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_%28OpenStax%29/Book%3A_University_Physics_I_-_Mechanics_Sound_Oscillations_and_Waves_%28OpenStax%29/13%3A_Gravitation/13.E%3A_Gravitation_%28Exercises%29), [Ch. 5](https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_%28OpenStax%29/Book%3A_University_Physics_I_-_Mechanics_Sound_Oscillations_and_Waves_%28OpenStax%29/05%3A_Newton's_Laws_of_Motion/5.E%3A_Newton's_Laws_of_Motion_%28Exercises%29) via Physics LibreTexts), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Wording and notation edited.*
+*Questions 1–20 adapted from OpenStax, University Physics, Vol. 1 ([Ch. 13](https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_%28OpenStax%29/Book%3A_University_Physics_I_-_Mechanics_Sound_Oscillations_and_Waves_%28OpenStax%29/13%3A_Gravitation/13.E%3A_Gravitation_%28Exercises%29), [Ch. 5](https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_%28OpenStax%29/Book%3A_University_Physics_I_-_Mechanics_Sound_Oscillations_and_Waves_%28OpenStax%29/05%3A_Newton%27s_Laws_of_Motion/5.E%3A_Newton%27s_Laws_of_Motion_%28Exercises%29) via Physics LibreTexts), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Wording and notation edited.*
 
 ---
 

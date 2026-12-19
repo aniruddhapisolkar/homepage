@@ -4,6 +4,10 @@
 
 Built with [Leafpress](https://leafpress.in). Everything is edited in GitHub using Markdown.
 
+## MIT 18.06 Linear Algebra
+
+[Read the guide](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Browse the Markdown on main](https://github.com/aniruddhapisolkar/homepage/tree/main/portfolio/winter-break-learning-experiment/mit-18-06)
+
 ## Links, images, and drafts (just some notes for me to refer to)
 
 - Link to an existing page: `[[blog/my-first-post]]`

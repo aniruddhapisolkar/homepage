@@ -76,7 +76,7 @@ A neutral conducting spherical shell has inner radius $a$, outer radius $b$ and 
 
 20. How much work moves a test charge between two points within the metal?
 
-*Questions 1–10 adapted from OpenStax, University Physics, Vol. 2 ([Ch. 6](https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_%28OpenStax%29/University_Physics_II_-_Thermodynamics_Electricity_and_Magnetism_%28OpenStax%29/06%3A_Gauss's_Law/6.07%3A_Gauss's_Law_%28Exercises%29) via Physics LibreTexts), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Wording and notation edited.*
+*Questions 1–10 adapted from OpenStax, University Physics, Vol. 2 ([Ch. 6](https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_%28OpenStax%29/University_Physics_II_-_Thermodynamics_Electricity_and_Magnetism_%28OpenStax%29/06%3A_Gauss%27s_Law/6.07%3A_Gauss%27s_Law_%28Exercises%29) via Physics LibreTexts), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Wording and notation edited.*
 
 ---
 

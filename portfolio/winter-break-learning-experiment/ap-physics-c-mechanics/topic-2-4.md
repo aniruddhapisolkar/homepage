@@ -75,7 +75,7 @@ A sign hangs at rest from two cables inclined at 30° and 60° above opposite ho
 
 20. Could one cable alone hold the sign stationary at an angle to vertical?
 
-*Questions 1–2 adapted from OpenStax, University Physics, Vol. 1 ([Ch. 5](https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_%28OpenStax%29/Book%3A_University_Physics_I_-_Mechanics_Sound_Oscillations_and_Waves_%28OpenStax%29/05%3A_Newton's_Laws_of_Motion/5.E%3A_Newton's_Laws_of_Motion_%28Exercises%29) via Physics LibreTexts), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Wording and notation edited.*
+*Questions 1–2 adapted from OpenStax, University Physics, Vol. 1 ([Ch. 5](https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_%28OpenStax%29/Book%3A_University_Physics_I_-_Mechanics_Sound_Oscillations_and_Waves_%28OpenStax%29/05%3A_Newton%27s_Laws_of_Motion/5.E%3A_Newton%27s_Laws_of_Motion_%28Exercises%29) via Physics LibreTexts), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Wording and notation edited.*
 
 ---
 

@@ -104,7 +104,7 @@ A falling sphere experiences upward drag $bv$ and starts from rest.
 
 20. Which plot of speed data would give a straight line for this model?
 
-*Questions 1–15 adapted from OpenStax, University Physics, Vol. 1 ([Ch. 6](https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_%28OpenStax%29/Book%3A_University_Physics_I_-_Mechanics_Sound_Oscillations_and_Waves_%28OpenStax%29/06%3A_Applications_of_Newton's_Laws/6.E%3A_Applications_of_Newton's_Laws_%28Exercises%29) via Physics LibreTexts), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Wording and notation edited.*
+*Questions 1–15 adapted from OpenStax, University Physics, Vol. 1 ([Ch. 6](https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_%28OpenStax%29/Book%3A_University_Physics_I_-_Mechanics_Sound_Oscillations_and_Waves_%28OpenStax%29/06%3A_Applications_of_Newton%27s_Laws/6.E%3A_Applications_of_Newton%27s_Laws_%28Exercises%29) via Physics LibreTexts), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Wording and notation edited.*
 
 ---
 

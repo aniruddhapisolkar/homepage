@@ -143,7 +143,7 @@ Gauss's law is Maxwell's first equation: field lines begin on positive charge an
 
 20. (a) If the electric flux through a closed surface is zero, is the electric field necessarily zero at all points on the surface? (b) What is the net charge inside the surface?
 
-*Questions 1–20 adapted from OpenStax, University Physics, Vol. 2 ([Ch. 6](https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_%28OpenStax%29/University_Physics_II_-_Thermodynamics_Electricity_and_Magnetism_%28OpenStax%29/06%3A_Gauss's_Law/6.07%3A_Gauss's_Law_%28Exercises%29) via Physics LibreTexts), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Wording and notation edited.*
+*Questions 1–20 adapted from OpenStax, University Physics, Vol. 2 ([Ch. 6](https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_%28OpenStax%29/University_Physics_II_-_Thermodynamics_Electricity_and_Magnetism_%28OpenStax%29/06%3A_Gauss%27s_Law/6.07%3A_Gauss%27s_Law_%28Exercises%29) via Physics LibreTexts), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Wording and notation edited.*
 
 ---
 

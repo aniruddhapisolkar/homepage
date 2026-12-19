@@ -81,7 +81,7 @@ Two blocks are stacked on a table. A horizontal force pulls the lower block righ
 
 20. Explain how the diagrams change if the table is frictionless.
 
-*Questions 1–12 adapted from OpenStax, University Physics, Vol. 1 ([Ch. 5](https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_%28OpenStax%29/Book%3A_University_Physics_I_-_Mechanics_Sound_Oscillations_and_Waves_%28OpenStax%29/05%3A_Newton's_Laws_of_Motion/5.E%3A_Newton's_Laws_of_Motion_%28Exercises%29) via Physics LibreTexts), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Wording and notation edited.*
+*Questions 1–12 adapted from OpenStax, University Physics, Vol. 1 ([Ch. 5](https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_%28OpenStax%29/Book%3A_University_Physics_I_-_Mechanics_Sound_Oscillations_and_Waves_%28OpenStax%29/05%3A_Newton%27s_Laws_of_Motion/5.E%3A_Newton%27s_Laws_of_Motion_%28Exercises%29) via Physics LibreTexts), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Wording and notation edited.*
 
 ---
 

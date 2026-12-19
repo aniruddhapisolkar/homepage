@@ -88,7 +88,7 @@ A block rests on a board with adjustable angle. Sliding begins at 32° and conti
 
 20. Explain the bias if the angle sensor always reads two degrees high.
 
-*Questions 1–12 adapted from OpenStax, University Physics, Vol. 1 ([Ch. 6](https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_%28OpenStax%29/Book%3A_University_Physics_I_-_Mechanics_Sound_Oscillations_and_Waves_%28OpenStax%29/06%3A_Applications_of_Newton's_Laws/6.E%3A_Applications_of_Newton's_Laws_%28Exercises%29) via Physics LibreTexts), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Wording and notation edited.*
+*Questions 1–12 adapted from OpenStax, University Physics, Vol. 1 ([Ch. 6](https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_%28OpenStax%29/Book%3A_University_Physics_I_-_Mechanics_Sound_Oscillations_and_Waves_%28OpenStax%29/06%3A_Applications_of_Newton%27s_Laws/6.E%3A_Applications_of_Newton%27s_Laws_%28Exercises%29) via Physics LibreTexts), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Wording and notation edited.*
 
 ---
 

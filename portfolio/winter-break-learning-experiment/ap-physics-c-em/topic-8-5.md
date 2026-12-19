@@ -86,7 +86,7 @@ A rectangular sheet spans $0\le x\le a$ and $0\le y\le b$ at $z=0$ with upward n
 
 20. How would adding a term $kz\hat z$ change that box flux for height $h$?
 
-*Questions 1–11 adapted from OpenStax, University Physics, Vol. 2 ([Ch. 6](https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_%28OpenStax%29/University_Physics_II_-_Thermodynamics_Electricity_and_Magnetism_%28OpenStax%29/06%3A_Gauss's_Law/6.07%3A_Gauss's_Law_%28Exercises%29) via Physics LibreTexts), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Wording and notation edited.*
+*Questions 1–11 adapted from OpenStax, University Physics, Vol. 2 ([Ch. 6](https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_%28OpenStax%29/University_Physics_II_-_Thermodynamics_Electricity_and_Magnetism_%28OpenStax%29/06%3A_Gauss%27s_Law/6.07%3A_Gauss%27s_Law_%28Exercises%29) via Physics LibreTexts), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Wording and notation edited.*
 
 ---
 
