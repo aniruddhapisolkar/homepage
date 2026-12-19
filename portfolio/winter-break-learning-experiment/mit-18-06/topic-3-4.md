@@ -5,49 +5,107 @@ description: "3.4 Similar matrices and Jordan form in the MIT 18.06 Linear Algeb
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 3](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-3/)
 
-Imagine describing the same motion on a tilted grid. If columns of $S$ are the new grid directions, coordinates $c$ mean the physical vector $Sc$. Apply $A$ and convert back. The new rule is $B=S^{-1}AS$. We call these matrices **similar**. They share eigenvalues since $Av=\lambda v$ becomes $B(S^{-1}v)=\lambda S^{-1}v$.
+A machine takes a point $(x,y)$ and returns $(2x,3y)$. Describe it in a coordinate system that lists the vertical direction first. You'd now write the rule as $(3a,2b)$, where $a$ is vertical and $b$ is horizontal. Did the machine change?
 
-What if the grid cannot be made entirely of eigenvectors? For $A=[2,1;0,2]$ only multiples of $e_1$ work. But $(A-2I)e_2=e_1$. This second vector feeds the first. Together they form a chain, represented by a **Jordan block** with a one above the diagonal.
+Only the labels changed. The same physical motion can have several different matrices.
 
-Write $A=2I+N$. Since $N^2=0$, expansion gives $A^k=2^kI+k2^{k-1}N$ for $k\ge1$. Longer chains produce larger blocks. Over the complex numbers every square matrix has a basis of such chains. The nullity of $A-\lambda I$ counts blocks for that root, while successive nullity increases for higher powers count blocks reaching each length.
+## Translate in, apply the rule, translate out
+
+Suppose the columns of $S$ are your new basis vectors written in the old coordinates. If your new coordinates are $c$, the actual vector in the old system is $Sc$.
+
+Apply the old matrix $A$ to get $ASc$. To read that answer in your new system, multiply by $S^{-1}$. The matrix you see in the new system is
+
+$$B=S^{-1}AS.$$
+
+We call $A$ and $B$ **similar**. For the opening example $S$ swaps the two axes, so it also undoes itself. The diagonal entries trade places, but the two multipliers are still 2 and 3.
+
+## What if no choice of axes makes the rule diagonal?
+
+Consider $A=\begin{bmatrix}2&1\\0&2\end{bmatrix}$. Its characteristic polynomial is $(2-\lambda)^2$. The root 2 occurs twice. This count is the **algebraic multiplicity**.
+
+Solve $Av=2v$. The first equation is $2x+y=2x$, so $y=0$. Only the horizontal direction works. The dimension of this eigenspace is one, called the **geometric multiplicity**. We need two basis vectors and have only one independent eigenvector.
+
+## Keep track of the extra movement
+
+Apply $A$ to a vertical unit step $e_2=(0,1)$. We get $(1,2)$. That's twice the vertical step plus one horizontal step. Take away the doubling and what's left is $e_1=(1,0)$.
+
+$$N=A-2I=\begin{bmatrix}0&1\\0&0\end{bmatrix},\qquad Ne_2=e_1,\qquad Ne_1=0.$$
+
+So $N$ moves down a short chain, from $e_2$ to $e_1$ to zero. Applying $N$ twice gives zero for any input. Our matrix is a **Jordan block**. The 1 above the diagonal records the extra step.
+
+For instance, $A^2=(2I+N)^2=4I+4N$ because $N^2=0$. In $k$ factors we can choose one $N$ in $k$ places, giving $A^k=2^kI+k2^{k-1}N$.
+
+Over the complex numbers every square matrix can be written in a basis of chains. For one eigenvalue, the nullity of $A-\lambda I$ counts its chains. Each increase in nullity for the next power counts how many chains reach that length. Here the nullities 1 and 2 mean one chain reaches length two.
+
+## Try it yourself
+
+Would $2I$ be similar to our example?
+
+**Check your work.** No. Every direction is an eigenvector of $2I$. An invertible coordinate change can't turn two independent eigenvectors into just one.
 
 [MIT OpenCourseWare lesson](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/positive-definite-matrices-and-applications/similar-matrices-and-jordan-form/) · [Gilbert Strang, *Introduction to Linear Algebra*, 5th ed.](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html), Ch. 6, 8
 
 ## Practice questions
 
-*Original problems. Read tuples as column vectors unless specified. A semicolon inside a matrix starts a new row.*
+*Work through one set at a time. Each set uses the same information for four questions. The last four are challenges.*
 
-1. For $A=[3,2;0,3]$, find each eigenvalue and its geometric and algebraic multiplicities.
+### Questions 1–4
 
-2. For $A=[3,2;0,3]$, use nullities of powers to predict block sizes.
+$$
+A=\begin{bmatrix}3&2\\0&3\end{bmatrix}
+$$
 
-3. For $A=[3,2;0,3]$, construct $S$ and check $AS=SJ$ for Jordan form $J$.
+1. Find each eigenvalue and its geometric and algebraic multiplicities.
 
-4. For $A=[3,2;0,3]$, compute $A^k$ for positive $k$ using the blocks.
+2. Use nullities of powers to predict block sizes.
 
-5. For $A=[2,1,0;0,2,1;0,0,2]$, find each eigenvalue and its geometric and algebraic multiplicities.
+3. Construct $S$ and check $AS=SJ$ for Jordan form $J$.
 
-6. For $A=[2,1,0;0,2,1;0,0,2]$, use nullities of powers to predict block sizes.
+4. Compute $A^k$ for positive $k$ using the blocks.
 
-7. For $A=[2,1,0;0,2,1;0,0,2]$, construct $S$ and check $AS=SJ$ for Jordan form $J$.
+### Questions 5–8
 
-8. For $A=[2,1,0;0,2,1;0,0,2]$, compute $A^k$ for positive $k$ using the blocks.
+$$
+A=\begin{bmatrix}2&1&0\\0&2&1\\0&0&2\end{bmatrix}
+$$
 
-9. For $A=[1,1,1;0,1,0;0,0,1]$, find each eigenvalue and its geometric and algebraic multiplicities.
+5. Find each eigenvalue and its geometric and algebraic multiplicities.
 
-10. For $A=[1,1,1;0,1,0;0,0,1]$, use nullities of powers to predict block sizes.
+6. Use nullities of powers to predict block sizes.
 
-11. For $A=[1,1,1;0,1,0;0,0,1]$, construct $S$ and check $AS=SJ$ for Jordan form $J$.
+7. Construct $S$ and check $AS=SJ$ for Jordan form $J$.
 
-12. For $A=[1,1,1;0,1,0;0,0,1]$, compute $A^k$ for positive $k$ using the blocks.
+8. Compute $A^k$ for positive $k$ using the blocks.
 
-13. For $A=[3,1,0;0,3,0;0,0,2]$, find each eigenvalue and its geometric and algebraic multiplicities.
+### Questions 9–12
 
-14. For $A=[3,1,0;0,3,0;0,0,2]$, use nullities of powers to predict block sizes.
+$$
+A=\begin{bmatrix}1&1&1\\0&1&0\\0&0&1\end{bmatrix}
+$$
 
-15. For $A=[3,1,0;0,3,0;0,0,2]$, construct $S$ and check $AS=SJ$ for Jordan form $J$.
+9. Find each eigenvalue and its geometric and algebraic multiplicities.
 
-16. For $A=[3,1,0;0,3,0;0,0,2]$, compute $A^k$ for positive $k$ using the blocks.
+10. Use nullities of powers to predict block sizes.
+
+11. Construct $S$ and check $AS=SJ$ for Jordan form $J$.
+
+12. Compute $A^k$ for positive $k$ using the blocks.
+
+### Questions 13–16
+
+$$
+A=\begin{bmatrix}3&1&0\\0&3&0\\0&0&2\end{bmatrix}
+$$
+
+13. Find each eigenvalue and its geometric and algebraic multiplicities.
+
+14. Use nullities of powers to predict block sizes.
+
+15. Construct $S$ and check $AS=SJ$ for Jordan form $J$.
+
+16. Compute $A^k$ for positive $k$ using the blocks.
+
+### Challenges
 
 17. Show that similarity preserves rank of every polynomial in the matrix.
 
