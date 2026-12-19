@@ -61,4 +61,4 @@ In larger problems store each multiplier below its pivot in a unit lower triangu
 
 Previous: [1.4 Products and inverses](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-1-4/)
 
-Next: [Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/)
+Next: [1.6 Transposes, permutations and vector spaces](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-1-6/)
