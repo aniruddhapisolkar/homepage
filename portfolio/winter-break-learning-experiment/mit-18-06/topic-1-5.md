@@ -5,53 +5,107 @@ description: "1.5 Saving elimination in LU in the MIT 18.06 Linear Algebra guide
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 1](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-1/)
 
-Suppose the totals change every day but the coefficients stay fixed. For $A=[2,1;6,5]$ subtract three times row one from row two. The upper triangular result is $U=[2,1;0,2]$. Save the multiplier in $L=[1,0;3,1]$. Multiplying $LU$ adds back exactly what we removed.
+Yesterday you solved $2x+y=5$ and $6x+5y=17$. Today the totals are 8 and 28. Do you have to figure out the elimination steps again?
 
-To solve $Ax=(5,17)$, call $Ux=y$. Solve $Ly=b$ from the top down. This gives $y_1=5$ and $y_2=17-15=2$. Now work upward through $Ux=y$ to get $x_2=1,x_1=2$. Tomorrow only these two short solves change.
+Look at the first column. Yesterday we subtracted three copies of row one from row two because $6/2=3$. The numbers 5 and 17 had nothing to do with that decision. We can save the work.
 
-In larger problems store each multiplier below its pivot in a unit lower triangular matrix. If rows move, record their final order in a permutation $P$ and move previously stored multipliers with the rows. Then $PA=LU$ and the first solve uses $Pb$.
+## Save two things
+
+First save the coefficient table after elimination. Subtracting three copies of $(2,1)$ from $(6,5)$ leaves $(0,2)$.
+
+$$A=\begin{bmatrix}2&1\\6&5\end{bmatrix}\quad\longrightarrow\quad U=\begin{bmatrix}2&1\\0&2\end{bmatrix}.$$
+
+The letter $U$ stands for upper triangular. Everything below the diagonal is zero. This makes the last equation easy to solve.
+
+Next save the multiplier 3. Put it in the spot where we cleared the 6, in a separate lower triangular matrix $L$. Give $L$ ones on the diagonal.
+
+$$L=\begin{bmatrix}1&0\\3&1\end{bmatrix}.$$
+
+Why positive three when we subtracted? Multiply $LU$. The first row stays $(2,1)$. The second becomes $3(2,1)+(0,2)=(6,5)$. We're rebuilding the original matrix. Writing $A=LU$ is called a **factorization**.
+
+## Use the factors on today's totals
+
+Let $z=(x,y)$. We need $L(Uz)=(8,28)$. Give the intermediate answer $Uz$ a short name, $w$.
+
+Start at the top of $Lw=(8,28)$. Row one gives $w_1=8$. Row two says $3w_1+w_2=28$, so $w_2=28-24=4$. These are the new totals after elimination.
+
+Now start at the bottom of $Uz=(8,4)$. The last row says $2y=4$, so $y=2$. The first says $2x+2=8$, so $x=3$. Check the harder original row. We get $6(3)+5(2)=28$.
+
+For a bigger matrix, store each multiplier under the pivot that produced it. If you need to exchange rows, record their order with a permutation matrix $P$. Swap any multipliers already stored in those rows too. Then $PA=LU$, so rearrange the totals to $Pb$ before the first solve.
+
+## Try it yourself
+
+Tomorrow the totals are $(2,6)$. What changes?
+
+**Check your work.** The factors stay put. Subtract three times 2 from 6 to get zero. Now $2y=0$ and $2x+y=2$, giving $(1,0)$.
 
 [MIT OpenCourseWare lesson](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/ax-b-and-the-four-subspaces/factorization-into-a-lu/) · [Gilbert Strang, *Introduction to Linear Algebra*, 5th ed.](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html), Ch. 2
 
 ## Practice questions
 
-*Original problems. Read tuples as column vectors unless specified. A semicolon inside a matrix starts a new row.*
+*Work through one set at a time. Each set uses the same information for four questions. The last four are challenges.*
 
-1. For $A=[1,3;2,7]$, find $P,L,U$ and verify the product.
+### Questions 1–4
 
-2. For $A=[1,3;2,7]$, solve for a right side of all ones.
+$$
+A=\begin{bmatrix}1&3\\2&7\end{bmatrix}
+$$
 
-3. For $A=[1,3;2,7]$, find the last column of the inverse using the factors.
+1. Find $P,L,U$ and verify the product.
 
-4. For $A=[1,3;2,7]$, factor the transpose using your result, specifying where the permutation goes.
+2. Solve for a right side of all ones.
 
-5. For $A=[0,2;3,4]$, find $P,L,U$ and verify the product.
+3. Find the last column of the inverse using the factors.
 
-6. For $A=[0,2;3,4]$, solve for a right side of all ones.
+4. Factor the transpose using your result, specifying where the permutation goes.
 
-7. For $A=[0,2;3,4]$, find the last column of the inverse using the factors.
+### Questions 5–8
 
-8. For $A=[0,2;3,4]$, factor the transpose using your result, specifying where the permutation goes.
+$$
+A=\begin{bmatrix}0&2\\3&4\end{bmatrix}
+$$
 
-9. For $A=[2,1,0;4,4,2;2,3,5]$, find $P,L,U$ and verify the product.
+5. Find $P,L,U$ and verify the product.
 
-10. For $A=[2,1,0;4,4,2;2,3,5]$, solve for a right side of all ones.
+6. Solve for a right side of all ones.
 
-11. For $A=[2,1,0;4,4,2;2,3,5]$, find the last column of the inverse using the factors.
+7. Find the last column of the inverse using the factors.
 
-12. For $A=[2,1,0;4,4,2;2,3,5]$, factor the transpose using your result, specifying where the permutation goes.
+8. Factor the transpose using your result, specifying where the permutation goes.
 
-13. For $A=[1,1,1;2,2,3;3,4,6]$, find $P,L,U$ and verify the product.
+### Questions 9–12
 
-14. For $A=[1,1,1;2,2,3;3,4,6]$, solve for a right side of all ones.
+$$
+A=\begin{bmatrix}2&1&0\\4&4&2\\2&3&5\end{bmatrix}
+$$
 
-15. For $A=[1,1,1;2,2,3;3,4,6]$, find the last column of the inverse using the factors.
+9. Find $P,L,U$ and verify the product.
 
-16. For $A=[1,1,1;2,2,3;3,4,6]$, factor the transpose using your result, specifying where the permutation goes.
+10. Solve for a right side of all ones.
+
+11. Find the last column of the inverse using the factors.
+
+12. Factor the transpose using your result, specifying where the permutation goes.
+
+### Questions 13–16
+
+$$
+A=\begin{bmatrix}1&1&1\\2&2&3\\3&4&6\end{bmatrix}
+$$
+
+13. Find $P,L,U$ and verify the product.
+
+14. Solve for a right side of all ones.
+
+15. Find the last column of the inverse using the factors.
+
+16. Factor the transpose using your result, specifying where the permutation goes.
+
+### Challenges
 
 17. Explain the positive sign of stored multipliers.
 
-18. When does $[a,1;2,3]$ have two nonzero pivots without exchanges?
+18. When does $\begin{bmatrix}a&1\\2&3\end{bmatrix}$ have two nonzero pivots without exchanges?
 
 19. Prove uniqueness of unit lower and upper factors for invertible $A$ without swaps.
 
