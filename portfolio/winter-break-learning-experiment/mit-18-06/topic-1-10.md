@@ -5,49 +5,103 @@ description: "1.10 Independence, basis and dimension in the MIT 18.06 Linear Alg
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 1](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-1/)
 
-You can navigate a flat map using east and north. Northeast adds no new destination. In symbols $(1,1)=(1,0)+(0,1)$. A list is **independent** if the only mixture giving zero has every weight zero. Any other relation lets you solve for one vector using the others.
+Imagine giving directions on a street grid. You can say “walk three blocks east and two north.” You could also say “walk two blocks northeast and one east,” where a northeast step moves one block each way.
 
-A **basis** reaches the whole space under study and is independent. This gives exactly one set of coordinates per vector. For the basis $(1,1),(1,-1)$ the point $(5,1)$ has coordinates $(3,2)$ because three copies of the first plus two of the second reach it.
+Both descriptions reach $(3,2)$. Why have we got two ways of describing the very same trip? We gave ourselves a direction we could already build.
 
-Put candidate vectors into columns and eliminate. Take the pivot columns from the original matrix. Reversible row steps preserve relations among columns even though they may move the columns. Every basis for a given space has the same size, its **dimension**, because a list longer than a spanning list gives more weights than coordinate equations.
+## Can you reach everything?
+
+Suppose we allow fractional steps and negative steps. East $(1,0)$ and north $(0,1)$ together reach any point $(x,y)$. Take $x$ steps east and $y$ steps north.
+
+The **span** of a list of vectors is everything we can reach by combining them. East and north span the plane. East and west only span a line. Adding northeast to east and north doesn't enlarge their span.
+
+## Can you get back to zero without undoing each step separately?
+
+Take one east step, one north step, and minus one northeast step. Their sum is zero.
+
+$$1\begin{bmatrix}1\\0\end{bmatrix}+1\begin{bmatrix}0\\1\end{bmatrix}-1\begin{bmatrix}1\\1\end{bmatrix}=\begin{bmatrix}0\\0\end{bmatrix}.$$
+
+This is a **dependence**. We used nonzero weights and ended up at zero. Rearrange this equation and you can express northeast using the other two directions.
+
+A list is **independent** if the only weights that give zero are all zero. East and north pass that test. Moving north can never cancel any amount of eastward movement.
+
+## Put the two tests together
+
+A **basis** spans the space and is independent. Spanning means every point has a description. Independence means the description is unique. If two descriptions worked, subtracting them would give a trip back to zero with some nonzero weights.
+
+The number of basis vectors is the **dimension**. The plane has dimension two, even when we describe it using three arrows.
+
+To pick a basis from many columns, reduce the matrix. In our example the rows are already $(1,0,1)$ and $(0,1,1)$. Columns one and two have pivots. Keep those columns from the original matrix. Elimination preserves which combinations give zero but can change the actual arrows.
+
+## Try it yourself
+
+Could east and northeast be a basis?
+
+**Check your work.** Yes. To reach $(x,y)$ take $y$ northeast steps and $x-y$ east steps. The vertical coordinate forces the first choice, and then the horizontal coordinate forces the other.
 
 [MIT OpenCourseWare lesson](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/ax-b-and-the-four-subspaces/independence-basis-and-dimension/) · [Gilbert Strang, *Introduction to Linear Algebra*, 5th ed.](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html), Ch. 3
 
 ## Practice questions
 
-*Original problems. Read tuples as column vectors unless specified. A semicolon inside a matrix starts a new row.*
+*Work through one set at a time. Each set uses the same information for four questions. The last four are challenges.*
 
-1. For $A=[1,1,2;1,-1,0]$, choose a basis from the columns.
+### Questions 1–4
 
-2. For $A=[1,1,2;1,-1,0]$, express each remaining column in that basis.
+$$
+A=\begin{bmatrix}1&1&2\\1&-1&0\end{bmatrix}
+$$
 
-3. For $A=[1,1,2;1,-1,0]$, extend your basis to the whole output space.
+1. Choose a basis from the columns.
 
-4. For $A=[1,1,2;1,-1,0]$, find every single column whose deletion preserves the span.
+2. Express each remaining column in that basis.
 
-5. For $A=[1,2,0;2,4,1;3,6,1]$, choose a basis from the columns.
+3. Extend your basis to the whole output space.
 
-6. For $A=[1,2,0;2,4,1;3,6,1]$, express each remaining column in that basis.
+4. Find every single column whose deletion preserves the span.
 
-7. For $A=[1,2,0;2,4,1;3,6,1]$, extend your basis to the whole output space.
+### Questions 5–8
 
-8. For $A=[1,2,0;2,4,1;3,6,1]$, find every single column whose deletion preserves the span.
+$$
+A=\begin{bmatrix}1&2&0\\2&4&1\\3&6&1\end{bmatrix}
+$$
 
-9. For $A=[1,1;0,1;1,0;2,1]$, choose a basis from the columns.
+5. Choose a basis from the columns.
 
-10. For $A=[1,1;0,1;1,0;2,1]$, express each remaining column in that basis.
+6. Express each remaining column in that basis.
 
-11. For $A=[1,1;0,1;1,0;2,1]$, extend your basis to the whole output space.
+7. Extend your basis to the whole output space.
 
-12. For $A=[1,1;0,1;1,0;2,1]$, find every single column whose deletion preserves the span.
+8. Find every single column whose deletion preserves the span.
 
-13. For $A=[0,1,0,2;0,0,1,3;0,1,1,5]$, choose a basis from the columns.
+### Questions 9–12
 
-14. For $A=[0,1,0,2;0,0,1,3;0,1,1,5]$, express each remaining column in that basis.
+$$
+A=\begin{bmatrix}1&1\\0&1\\1&0\\2&1\end{bmatrix}
+$$
 
-15. For $A=[0,1,0,2;0,0,1,3;0,1,1,5]$, extend your basis to the whole output space.
+9. Choose a basis from the columns.
 
-16. For $A=[0,1,0,2;0,0,1,3;0,1,1,5]$, find every single column whose deletion preserves the span.
+10. Express each remaining column in that basis.
+
+11. Extend your basis to the whole output space.
+
+12. Find every single column whose deletion preserves the span.
+
+### Questions 13–16
+
+$$
+A=\begin{bmatrix}0&1&0&2\\0&0&1&3\\0&1&1&5\end{bmatrix}
+$$
+
+13. Choose a basis from the columns.
+
+14. Express each remaining column in that basis.
+
+15. Extend your basis to the whole output space.
+
+16. Find every single column whose deletion preserves the span.
+
+### Challenges
 
 17. Why are four quadratics always dependent in the space of degree at most two?
 
