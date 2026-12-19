@@ -8,6 +8,7 @@ description: "Unit 3: Positive Definite Matrices and Applications in the MIT 18.
 ## Topics
 
 - [3.1 Symmetric matrices and positive definiteness](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-3-1/)
+- [3.2 Complex matrices and the fast Fourier transform](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-3-2/)
 
 ---
 

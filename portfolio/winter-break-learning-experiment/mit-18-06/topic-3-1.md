@@ -63,4 +63,4 @@ Write $x=Qc$. Then $x^TAx=\sum_i\lambda_i c_i^2$. Our example gives $3c_1^2+c_2^
 
 Previous: [2.11 Markov matrices and Fourier series](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-2-11/)
 
-Next: [Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/)
+Next: [3.2 Complex matrices and the fast Fourier transform](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-3-2/)
