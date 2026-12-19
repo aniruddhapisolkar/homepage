@@ -6,6 +6,8 @@ showList: false
 
 A calculus-based guide to electric fields, potential, conductors, circuits, magnetic fields, and induction.
 
+[← Back to Winter Break Learning Experiment](/homepage/portfolio/winter-break-learning-experiment/)
+
 [Start reading](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-em/topic-8-1/) · 6 units / 31 topics
 
 ## Contents
