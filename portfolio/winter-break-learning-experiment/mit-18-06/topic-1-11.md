@@ -5,49 +5,103 @@ description: "1.11 The four fundamental subspaces in the MIT 18.06 Linear Algebr
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 1](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-1/)
 
-Look at $A=[1,2,3;2,4,6]$. On the input side the rows span one direction $(1,2,3)$. The inputs they cannot detect satisfy $x+2y+3z=0$. That leaves two free directions. Together the dimensions account for three input coordinates.
+A quiz has three questions worth one, two and three points. A teacher records your score and a second number equal to twice your score. What has the teacher learned about which questions you answered?
 
-On the output side the columns span $(1,2)$. Every output satisfies $-2b_1+b_2=0$. The vector $(-2,1)$ records this relation among rows. It belongs to the **left nullspace** because $A^Ty=0$. Its dimension here is one.
+Write $x,y,z$ for the amounts of credit you earned on each question. We'll allow any real numbers while studying the rule. The two recorded numbers are
 
-For an $m$ by $n$ matrix of rank $r$, the row and column spaces each have dimension $r$. Count nonzero reduced rows and original pivot columns to see why. The remaining dimensions are $n-r$ for $N(A)$ and $m-r$ for $N(A^T)$. Each left null vector gives a test $y^Tb=0$ for solvability.
+$$A\begin{bmatrix}x\\y\\z\end{bmatrix}=\begin{bmatrix}1&2&3\\2&4&6\end{bmatrix}\begin{bmatrix}x\\y\\z\end{bmatrix}.$$
+
+There are three numbers going in and two coming out. Each side has two useful spaces. Let's find all four by asking what the numbers mean.
+
+## On the input side, what counts and what disappears?
+
+The first row measures $x+2y+3z$. The second measures exactly twice that. Only one independent measurement is made. All combinations of the rows form the **row space**. Here it's the line spanned by $(1,2,3)$.
+
+What changes can escape detection? Solve $x+2y+3z=0$. Pick $y$ and $z$ freely. A basis of the **nullspace** is $(-2,1,0)$ and $(-3,0,1)$. For example, gaining one unit of credit on question two offsets losing two on question one.
+
+That accounts for three input dimensions. One measured direction and two invisible directions.
+
+## On the output side, what reports are possible?
+
+Every possible report looks like $(s,2s)$. That's our **column space**, with basis $(1,2)$. We can reach every such pair by choosing $(s,0,0)$.
+
+Suppose someone types in $(5,11)$. We need a quick way to spot the error. Multiply the first reading by $-2$ and add the second. Every valid report gives zero. This one gives $-10+11=1$.
+
+The checking weights $(-2,1)$ cancel the two rows of $A$. All weights that do this make up the **left nullspace**. We call it “left” because the weights multiply from the left, $w^TA=0$. Equivalently $A^Tw=0$.
+
+## Count before you calculate
+
+For $m$ rows, $n$ columns and $r$ pivots, both the row and column spaces have dimension $r$. The input nullspace gets the remaining $n-r$ dimensions. The left nullspace gets $m-r$. In our example those last two counts are $3-1=2$ and $2-1=1$.
+
+## Try it yourself
+
+A matrix has four rows, six columns and three pivots. How long is a left null vector and how many are in a basis?
+
+**Check your work.** Each vector needs four weights, one per row. The basis has $4-3=1$ vector. Length of a list and dimension of a space are different counts.
 
 [MIT OpenCourseWare lesson](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/ax-b-and-the-four-subspaces/the-four-fundamental-subspaces/) · [Gilbert Strang, *Introduction to Linear Algebra*, 5th ed.](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html), Ch. 3
 
 ## Practice questions
 
-*Original problems. Read tuples as column vectors unless specified. A semicolon inside a matrix starts a new row.*
+*Work through one set at a time. Each set uses the same information for four questions. The last four are challenges.*
 
-1. For $A=[1,2,0;0,1,1]$, predict the four dimensions by counting pivots.
+### Questions 1–4
 
-2. For $A=[1,2,0;0,1,1]$, give bases for both spaces on the input side.
+$$
+A=\begin{bmatrix}1&2&0\\0&1&1\end{bmatrix}
+$$
 
-3. For $A=[1,2,0;0,1,1]$, give bases for both spaces on the output side.
+1. Predict the four dimensions by counting pivots.
 
-4. For $A=[1,2,0;0,1,1]$, use the left nullspace to test an all-ones right side.
+2. Give bases for both spaces on the input side.
 
-5. For $A=[1,1;2,2;-1,-1]$, predict the four dimensions by counting pivots.
+3. Give bases for both spaces on the output side.
 
-6. For $A=[1,1;2,2;-1,-1]$, give bases for both spaces on the input side.
+4. Use the left nullspace to test an all-ones right side.
 
-7. For $A=[1,1;2,2;-1,-1]$, give bases for both spaces on the output side.
+### Questions 5–8
 
-8. For $A=[1,1;2,2;-1,-1]$, use the left nullspace to test an all-ones right side.
+$$
+A=\begin{bmatrix}1&1\\2&2\\-1&-1\end{bmatrix}
+$$
 
-9. For $A=[1,0,1;0,1,1;1,1,2]$, predict the four dimensions by counting pivots.
+5. Predict the four dimensions by counting pivots.
 
-10. For $A=[1,0,1;0,1,1;1,1,2]$, give bases for both spaces on the input side.
+6. Give bases for both spaces on the input side.
 
-11. For $A=[1,0,1;0,1,1;1,1,2]$, give bases for both spaces on the output side.
+7. Give bases for both spaces on the output side.
 
-12. For $A=[1,0,1;0,1,1;1,1,2]$, use the left nullspace to test an all-ones right side.
+8. Use the left nullspace to test an all-ones right side.
 
-13. For $A=[0,1,2,1;0,2,4,2;0,0,0,1]$, predict the four dimensions by counting pivots.
+### Questions 9–12
 
-14. For $A=[0,1,2,1;0,2,4,2;0,0,0,1]$, give bases for both spaces on the input side.
+$$
+A=\begin{bmatrix}1&0&1\\0&1&1\\1&1&2\end{bmatrix}
+$$
 
-15. For $A=[0,1,2,1;0,2,4,2;0,0,0,1]$, give bases for both spaces on the output side.
+9. Predict the four dimensions by counting pivots.
 
-16. For $A=[0,1,2,1;0,2,4,2;0,0,0,1]$, use the left nullspace to test an all-ones right side.
+10. Give bases for both spaces on the input side.
+
+11. Give bases for both spaces on the output side.
+
+12. Use the left nullspace to test an all-ones right side.
+
+### Questions 13–16
+
+$$
+A=\begin{bmatrix}0&1&2&1\\0&2&4&2\\0&0&0&1\end{bmatrix}
+$$
+
+13. Predict the four dimensions by counting pivots.
+
+14. Give bases for both spaces on the input side.
+
+15. Give bases for both spaces on the output side.
+
+16. Use the left nullspace to test an all-ones right side.
+
+### Challenges
 
 17. Which spaces are unchanged by invertible row operations? Prove it.
 
