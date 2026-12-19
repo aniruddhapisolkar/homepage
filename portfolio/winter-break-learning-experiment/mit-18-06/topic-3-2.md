@@ -5,51 +5,109 @@ description: "3.2 Complex matrices and the fast Fourier transform in the MIT 18.
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 3](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-3/)
 
-The vector $(1,i)$ would have squared length $1+i^2=0$ under the real formula. Fix this by conjugating the first factor. The **conjugate transpose** $x^*$ turns a column into a row and replaces $i$ by $-i$. Now $x^*x=2$. A square matrix with $U^*U=I$ is unitary and preserves this length.
+A sound recorder gives you four numbers in time order. You'd like to know whether they describe a steady sound or a pattern that alternates rapidly. Try adding the samples. Then try adding with signs $+,-,+,-$.
 
-Think of four samples as coefficients of $p(z)=a+bz+cz^2+dz^3$. Evaluate at $1,-i,-1,i$. These are the four outputs of our Fourier transform. The rows are orthogonal under the new inner product because powers of each nontrivial fourth root sum to zero over four terms. Dividing the transform matrix by two makes it unitary.
+For the samples $(3,1,3,1)$ the ordinary sum is 8. The alternating sum is 4. For $(2,2,2,2)$ the ordinary sum is still 8, but the alternating sum is zero. The second test picks up a pattern the first misses.
 
-![Four evaluation points around the complex unit circle in clockwise order](/homepage/static/images/linear-algebra/3.2.svg)
+## Why bring in imaginary numbers?
 
-The **FFT** saves work by splitting $p(z)=(a+cz^2)+z(b+dz^2)$. Opposite roots share both parentheses. For $(1,2,3,4)$ at $z=-i$ they equal $-2,-2$, giving $-2+2i$. At $i$ just reverse the sign of the second contribution. Repeat the split for powers of two to get $\log_2 n$ stages of proportional-to-$n$ work.
+The two tests above use weights that stay fixed or flip halfway around a circle. For four samples we can also turn a quarter of a circle at each step. Complex numbers give us a convenient way to write those turns.
+
+The number $i$ satisfies $i^2=-1$. Multiplying by $i$ rotates a point a quarter turn counterclockwise. Multiplying by $-i$ goes clockwise. Starting at 1, four clockwise steps bring you back to 1.
+
+![Read clockwise starting on the right at 1, then minus i, minus one and i.](/homepage/static/images/linear-algebra/3.2.svg)
+
+For samples $a,b,c,d$ write $p(z)=a+bz+cz^2+dz^3$. Substitute $z=1$ for the ordinary sum and $z=-1$ for the alternating sum. With $z=-i$ the weights are $1,-i,-1,i$. Each weight is a quarter turn past the last one.
+
+The four answers at $1,-i,-1,i$ make up our **discrete Fourier transform**. Other books sometimes reverse the sign or change the overall scale.
+
+## Save work by pairing opposite points
+
+Try $(1,2,3,4)$. Group the even powers and odd powers.
+
+$$p(z)=(1+3z^2)+z(2+4z^2).$$
+
+At 1 and $-1$, the square is 1. Calculate the two parentheses once. They're 4 and 6. Add for $p(1)=10$. Subtract for $p(-1)=-2$.
+
+At $-i$ and $i$, the square is $-1$. Now the two parentheses are $-2$ and $-2$. Multiply the second by $-i$ and add to get $-2+2i$. Using $i$ instead gives $-2-2i$.
+
+In the order shown in the picture, the transform is $(10,-2+2i,-2,-2-2i)$. Reusing the two shorter calculations is the idea behind the **fast Fourier transform**, or FFT. For a power-of-two length, keep halving until only single samples remain. There are $\log_2 n$ stages with work proportional to $n$ per stage.
+
+## How do we undo the transform?
+
+Complex lengths require one change to the dot product. Squaring the entries of $(1,i)$ and adding would give zero. Instead change the sign of each imaginary part in the first copy before multiplying. This is called conjugation. Now $1+(-i)i=2$.
+
+Write $x^*$ for the conjugate transpose. The Fourier matrix $F$ has perpendicular columns under this dot product, each of squared length four. Thus $F^*F=4I$. To recover the samples multiply by $F^*/4$. The scaled matrix $F/2$ preserves lengths, which is what **unitary** means.
+
+## Try it yourself
+
+What are the four outputs for $(1,0,0,0)$?
+
+**Check your work.** The polynomial is just 1. Every evaluation gives 1, so the transform is $(1,1,1,1)$.
 
 [MIT OpenCourseWare lesson](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/positive-definite-matrices-and-applications/complex-matrices-fast-fourier-transform-fft/) · [Gilbert Strang, *Introduction to Linear Algebra*, 5th ed.](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html), Ch. 9
 
 ## Practice questions
 
-*Original problems. Read tuples as column vectors unless specified. A semicolon inside a matrix starts a new row.*
+*Work through one set at a time. Each set uses the same information for four questions. The last four are challenges.*
 
-1. For $x=(1,0,0,1)$, compute the even and odd two-point transforms.
+### Questions 1–4
 
-2. For $x=(1,0,0,1)$, combine them in the order $1,-i,-1,i$.
+$$
+x=(1,0,0,1)
+$$
 
-3. For $x=(1,0,0,1)$, recover $x$ with the conjugate transpose and the correct scale.
+1. Compute the even and odd two-point transforms.
 
-4. For $x=(1,0,0,1)$, check how the squared norm changes and predict the transform of a circular right shift by one.
+2. Combine them in the order $1,-i,-1,i$.
 
-5. For $x=(1,i,-1,-i)$, compute the even and odd two-point transforms.
+3. Recover $x$ with the conjugate transpose and the correct scale.
 
-6. For $x=(1,i,-1,-i)$, combine them in the order $1,-i,-1,i$.
+4. Check how the squared norm changes and predict the transform of a circular right shift by one.
 
-7. For $x=(1,i,-1,-i)$, recover $x$ with the conjugate transpose and the correct scale.
+### Questions 5–8
 
-8. For $x=(1,i,-1,-i)$, check how the squared norm changes and predict the transform of a circular right shift by one.
+$$
+x=(1,i,-1,-i)
+$$
 
-9. For $x=(2,-1,2,-1)$, compute the even and odd two-point transforms.
+5. Compute the even and odd two-point transforms.
 
-10. For $x=(2,-1,2,-1)$, combine them in the order $1,-i,-1,i$.
+6. Combine them in the order $1,-i,-1,i$.
 
-11. For $x=(2,-1,2,-1)$, recover $x$ with the conjugate transpose and the correct scale.
+7. Recover $x$ with the conjugate transpose and the correct scale.
 
-12. For $x=(2,-1,2,-1)$, check how the squared norm changes and predict the transform of a circular right shift by one.
+8. Check how the squared norm changes and predict the transform of a circular right shift by one.
 
-13. For $x=(1,2i,3,-2i)$, compute the even and odd two-point transforms.
+### Questions 9–12
 
-14. For $x=(1,2i,3,-2i)$, combine them in the order $1,-i,-1,i$.
+$$
+x=(2,-1,2,-1)
+$$
 
-15. For $x=(1,2i,3,-2i)$, recover $x$ with the conjugate transpose and the correct scale.
+9. Compute the even and odd two-point transforms.
 
-16. For $x=(1,2i,3,-2i)$, check how the squared norm changes and predict the transform of a circular right shift by one.
+10. Combine them in the order $1,-i,-1,i$.
+
+11. Recover $x$ with the conjugate transpose and the correct scale.
+
+12. Check how the squared norm changes and predict the transform of a circular right shift by one.
+
+### Questions 13–16
+
+$$
+x=(1,2i,3,-2i)
+$$
+
+13. Compute the even and odd two-point transforms.
+
+14. Combine them in the order $1,-i,-1,i$.
+
+15. Recover $x$ with the conjugate transpose and the correct scale.
+
+16. Check how the squared norm changes and predict the transform of a circular right shift by one.
+
+### Challenges
 
 17. Prove the sum of all powers from zero through $n-1$ of a nontrivial $n$th root of unity vanishes.
 
