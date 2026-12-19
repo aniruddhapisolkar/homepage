@@ -63,4 +63,4 @@ For each positive length set $u_i=Av_i/\sigma_i$. Complete the output basis with
 
 Previous: [3.4 Similar matrices and Jordan form](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-3-4/)
 
-Next: [Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/)
+Next: [3.6 Linear transformations and their matrices](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-3-6/)
