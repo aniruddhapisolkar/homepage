@@ -63,4 +63,4 @@ Record the difference as well. Now $T(x,y)=(x+y,x-y)$. Given outputs $s,d$, addi
 
 Previous: [1.1 The geometry of linear equations](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-1-1/)
 
-Next: [Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/)
+Next: [1.3 Elimination with matrices](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-1-3/)

@@ -9,6 +9,7 @@ description: "Unit 1: Ax = b and the Four Subspaces in the MIT 18.06 Linear Alge
 
 - [1.1 The geometry of linear equations](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-1-1/)
 - [1.2 What a matrix does](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-1-2/)
+- [1.3 Elimination with matrices](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-1-3/)
 
 ---
 
