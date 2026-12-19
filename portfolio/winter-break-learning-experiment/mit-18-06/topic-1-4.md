@@ -37,13 +37,45 @@ $$\left[\begin{array}{cc|cc}2&1&1&0\\0&1&0&1\end{array}\right]\longrightarrow\le
 
 Here we subtracted row two from row one, then halved row one. The right half records exactly how to undo the original rule. If you run out of pivots, two inputs can produce the same output. No inverse can tell them apart.
 
+## Five ways to read one product
+
+Take $A=\begin{bmatrix}1&2\\3&4\end{bmatrix}$ and $B=\begin{bmatrix}2&1\\0&3\end{bmatrix}$. The top right entry of $AB$ is row one dotted with column two, $1(1)+2(3)=7$.
+
+For the entire second column, take one copy of the first column of $A$ and three of the second. You get $(7,15)$. For the entire first row, take row one of $B$ plus twice row two of $B$. You get $(2,7)$.
+
+A fourth way builds two complete tables. Multiply each column of $A$ by the matching row of $B$, then add.
+
+$$\begin{bmatrix}1\\3\end{bmatrix}\begin{bmatrix}2&1\end{bmatrix}+\begin{bmatrix}2\\4\end{bmatrix}\begin{bmatrix}0&3\end{bmatrix}=\begin{bmatrix}2&1\\6&3\end{bmatrix}+\begin{bmatrix}0&6\\0&12\end{bmatrix}=\begin{bmatrix}2&7\\6&15\end{bmatrix}.$$
+
+For big matrices, split the columns of $A$ into groups and split the rows of $B$ at the same places. Multiply matching groups and add. This is **block multiplication**. For example, if $A=[C\ D]$ and $B$ stacks $E$ on top of $F$, the answer is $CE+DF$. Check that $C$ has as many columns as $E$ has rows.
+
+## Why the inverse trick works
+
+The columns of an inverse solve $Ax_j=e_j$, where $e_j$ is column $j$ of the identity. Putting all those right sides beside $A$ solves every system in one reduction. For a two-by-two matrix you can verify the result directly.
+
+$$\begin{bmatrix}a&b\\c&d\end{bmatrix}\begin{bmatrix}d&-b\\-c&a\end{bmatrix}=(ad-bc)I.$$
+
+Divide the second matrix by $ad-bc$ when this number is nonzero. If it vanishes, the columns of the original matrix cannot reach every target.
+
+## Which arithmetic habits still work?
+
+You can add same-shaped matrices entry by entry, and multiplication distributes over those sums. You can regroup a compatible product as $(AB)C=A(BC)$ because both sides send every input through $C$, then $B$, then $A$. Regrouping is different from changing the order.
+
+For an $n$-by-$n$ matrix, the same test for invertibility appears in several forms. You need $n$ pivots, which leaves only the zero solution to $Ax=0$ and makes every $Ax=b$ uniquely solvable. A nonzero determinant is the numerical form of this test.
+
 ## Try it yourself
 
 What does $BA$ do to $(1,1)$?
 
 **Check your work.** Apply $A$ first to get $(2,1)$, then $B$ to get $(4,1)$. Compare that with $AB(1,1)=(3,1)$.
 
-[MIT OpenCourseWare lesson](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/ax-b-and-the-four-subspaces/multiplication-and-inverse-matrices/) · [Gilbert Strang, *Introduction to Linear Algebra*, 5th ed.](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html), Ch. 2
+## Read and practice
+
+[MIT lesson and recitation](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/ax-b-and-the-four-subspaces/multiplication-and-inverse-matrices/) · [Lecture summary](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses1-3sum/) · [Problems](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses1-3prob/) · [Solutions](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses1-3sol/)
+
+**MIT’s assigned reading** in Strang’s [fifth edition](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html) is §§2.4–2.5. Printed pages 70–96 correspond to PDF pages 81–107 in the 585-page copy. See the [reading on OCW](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/ax-b-and-the-four-subspaces/multiplication-and-inverse-matrices/#suggested-reading).
+
+**Sixth-edition match** from the [book contents](https://math.mit.edu/~gs/linearalgebra/ila6/indexila6.html) — [§1.4 PDF](https://math.mit.edu/~gs/linearalgebra/ila6/ila6_1_4.pdf) and [§2.2 PDF](https://math.mit.edu/~gs/linearalgebra/ila6/ila6_2_2.pdf).
 
 ## Practice questions
 
