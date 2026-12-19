@@ -14,6 +14,7 @@ description: "Unit 3: Positive Definite Matrices and Applications in the MIT 18.
 - [3.5 Singular value decomposition](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-3-5/)
 - [3.6 Linear transformations and their matrices](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-3-6/)
 - [3.7 Change of basis and image compression](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-3-7/)
+- [3.8 Left and right inverses and the pseudoinverse](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-3-8/)
 
 ---
 

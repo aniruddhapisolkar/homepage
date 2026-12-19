@@ -63,4 +63,4 @@ For larger images the SVD picks separate row and column directions. Keep the fir
 
 Previous: [3.6 Linear transformations and their matrices](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-3-6/)
 
-Next: [Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/)
+Next: [3.8 Left and right inverses and the pseudoinverse](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-3-8/)

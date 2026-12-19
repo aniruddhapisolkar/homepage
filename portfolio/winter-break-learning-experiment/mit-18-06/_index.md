@@ -8,7 +8,7 @@ How do you solve a system when the equations disagree? How can you predict a tho
 
 [← Back to Winter Break Learning Experiment](/homepage/portfolio/winter-break-learning-experiment/)
 
-[Start reading](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-1-1/) · 3 units / 31 topics
+[Start reading](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-1-1/) · 3 units / 32 topics
 
 ## Contents
 

@@ -167,6 +167,27 @@ def render_math_article(source, page):
     return content, count_math
 
 
+def render_linear_algebra():
+    relative = Path("portfolio/winter-break-learning-experiment/mit-18-06")
+    base = f"{BASE}/{relative}/"
+    equations = 0
+    for unit, size in enumerate((13, 11, 8), 1):
+        for number in range(1, size + 1):
+            slug = f"topic-{unit}-{number}"
+            source = ROOT / relative / f"{slug}.md"
+            page = SITE / relative / slug / "index.html"
+            content, count = render_math_article(source, page)
+            images = check_physics_links(source, content, [base, f"{base}unit-{unit}/"], base)
+            for image in images:
+                if not (SITE / image.removeprefix(BASE + "/")).is_file():
+                    raise ValueError(f"{source}: missing diagram {image}")
+            if content.split("Practice questions", 1)[-1].split("</ol>", 1)[0].count("<li>") != 20:
+                raise ValueError(f"{source}: expected 20 practice questions")
+            page.write_text(content, encoding="utf-8")
+            equations += count
+    print(f"Validated MIT 18.06 and {equations} native MathML equations.")
+
+
 def render_experimental_physics():
     relative = Path("portfolio/winter-break-learning-experiment")
     source = ROOT / relative / "experimental-physics.md"
@@ -216,6 +237,7 @@ def render_physics():
 
 
 if __name__ == "__main__":
+    render_linear_algebra()
     render_tsmt()
     render_physics()
     render_experimental_physics()
