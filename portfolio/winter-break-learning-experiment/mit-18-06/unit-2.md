@@ -8,6 +8,7 @@ description: "Unit 2: Least Squares, Determinants and Eigenvalues in the MIT 18.
 ## Topics
 
 - [2.1 Orthogonal vectors and subspaces](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-2-1/)
+- [2.2 Projections onto subspaces](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-2-2/)
 
 ---
 
