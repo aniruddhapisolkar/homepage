@@ -5,53 +5,119 @@ description: "3.3 Positive definite matrices and minima in the MIT 18.06 Linear 
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 3](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-3/)
 
-Where is the bottom of $f(x,y)=2x^2+2xy+2y^2-6x$? The mixed term counts twice in the matrix product. Write $f(z)=z^TAz-2b^Tz$ with $A=[2,1;1,2]$, $b=(3,0)$ and $z=(x,y)$.
+If you know how to complete a square, you already know how to find the bottom of some curved surfaces. Start with $x^2-6x$. Rewrite it as $(x-3)^2-9$. A square can't go below zero, so the lowest value is $-9$ at $x=3$.
 
-Solve $Ap=b$ to get $p=(2,-1)$. Move by any amount $h$. Expanding gives $f(p+h)=f(p)+2h^T(Ap-b)+h^TAh$. The middle term vanishes. The last equals $2(h_1+h_2/2)^2+3h_2^2/2$. Every nonzero move increases the value, so the minimum is $f(p)=-6$.
+Now suppose you can move in two directions. Your height is
 
-![Nested contours of the quadratic centered at the minimum (2, −1)](/homepage/static/images/linear-algebra/3.3.svg)
+$$f(x,y)=2x^2+2xy+2y^2-6x.$$
 
-Completing squares exposes the same numbers as elimination without row swaps. For a symmetric matrix, positive pivots give $A=LDL^T$ with positive diagonal $D$, so $h^TAh$ is a positive weighted sum of squares. Equivalently all leading principal determinants are positive. A negative direction sends the quadratic to minus infinity under scaling.
+The $xy$ term ties the directions together. How can we find the lowest point without testing every pair?
+
+## Find a candidate
+
+At the bottom, a tiny move in either direction should have zero first-order slope. Hold $y$ fixed and differentiate with respect to $x$. You get $4x+2y-6$. Hold $x$ fixed instead and you get $2x+4y$.
+
+Set both slopes to zero and divide by two.
+
+$$2x+y=3,\qquad x+2y=0.$$
+
+The second equation gives $x=-2y$. Put that into the first to get $-3y=3$. So $y=-1$ and $x=2$. Substituting into the original expression gives $8-4+2-12=-6$.
+
+![The low point is (2, −1). The smaller ellipse is one unit above it, the larger four units above.](/homepage/static/images/linear-algebra/3.3.svg)
+
+A flat spot could also be a hilltop or a saddle. We still have to check what happens when we move away.
+
+## Measure the change in height
+
+Move $h$ units in the first direction and $k$ in the second. Put $x=2+h$ and $y=-1+k$ into the formula. After expanding, all the terms with just one power of $h$ or $k$ cancel because both slopes were zero.
+
+$$f(2+h,-1+k)=-6+2h^2+2hk+2k^2.$$
+
+Complete the square using the first two terms of the change.
+
+$$2h^2+2hk+2k^2=2(h+k/2)^2+\tfrac32 k^2.$$
+
+Both pieces are nonnegative. They can vanish together only if $k=0$ and $h=0$. So every actual move takes us higher. We've proved the point is the unique minimum.
+
+## Replace the expansion with a matrix test
+
+Let $z=(x,y)$, $A=\begin{bmatrix}2&1\\1&2\end{bmatrix}$ and $b=(3,0)$. Then $f(z)=z^TAz-2b^Tz$. Each off-diagonal 1 contributes one $xy$, which explains the coefficient 2.
+
+The slope equations say $Ap=b$. At such a point $p$, a move $v$ changes the height by exactly $v^TAv$. This is why positive definiteness guarantees a minimum.
+
+The numbers 2 and $3/2$ in our squares are also the pivots of $A$ under elimination without swaps. For a symmetric matrix, all positive pivots in that elimination guarantee positive definiteness. A direction with a negative quadratic value lets the function fall without bound as you go farther.
+
+## Try it yourself
+
+If the change in height is $(h+k)^2$, is the lowest point unique?
+
+**Check your work.** No. Every move with $h=-k$ leaves the height unchanged. There's a whole line of equally low points.
 
 [MIT OpenCourseWare lesson](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/positive-definite-matrices-and-applications/positive-definite-matrices-and-minima/) · [Gilbert Strang, *Introduction to Linear Algebra*, 5th ed.](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html), Ch. 6
 
 ## Practice questions
 
-*Original problems. Read tuples as column vectors unless specified. A semicolon inside a matrix starts a new row.*
+*Work through one set at a time. Each set uses the same information for four questions. The last four are challenges.*
 
-1. For $A=[3,1;1,2],b=(1,2)$, write out $f(z)=z^TAz-2b^Tz$ and complete squares.
+### Questions 1–4
 
-2. For $A=[3,1;1,2],b=(1,2)$, find all stationary points by solving $Az=b$.
+$$
+A=\begin{bmatrix}3&1\\1&2\end{bmatrix},b=(1,2)
+$$
 
-3. For $A=[3,1;1,2],b=(1,2)$, determine the infimum and whether it is attained.
+1. Write out $f(z)=z^TAz-2b^Tz$ and complete squares.
 
-4. For $A=[3,1;1,2],b=(1,2)$, minimize on the line $z_1+z_2=1$ or show unboundedness.
+2. Find all stationary points by solving $Az=b$.
 
-5. For $A=[1,2;2,4],b=(1,2)$, write out $f(z)=z^TAz-2b^Tz$ and complete squares.
+3. Determine the infimum and whether it is attained.
 
-6. For $A=[1,2;2,4],b=(1,2)$, find all stationary points by solving $Az=b$.
+4. Minimize on the line $z_1+z_2=1$ or show unboundedness.
 
-7. For $A=[1,2;2,4],b=(1,2)$, determine the infimum and whether it is attained.
+### Questions 5–8
 
-8. For $A=[1,2;2,4],b=(1,2)$, minimize on the line $z_1+z_2=1$ or show unboundedness.
+$$
+A=\begin{bmatrix}1&2\\2&4\end{bmatrix},b=(1,2)
+$$
 
-9. For $A=[1,2;2,4],b=(0,1)$, write out $f(z)=z^TAz-2b^Tz$ and complete squares.
+5. Write out $f(z)=z^TAz-2b^Tz$ and complete squares.
 
-10. For $A=[1,2;2,4],b=(0,1)$, find all stationary points by solving $Az=b$.
+6. Find all stationary points by solving $Az=b$.
 
-11. For $A=[1,2;2,4],b=(0,1)$, determine the infimum and whether it is attained.
+7. Determine the infimum and whether it is attained.
 
-12. For $A=[1,2;2,4],b=(0,1)$, minimize on the line $z_1+z_2=1$ or show unboundedness.
+8. Minimize on the line $z_1+z_2=1$ or show unboundedness.
 
-13. For $A=[2,3;3,2],b=(1,-1)$, write out $f(z)=z^TAz-2b^Tz$ and complete squares.
+### Questions 9–12
 
-14. For $A=[2,3;3,2],b=(1,-1)$, find all stationary points by solving $Az=b$.
+$$
+A=\begin{bmatrix}1&2\\2&4\end{bmatrix},b=(0,1)
+$$
 
-15. For $A=[2,3;3,2],b=(1,-1)$, determine the infimum and whether it is attained.
+9. Write out $f(z)=z^TAz-2b^Tz$ and complete squares.
 
-16. For $A=[2,3;3,2],b=(1,-1)$, minimize on the line $z_1+z_2=1$ or show unboundedness.
+10. Find all stationary points by solving $Az=b$.
 
-17. Derive the positive definiteness test for $[a,b;b,c]$.
+11. Determine the infimum and whether it is attained.
+
+12. Minimize on the line $z_1+z_2=1$ or show unboundedness.
+
+### Questions 13–16
+
+$$
+A=\begin{bmatrix}2&3\\3&2\end{bmatrix},b=(1,-1)
+$$
+
+13. Write out $f(z)=z^TAz-2b^Tz$ and complete squares.
+
+14. Find all stationary points by solving $Az=b$.
+
+15. Determine the infimum and whether it is attained.
+
+16. Minimize on the line $z_1+z_2=1$ or show unboundedness.
+
+### Challenges
+
+17. Derive the positive definiteness test for $\begin{bmatrix}a&b\\b&c\end{bmatrix}$.
 
 18. Find the range of $t$ giving a positive definite three by three matrix with ones on the diagonal and $t$ elsewhere.
 
