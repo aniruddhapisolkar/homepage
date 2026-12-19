@@ -43,13 +43,43 @@ Suppose bag B instead held twice as much of everything as bag A. Every order wou
 
 In the exercises, allow negative and fractional amounts unless a question restricts them. A negative amount means walking backward.
 
+## What changes when we have three unknowns?
+
+Try $x+y=3$, $y+z=5$ and $x+z=4$. Each equation describes a plane. For instance, the first allows $(1,2,z)$ for every height $z$. Two planes can meet along an entire line. The third can pick out one point.
+
+Add the first and third equations and subtract the second. All the $y$ and $z$ terms disappear, leaving $2x=2$. Now $x=1$, $y=2$ and $z=3$. Read the same answer by columns.
+
+$$1\begin{bmatrix}1\\0\\1\end{bmatrix}+2\begin{bmatrix}1\\1\\0\end{bmatrix}+3\begin{bmatrix}0\\1\\1\end{bmatrix}=\begin{bmatrix}3\\5\\4\end{bmatrix}.$$
+
+Replace the last equation by $x+2y+z=8$. It's just the sum of the first two. You can now pick $y$ freely and use $x=3-y$, $z=5-y$. Change the 8 to 9 and no point works. The same two planes gave us a point, a line or no intersection depending on the third.
+
+## How long is a step?
+
+A step $(3,4)$ has length $\sqrt{3^2+4^2}=5$. Divide by five to keep the direction and get length one. For two nonzero steps $u,v$, multiply matching coordinates and add to get their dot product. Dividing by both lengths gives the cosine of the angle between them.
+
+$$\cos\theta=\frac{u^Tv}{\|u\|\|v\|}.$$
+
+For $(3,4)$ and $(1,0)$ this gives $3/5$. That's the horizontal distance divided by the whole distance. The cosine can never exceed one in magnitude, so $|u^Tv|\leq\|u\|\|v\|$. This is the Cauchy–Schwarz inequality. Equality means the nonzero arrows lie along one line, possibly facing opposite ways.
+
+## Change the weights and watch the possible answers change
+
+For two points $u,v$, a combination $(1-t)u+tv$ starts at $u$ when $t=0$ and reaches $v$ when $t=1$. Halfway gives their midpoint. Restrict $t$ to the interval from zero to one and you trace the segment. Allow every real $t$ and you trace the full line when the points differ. Allow the two weights to vary independently and two nonparallel vectors in a plane can reach the whole plane.
+
+The triangle inequality $\|u+v\|\leq\|u\|+\|v\|$ says the straight trip is no longer than the two separate walks. Square both sides and cancel the two squared lengths. What remains is exactly the dot product bound above.
+
 ## Try it yourself
 
 Could you reach $(5,4)$ with the original bags?
 
 **Check your work.** Two A bags give $(4,2)$. One B adds $(1,2)$, so the answer is yes. The order is $(2,1)$ and the fruit total is $(5,4)$.
 
-[MIT OpenCourseWare lesson](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/ax-b-and-the-four-subspaces/the-geometry-of-linear-equations/) · [Gilbert Strang, *Introduction to Linear Algebra*, 5th ed.](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html), Ch. 1–2
+## Read and practice
+
+[MIT lesson and recitation](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/ax-b-and-the-four-subspaces/the-geometry-of-linear-equations/) · [Lecture summary](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses1-1sum/) · [Problems](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses1-1prob/) · [Solutions](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses1-1sol/)
+
+**MIT’s assigned reading** in Strang’s [fifth edition](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html) is §§1.1, 1.2 and 2.1. Printed pages 2–21, 31–45 correspond to PDF pages 13–32, 42–56 in the 585-page copy. See the [reading on OCW](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/ax-b-and-the-four-subspaces/the-geometry-of-linear-equations/#suggested-reading).
+
+**Sixth-edition match** from the [book contents](https://math.mit.edu/~gs/linearalgebra/ila6/indexila6.html) — §§1.1–1.3 and 2.1.
 
 ## Practice questions
 
