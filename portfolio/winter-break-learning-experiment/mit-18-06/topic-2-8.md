@@ -37,13 +37,31 @@ For $\lambda=1$, the first row says $-x+y=0$. So $y=x$, which gives the line thr
 
 As a check, the eigenvalues sum to the trace, the sum of the diagonal entries. Here $1-1=0$. Their product is the determinant, here $-1$. Count repeated roots each time they occur.
 
+## Predict eigenvalues by looking at the action
+
+A projection leaves every arrow in its target plane alone. Those arrows have multiplier 1. It sends perpendicular arrows to zero. Those have multiplier 0. Algebra confirms this. If $P^2=P$ and $Pv=\lambda v$, then $\lambda^2v=\lambda v$, so $\lambda$ must be zero or one.
+
+A reflection keeps the in-plane arrows but reverses the perpendicular ones. Its matrix is $2P-I$. On an eigenvector of $P$ the new multiplier is $2\lambda-1$. More generally, $A+cI$ shifts every eigenvalue by $c$ without changing the eigenvectors. If $A$ is invertible, $A^{-1}$ takes each multiplier to its reciprocal.
+
+## What if a rotation leaves no line fixed?
+
+A quarter turn sends $(x,y)$ to $(-y,x)$. Its characteristic equation is $\lambda^2+1=0$. There are no real roots. In complex numbers, $i^2=-1$ gives roots $i$ and $-i$. For $i$, choose $x=1$ and use $-y=i$ to get $v=(1,-i)$. Check the output $(i,1)$ by multiplying the input by $i$.
+
+For a triangular matrix, reading the diagonal works because subtracting $\lambda I$ leaves a triangular determinant, the product of diagonal differences. Elimination generally changes eigenvalues, so don't triangularize by ordinary row operations and then read off the new diagonal.
+
 ## Try it yourself
 
 A matrix doubles the horizontal coordinate and triples the vertical one. Is $(1,1)$ an eigenvector?
 
 **Check your work.** No. The output $(2,3)$ would need the same scale factor in both positions. The two coordinate axes do supply eigenvectors.
 
-[MIT OpenCourseWare lesson](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/least-squares-determinants-and-eigenvalues/eigenvalues-and-eigenvectors/) · [Gilbert Strang, *Introduction to Linear Algebra*, 5th ed.](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html), Ch. 6
+## Read and practice
+
+[MIT lesson and recitation](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/least-squares-determinants-and-eigenvalues/eigenvalues-and-eigenvectors/) · [Lecture summary](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses2-8sum/) · [Problems](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses2-8prob/) · [Solutions](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses2-8sol/)
+
+**MIT’s assigned reading** in Strang’s [fifth edition](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html) is §§6.1–6.2. Printed pages 288–318 correspond to PDF pages 299–329 in the 585-page copy. See the [reading on OCW](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/least-squares-determinants-and-eigenvalues/eigenvalues-and-eigenvectors/#suggested-reading).
+
+**Sixth-edition match** from the [book contents](https://math.mit.edu/~gs/linearalgebra/ila6/indexila6.html) — [§6.1 PDF](https://math.mit.edu/~gs/linearalgebra/ila6/ila6_6_1.pdf) and §6.2.
 
 ## Practice questions
 
