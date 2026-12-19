@@ -58,23 +58,15 @@ def main():
         if landing.index_links:
             raise ValueError(f"Unexpected automatic child listing for {project}")
 
-    for hidden in ("ap-physics-c-mechanics", "ap-physics-c-em"):
-        if f"{BASE}/portfolio/{hidden}/" in portfolio.links:
-            raise ValueError(f"Physics guide should be nested, not top-level in Portfolio: {hidden}")
-
     winter = Page(SITE / "portfolio" / "winter-break-learning-experiment" / "index.html")
     for slug in ("Tracker", "Schedule", "Resources", "Methodology",
-                 "ap-physics-c-mechanics", "ap-physics-c-em", "experimental-physics",
+                 "experimental-physics",
                  "Error-Logs/Electromagnetism-Error-Log",
                  "Error-Logs/Mechanics-Error-Log",
                  "Error-Logs/Linear-Algebra-Error-Log"):
         href = f"{BASE}/portfolio/winter-break-learning-experiment/{slug}/"
         if href not in winter.links or not (SITE / "portfolio" / "winter-break-learning-experiment" / slug / "index.html").is_file():
             raise ValueError(f"Missing Winter Break Learning Experiment page: {href}")
-    for guide in ("ap-physics-c-mechanics", "ap-physics-c-em"):
-        landing = Page(SITE / "portfolio" / "winter-break-learning-experiment" / guide / "index.html")
-        if landing.index_links:
-            raise ValueError(f"Unexpected automatic child listing for {guide}")
 
     experiment = Page(SITE / "portfolio" / "lle1" / "index.html")
     for slug in ("methodology", "daily-observations", "weekly-analyses",

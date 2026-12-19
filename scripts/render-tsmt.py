@@ -38,7 +38,6 @@ class Links(HTMLParser):
         super().__init__()
         self.links = []
         self.ids = set()
-        self.images = []
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
@@ -46,8 +45,6 @@ class Links(HTMLParser):
             self.ids.add(attrs["id"])
         if tag == "a" and attrs.get("href"):
             self.links.append(attrs["href"])
-        if tag == "img" and attrs.get("src"):
-            self.images.append(attrs["src"])
 
 
 def render_portfolio_index():
@@ -132,32 +129,7 @@ def render_tsmt():
     print(f"Validated {len(pages)} guide pages and {rendered_math} native MathML equations.")
 
 
-PHYSICS = {
-    "winter-break-learning-experiment/ap-physics-c-mechanics": ("mechanics", 1, (5, 10, 5, 4, 6, 6, 5)),
-    "winter-break-learning-experiment/ap-physics-c-em": ("electromagnetism", 8, (6, 3, 4, 8, 4, 6)),
-}
 MATH = re.compile(r"\$\$[\s\S]*?\$\$|(?<!\$)\$[^\n$]+\$(?!\$)")
-
-
-def site_paths(urls):
-    for url in urls:
-        target = urlsplit(url)
-        if not target.netloc or target.netloc == SITE_URL.netloc:
-            yield target.path
-
-
-def check_physics_links(page, html, required, project_path):
-    parsed = Links()
-    parsed.feed(html)
-    missing = set(required).difference(site_paths(parsed.links))
-    if missing:
-        raise ValueError(f"{page}: missing navigation {sorted(missing)}")
-    for target in site_paths(parsed.links):
-        if target.startswith(project_path) and not (
-            SITE / target.removeprefix(BASE + "/") / "index.html"
-        ).is_file():
-            raise ValueError(f"{page}: invalid link {target}")
-    return list(site_paths(parsed.images))
 
 
 def render_math_article(source, page):
@@ -174,27 +146,6 @@ def render_math_article(source, page):
     return content, count_math
 
 
-def render_linear_algebra():
-    relative = Path("portfolio/winter-break-learning-experiment/mit-18-06")
-    base = f"{BASE}/{relative}/"
-    equations = 0
-    for unit, size in enumerate((13, 11, 8), 1):
-        for number in range(1, size + 1):
-            slug = f"topic-{unit}-{number}"
-            source = ROOT / relative / f"{slug}.md"
-            page = SITE / relative / slug / "index.html"
-            content, count = render_math_article(source, page)
-            images = check_physics_links(source, content, [base, f"{base}unit-{unit}/"], base)
-            for image in images:
-                if not (SITE / image.removeprefix(BASE + "/")).is_file():
-                    raise ValueError(f"{source}: missing diagram {image}")
-            if content.split("Practice questions", 1)[-1].split("<hr", 1)[0].count("<li>") != 20:
-                raise ValueError(f"{source}: expected 20 practice questions")
-            page.write_text(content, encoding="utf-8")
-            equations += count
-    print(f"Validated MIT 18.06 and {equations} native MathML equations.")
-
-
 def render_experimental_physics():
     relative = Path("portfolio/winter-break-learning-experiment")
     source = ROOT / relative / "experimental-physics.md"
@@ -204,48 +155,7 @@ def render_experimental_physics():
     print(f"Validated Experimental Physics and {count_math} native MathML equations.")
 
 
-def render_physics():
-    article_count = unit_count = equation_count = 0
-    assets_used = set()
-    for project, (course, start_unit, topic_counts) in PHYSICS.items():
-        project_dir = SITE / "portfolio" / project
-        project_path = f"{BASE}/portfolio/{project}/"
-        image_path = f"{BASE}/static/images/physics-c/{course}/"
-        landing = (project_dir / "index.html").read_text(encoding="utf-8")
-        units = range(start_unit, start_unit + len(topic_counts))
-        check_physics_links(project, landing, [f"{project_path}unit-{n}/" for n in units], project_path)
-        for unit, count in zip(units, topic_counts):
-            unit_slug = f"unit-{unit}"
-            unit_path = f"{project_path}{unit_slug}/"
-            topics = [f"topic-{unit}-{n}" for n in range(1, count + 1)]
-            index = (project_dir / unit_slug / "index.html").read_text(encoding="utf-8")
-            check_physics_links(unit_slug, index, [project_path] + [
-                f"{project_path}{topic}/" for topic in topics
-            ], project_path)
-            unit_count += 1
-            for topic in topics:
-                source = ROOT / "portfolio" / project / f"{topic}.md"
-                page = project_dir / topic / "index.html"
-                content, count_math = render_math_article(source, page)
-                images = check_physics_links(source, content, [project_path, unit_path], project_path)
-                for src in images:
-                    asset = SITE / src.removeprefix(BASE + "/")
-                    if not src.startswith(image_path) or not asset.is_file():
-                        raise ValueError(f"{source}: missing diagram {src}")
-                    assets_used.add(asset)
-                page.write_text(content, encoding="utf-8")
-                article_count += 1
-                equation_count += count_math
-    all_assets = set((SITE / "static" / "images" / "physics-c").rglob("*.svg"))
-    if not all_assets or all_assets != assets_used:
-        raise ValueError("Physics C asset references do not match the published SVGs")
-    print(f"Validated {unit_count} Physics C units, {article_count} topics, "
-          f"{len(assets_used)} SVGs, and {equation_count} native MathML equations.")
-
-
 if __name__ == "__main__":
-    render_linear_algebra()
     render_tsmt()
-    render_physics()
     render_experimental_physics()
     render_portfolio_index()

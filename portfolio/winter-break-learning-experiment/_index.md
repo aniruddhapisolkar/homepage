@@ -19,9 +19,6 @@ I've tried to log everything as best I can, to maintain transparency.
 
 ## Study Guides
 
-- [AP Physics C: Mechanics](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/) — A calculus-based guide to motion, forces, energy, momentum, rotation, and oscillations.
-- [AP Physics C: Electricity & Magnetism](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-em/) — A calculus-based guide to electric fields, potential, conductors, circuits, magnetic fields, and induction.
-- [MIT 18.06 Linear Algebra](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) — Systems of equations, least squares, eigenvalues and applications.
 - [Experimental Physics](/homepage/portfolio/winter-break-learning-experiment/experimental-physics/)
 
 ## Error Logs
