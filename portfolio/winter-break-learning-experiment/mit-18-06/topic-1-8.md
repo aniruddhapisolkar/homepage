@@ -37,13 +37,39 @@ Use elimination first. For example, if another row says $y+z=0$, you now have to
 
 In general, $n$ variables and $r$ pivots leave $n-r$ free choices. That's also the dimension of the nullspace, called its **nullity**. A row of zeros takes away no choices.
 
+## Read the missing columns straight from elimination
+
+Here's the idea behind Strang's **$A=CR$**. If a few columns can build every other column, keep those originals in $C$ and save the instructions for rebuilding the table in $R$.
+
+$$A=\begin{bmatrix}1&2&0&3\\1&2&1&4\\2&4&1&7\end{bmatrix}.$$
+
+Subtract row one from row two. You get $(0,0,1,1)$. Subtract twice row one from row three. You get the same row, so one final subtraction leaves zero. The pivot columns are 1 and 3. Keep them from the original matrix and keep only the nonzero rows of the reduced matrix.
+
+$$C=\begin{bmatrix}1&0\\1&1\\2&1\end{bmatrix},\qquad R=\begin{bmatrix}1&2&0&3\\0&0&1&1\end{bmatrix}.$$
+
+Read column four of $R$. It says to take three copies of the first column of $C$ and one of the second. This gives $(3,4,7)$, exactly column four of $A$. The other three instructions work too.
+
+## Turn those instructions into a nullspace basis
+
+Column two is twice column one. Move everything to one side and the weights are $(-2,1,0,0)$. Column four is three times column one plus column three. Its weights are $(-3,0,-1,1)$. These are precisely the two special solutions. Each free column supplies one relation.
+
+If we temporarily list pivot columns first, the reduced rows look like $[I\ F]$. The identity copies the pivot columns and $F$ gives recipes for the free columns. With free coordinates $t$, the pivot coordinates must be $-Ft$. Stacking $-F$ over an identity gives all the special solutions as columns. Put the variables back in their original order before checking them in $A$.
+
+A useful shortcut follows from counting. A matrix with more columns than rows must have a free variable, since no row supplies two pivots. So its homogeneous system always has a nonzero solution. This argument doesn't require calculating a single pivot.
+
 ## Try it yourself
 
 Find a special solution for $x-4y=0$.
 
 **Check your work.** Choose $y=1$. Then $x=4$, so the answer is $(4,1)$. The sign comes from moving $-4y$ to the other side.
 
-[MIT OpenCourseWare lesson](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/ax-b-and-the-four-subspaces/solving-ax-0-pivot-variables-special-solutions/) · [Gilbert Strang, *Introduction to Linear Algebra*, 5th ed.](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html), Ch. 3
+## Read and practice
+
+[MIT lesson and recitation](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/ax-b-and-the-four-subspaces/solving-ax-0-pivot-variables-special-solutions/) · [Lecture summary](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses1-7sum/) · [Problems](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses1-7prob/) · [Solutions](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses1-7sol/)
+
+**MIT’s assigned reading** in Strang’s [fifth edition](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html) is §3.2. Printed pages 135–149 correspond to PDF pages 146–160 in the 585-page copy. See the [reading on OCW](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/ax-b-and-the-four-subspaces/solving-ax-0-pivot-variables-special-solutions/#suggested-reading).
+
+**Sixth-edition match** from the [book contents](https://math.mit.edu/~gs/linearalgebra/ila6/indexila6.html) — §3.2 and [§1.4 PDF](https://math.mit.edu/~gs/linearalgebra/ila6/ila6_1_4.pdf).
 
 ## Practice questions
 
