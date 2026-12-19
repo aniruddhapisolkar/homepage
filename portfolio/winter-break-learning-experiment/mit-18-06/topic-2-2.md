@@ -5,51 +5,107 @@ description: "2.2 Projections onto subspaces in the MIT 18.06 Linear Algebra gui
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 2](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-2/)
 
-Stand at $b=(4,2)$ beside the diagonal road in direction $a=(1,1)$. Where is the nearest point? A point on the road looks like $p=ta$. At the closest point the remaining walk $e=b-p$ goes straight across the road. Otherwise moving a little along it would help.
+You're standing at $(4,2)$. A straight road follows the diagonal $y=x$. Where should you step onto the road if you want the shortest walk?
 
-Set $a^T(b-ta)=0$. This gives $t=a^Tb/(a^Ta)=6/2=3$, so $p=(3,3)$ and $e=(1,-1)$. Check the zero dot product. Any other road point adds a perpendicular leg to this last walk, increasing squared distance by the square of that leg.
+You could walk left to $(2,2)$ or up to $(4,4)$. Each trip is two units long. Try walking one unit left and one up at the same time. You reach $(3,3)$ in just $\sqrt2$ units.
 
-![The shortest path from b to the diagonal ends at p at a right angle](/homepage/static/images/linear-algebra/2.2.svg)
+![From (4, 2) the shortest path goes up one and left one to (3, 3).](/homepage/static/images/linear-algebra/2.2.svg)
 
-Collect the work into $P=aa^T/(a^Ta)$ for nonzero $a$. Then $Pb=p$. Projecting again leaves $p$ fixed, so $P^2=P$. For a plane with independent columns in $A$, require the residual to be perpendicular to each column. Solve $A^TAx=A^Tb$ and take $p=Ax$.
+## Why can't we do better?
+
+From $(3,3)$, pick any other point on the road. The orange path and the stretch along the road make a right angle. A direct walk from your starting point to that other point is the hypotenuse. It has to be longer than the orange path.
+
+We call the closest point the **projection** of your position onto the road. Let's find it without guessing.
+
+## First find how far along the road to go
+
+Name your position $b=(4,2)$ and the road's direction $a=(1,1)$. Every point on the road is some number of steps along $a$, so write the point we're looking for as $p=ta$.
+
+The difference from that point to you is $b-p=(4-t,2-t)$. We want this difference perpendicular to the road. Take its dot product with $(1,1)$ and set it to zero.
+
+$$(4-t)+(2-t)=0.$$
+
+So $6-2t=0$, giving $t=3$. Three steps along $(1,1)$ give the point $(3,3)$. The leftover vector $e=b-p=(1,-1)$ is called the **residual**.
+
+## Use the same steps for any line through zero
+
+For any nonzero direction $a$, the perpendicularity condition is $a^T(b-ta)=0$. Move the second term to the other side and divide.
+
+$$t=\frac{a^Tb}{a^Ta},\qquad p=ta.$$
+
+Keep the distinction clear. The first answer tells you how many steps. The second gives the actual point. Writing $p=Pb$ packages this calculation in a **projection matrix** $P=aa^T/(a^Ta)$.
+
+Project a point that already lies on the road and it stays put. That's why $P^2=P$. For a plane, the leftover vector must be perpendicular to both directions spanning it. We'll use that idea to fit a line to data.
+
+## Try it yourself
+
+Change the road direction to $(2,2)$. Does the closest point change?
+
+**Check your work.** Each step is twice as big. The formula gives $t=12/8=1.5$, and $1.5(2,2)$ still gives $(3,3)$.
 
 [MIT OpenCourseWare lesson](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/least-squares-determinants-and-eigenvalues/projections-onto-subspaces/) · [Gilbert Strang, *Introduction to Linear Algebra*, 5th ed.](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html), Ch. 4
 
 ## Practice questions
 
-*Original problems. Read tuples as column vectors unless specified. A semicolon inside a matrix starts a new row.*
+*Work through one set at a time. Each set uses the same information for four questions. The last four are challenges.*
 
-1. For $a=(1,2),b=(3,-1)$, compute the closest point on the line through $a$.
+### Questions 1–4
 
-2. For $a=(1,2),b=(3,-1)$, build $P$ and verify symmetry and $P^2=P$.
+$$
+a=(1,2),b=(3,-1)
+$$
 
-3. For $a=(1,2),b=(3,-1)$, find the distance to the hyperplane $a^Tx=0$.
+1. Compute the closest point on the line through $a$.
 
-4. For $a=(1,2),b=(3,-1)$, find the nearest point on $a^Tx=1$.
+2. Build $P$ and verify symmetry and $P^2=P$.
 
-5. For $a=(2,-1,2),b=(1,4,2)$, compute the closest point on the line through $a$.
+3. Find the distance to the hyperplane $a^Tx=0$.
 
-6. For $a=(2,-1,2),b=(1,4,2)$, build $P$ and verify symmetry and $P^2=P$.
+4. Find the nearest point on $a^Tx=1$.
 
-7. For $a=(2,-1,2),b=(1,4,2)$, find the distance to the hyperplane $a^Tx=0$.
+### Questions 5–8
 
-8. For $a=(2,-1,2),b=(1,4,2)$, find the nearest point on $a^Tx=1$.
+$$
+a=(2,-1,2),b=(1,4,2)
+$$
 
-9. For $a=(1,1,1,1),b=(2,5,0,9)$, compute the closest point on the line through $a$.
+5. Compute the closest point on the line through $a$.
 
-10. For $a=(1,1,1,1),b=(2,5,0,9)$, build $P$ and verify symmetry and $P^2=P$.
+6. Build $P$ and verify symmetry and $P^2=P$.
 
-11. For $a=(1,1,1,1),b=(2,5,0,9)$, find the distance to the hyperplane $a^Tx=0$.
+7. Find the distance to the hyperplane $a^Tx=0$.
 
-12. For $a=(1,1,1,1),b=(2,5,0,9)$, find the nearest point on $a^Tx=1$.
+8. Find the nearest point on $a^Tx=1$.
 
-13. For $a=(1,0,-1),b=(2,3,2)$, compute the closest point on the line through $a$.
+### Questions 9–12
 
-14. For $a=(1,0,-1),b=(2,3,2)$, build $P$ and verify symmetry and $P^2=P$.
+$$
+a=(1,1,1,1),b=(2,5,0,9)
+$$
 
-15. For $a=(1,0,-1),b=(2,3,2)$, find the distance to the hyperplane $a^Tx=0$.
+9. Compute the closest point on the line through $a$.
 
-16. For $a=(1,0,-1),b=(2,3,2)$, find the nearest point on $a^Tx=1$.
+10. Build $P$ and verify symmetry and $P^2=P$.
+
+11. Find the distance to the hyperplane $a^Tx=0$.
+
+12. Find the nearest point on $a^Tx=1$.
+
+### Questions 13–16
+
+$$
+a=(1,0,-1),b=(2,3,2)
+$$
+
+13. Compute the closest point on the line through $a$.
+
+14. Build $P$ and verify symmetry and $P^2=P$.
+
+15. Find the distance to the hyperplane $a^Tx=0$.
+
+16. Find the nearest point on $a^Tx=1$.
+
+### Challenges
 
 17. Derive the projection onto the orthogonal complement from $P$.
 
