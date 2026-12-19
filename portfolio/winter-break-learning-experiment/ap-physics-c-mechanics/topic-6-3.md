@@ -39,7 +39,7 @@ $$
 
 for constant torque, $\mathbf{\tau}\Delta t$. The torque must be the net external torque; internal torques cancel.
 
-On a torque–time graph, angular impulse is signed area, and $\tau_{\mathrm{avg}}=\Delta L/\Delta t$.
+Read net external torque from the tangent slope of $L_z(t)$ about a fixed axis. A fall from $+6$ to $+2$ kg·m²/s in 2 s gives an average torque of $-2$ N·m even though angular momentum stays positive. On the torque–time graph the same change appears as a signed area of $-4$ N·m·s.
 
 The general rotational second law is
 

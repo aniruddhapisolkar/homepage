@@ -49,7 +49,7 @@ $$
 
 For nonuniform $J(r)$, integrate the enclosed current first.
 
-Conducting slab of thickness $t$, uniform $J$, symmetric rectangular loop:
+For a wide slab of thickness $t$ carrying uniform current density $J$ parallel to its faces, choose a rectangular loop in a plane perpendicular to the current. Its long sides of length $\ell$ lie at equal distances $x$ on either side of the midplane. The field reverses across the midplane, and so does the traversal direction. Both sides therefore add. The short sides contribute zero. Inside the slab, $2B\ell=\mu_0J(2x\ell)$, giving
 
 $$
 B=\mu_0 Jx

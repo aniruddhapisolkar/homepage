@@ -95,7 +95,13 @@ A battery maintains a terminal potential difference by chemical charge separatio
 
 Equipotentials never cross and never terminate on charge; they close or extend to infinity.
 
-For a uniform wire from $0$ to $L$, a point on its extension at $x>L$ has $V=k\lambda\int_0^L du/(x-u)=k\lambda\ln[x/(x-L)]$. On the perpendicular bisector at distance $a$, pair equal halves to get $V=2k\lambda\int_0^{L/2}du/\sqrt{a^2+u^2}=2k\lambda\ln[(L/2+\sqrt{a^2+L^2/4})/a]$. Both reduce to $kQ/r$ far away. For an infinite cylinder use a finite reference and integrate the radial field separately inside and outside.
+For a uniform wire from $0$ to $L$, a point on its extension at $x>L$ has $V=k\lambda\int_0^L du/(x-u)=k\lambda\ln[x/(x-L)]$. On the perpendicular bisector at distance $a$, pair equal halves to get $V=2k\lambda\int_0^{L/2}du/\sqrt{a^2+u^2}=2k\lambda\ln[(L/2+\sqrt{a^2+L^2/4})/a]$. Both reduce to $kQ/r$ far away. For an infinite solid cylinder of uniform charge density $\rho$ and radius $R$, choose $V(R)=0$. Inside, integrate $E_r=\rho r/(2\varepsilon_0)$ from the surface inward. Outside, integrate $E_r=\rho R^2/(2\varepsilon_0r)$ outward. Using $V(r)=-\int_R^r E_s\,ds$ gives
+
+$$
+V(r)=\frac{\rho}{4\varepsilon_0}\begin{cases}R^2-r^2 & r\le R,\\ -2R^2\ln(r/R) & r>R.\end{cases}
+$$
+
+Both branches agree at the surface. For positive charge, potential decreases outward even where its chosen value becomes negative.
 
 ---
 

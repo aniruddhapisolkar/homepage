@@ -91,6 +91,10 @@ $$
 
 perpendicular to the surface.
 
+**When density varies**, integrate over the enclosed material first. For a long cylinder of radius $R$ with $\rho(s)=cs$, a coaxial surface at $r<R$ encloses $2\pi\ell\int_0^r cs^2\,ds$. Dividing by $2\pi r\ell\varepsilon_0$ gives $E_r=cr^2/(3\varepsilon_0)$. Outside, stop the charge integral at $R$, giving $E_r=cR^3/(3\varepsilon_0r)$.
+
+For an infinite slab spanning $-a<x<a$ with $\rho(x)=c|x|$, a centered pillbox extending to $\pm x$ for $0<x<a$ encloses $2A\int_0^x cs\,ds=cAx^2$. Both faces contribute, so $E_x=cx^2/(2\varepsilon_0)$ on the positive side. Outside, replace $x$ by $a$. The opposite side has reversed field direction.
+
 For an arbitrary distribution, Gauss's law gives net flux but not the field at a point. Flux is unchanged by enlarging or deforming the surface if $Q_{\text{enc}}$ is unchanged.
 
 Gauss's law is Maxwell's first equation: field lines begin on positive charge and end on negative charge.

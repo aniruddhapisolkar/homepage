@@ -53,7 +53,7 @@ $$
 
 which becomes $4\pi\varepsilon_0 a$ as $b\to\infty$.
 
-For coaxial cylinders $a\lt b$, length $L\gg b$,
+For coaxial cylinders of radii $a\lt b$ and length $L\gg b$, give the inner cylinder charge $+Q$ and the outer one $-Q$. Neglect end effects. Between them Gauss’s law gives $E(2\pi rL)=Q/\varepsilon_0$. Thus $V_a-V_b=\int_a^b E\,dr=Q\ln(b/a)/(2\pi\varepsilon_0 L)$. Dividing $Q$ by this difference gives
 
 $$
 C=\frac{2\pi\varepsilon_0 L}{\ln(b/a)}.

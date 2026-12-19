@@ -57,6 +57,8 @@ Any launch speed at least this value escapes; the path depends on direction.
 
 Energy analysis needs a system, initial and final states, and every transfer across the boundary. Moving a force between work and potential energy, by changing the system, never changes the prediction.
 
+**Energy bar charts.** Draw one set of bars per instant on a common scale. Choose a system and a fixed potential-energy zero. For a block sliding down a rough ramp, include the block, ramp and Earth. Start with 10 J gravitational and zero kinetic energy. If the bottom bars show 7 J kinetic and zero gravitational energy, draw a 3 J increase in thermal energy. Both totals are 10 J. Draw arrows across the system boundary only for energy entering or leaving. For the block alone, gravity transfers energy in by doing work.
+
 A vertical spring–mass system combines gravitational and spring potential; measuring displacement from equilibrium reduces it to one effective spring potential.
 
 ---

@@ -21,6 +21,7 @@ I've tried to log everything as best I can, to maintain transparency.
 
 - [AP Physics C: Mechanics](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/) — A calculus-based guide to motion, forces, energy, momentum, rotation, and oscillations.
 - [AP Physics C: Electricity & Magnetism](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-em/) — A calculus-based guide to electric fields, potential, conductors, circuits, magnetic fields, and induction.
+- [Experimental Physics](/homepage/portfolio/winter-break-learning-experiment/experimental-physics/)
 
 ## Error Logs
 

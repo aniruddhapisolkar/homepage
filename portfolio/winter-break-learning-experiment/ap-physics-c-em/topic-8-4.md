@@ -29,13 +29,19 @@ $$
 
 zero at the center, maximum at $x=R/\sqrt2$, and $kQ/x^2$ far away.
 
+**Project before integrating.** Center a uniform wire on the $x$-axis from $-a$ to $a$ and observe it at $(0,y)$ with $y>0$. Opposite elements cancel horizontally. Multiply each field by $y/\sqrt{x^2+y^2}$ to retain its vertical component.
+
+$$
+E_y=k\lambda\int_{-a}^a\frac{y\,dx}{(x^2+y^2)^{3/2}}=\frac{k\lambda}{y}\left[\frac{x}{\sqrt{x^2+y^2}}\right]_{-a}^a=\frac{2k\lambda a}{y\sqrt{a^2+y^2}}.
+$$
+
 For a circular **arc** of radius $R$, linear density $\lambda$, at its center,
 
 $$
 E=\frac{2k\lambda}{R}\sin\frac{\theta_0}{2},
 $$
 
-along the bisector, away from a positive arc; a semicircle gives $2k\lambda/R$.
+along the bisector, away from a positive arc. Measure $\phi$ from the midpoint radius. Since $dq=\lambda R\,d\phi$, the surviving component along the direction away from the midpoint is $(k\lambda/R)\int_{-\theta_0/2}^{\theta_0/2}\cos\phi\,d\phi$. A semicircle gives $2k\lambda/R$ and a full circle gives zero.
 
 For an **infinite wire**,
 

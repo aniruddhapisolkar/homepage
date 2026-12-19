@@ -59,7 +59,7 @@ $$
 
 negative in either sliding direction and path-dependent.
 
-On a force–position graph, work is signed area. Work changes kinetic, potential, or internal energy; zero net work leaves speed unchanged.
+Plot the force component along the path against distance traveled by its point of application. Signed area gives work. By contrast, $\int\mathbf F_{\rm net}\cdot d\mathbf r_{\rm cm}=\Delta K_{\rm cm}$ tracks translation alone. Pull a string wound around a fixed drum with tension $T$ through distance $s$. The center stays still, yet the pull transfers $Ts$ into rotation if the axle is frictionless. Work changes kinetic, potential, or internal energy; zero net work leaves speed unchanged.
 
 Work is frame-dependent, and the work–energy theorem holds in every inertial frame with $W$ and $\Delta K$ changing together. A third-law pair's works need not cancel because displacements differ; for sliding friction the total is negative and equals the dissipated energy.
 

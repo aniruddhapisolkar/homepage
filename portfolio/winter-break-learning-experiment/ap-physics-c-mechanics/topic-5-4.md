@@ -39,7 +39,15 @@ $$
 I=\int_{-L/2}^{L/2}x^2\lambda\,dx=\frac{1}{12}ML^2;
 $$
 
-a uniform disk, with $dm=2\pi r\sigma\,dr$, gives $I=\frac12MR^2$.
+for an axis perpendicular to a rod at $x=a$, replace $x^2$ by $(x-a)^2$. With variable density use $I_a=\int_0^L(x-a)^2\lambda(x)\,dx$.
+
+**Coaxial rings.** Slice a uniform annulus of inner radius $b$ and outer radius $R$ into rings. Each has mass $2\pi\sigma r\,dr$, so
+
+$$
+I=2\pi\sigma\int_b^R r^3\,dr=\frac{\pi\sigma}{2}(R^4-b^4)=\frac M2(R^2+b^2).
+$$
+
+Here $M=\pi\sigma(R^2-b^2)$. Setting $b=0$ gives the disk. For a thin cylindrical shell every mass element lies at radius $R$, so $I=\int R^2\,dm=MR^2$, matching the thin-ring limit.
 
 Rotational inertia is the rotational analogue of mass but axis-dependent. It can be measured from angular acceleration under known torque, or from a physical pendulum's period.
 

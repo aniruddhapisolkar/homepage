@@ -37,7 +37,7 @@ directed toward the source. At a planet's surface, $g=GM/R^2$; Earth's mass and 
 
 **Weight** is $\mathbf{F}_g=m\mathbf{g}$, depending on the local field; mass is intrinsic. The same mass weighs less where $g$ is smaller.
 
-A uniform spherical shell has zero field inside and point-mass field outside. A uniform solid sphere acts as a point mass outside and has $g(r)=GMr/R^3$ inside. This justifies treating spherically symmetric bodies as point masses externally.
+A uniform spherical shell has zero field inside and point-mass field outside. Inside a uniform sphere of radius $R$, every shell outside radius $r$ contributes zero net field. The enclosed mass is $M_r=4\pi\rho r^3/3=M(r/R)^3$. Thus $g(r)=GM_r/r^2=GMr/R^3$ inward. The field grows from zero to $GM/R^2$ at the surface, then falls as $1/r^2$. This justifies treating spherically symmetric bodies as point masses externally.
 
 At height $h$,
 

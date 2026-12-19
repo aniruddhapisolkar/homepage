@@ -20,7 +20,7 @@ Only the net force determines acceleration.
 A **free-body diagram** shows one object or system and every force on it:
 
 - draw only forces exerted on it by other objects, never forces it exerts;
-- place each arrow at the object or point of application, pointing along the force;
+- start each straight arrow on the dot and point it along the force. Draw forces in the same direction side by side so both remain visible. On an extended-body diagram, start each arrow at its point of application;
 - label force type and source ($N$, $T$, $mg$, $f_s$, $f_k$);
 - omit velocity, displacement, acceleration, net-force arrows, and components already represented;
 - show axes beside the diagram.

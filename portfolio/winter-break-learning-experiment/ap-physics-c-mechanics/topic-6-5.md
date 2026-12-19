@@ -57,7 +57,13 @@ Because the contact point is at rest, static friction does no work and mechanica
 
 If $v_{\mathrm{cm}}\ne R\omega$ on a stationary surface, the contact point slips. Kinetic friction acts and mechanical energy is dissipated. A spinning body released on a horizontal surface can slip before friction brings it to rolling. Use conservation of angular momentum about a point on the contact plane and the final no-slip condition to find its final speed.
 
-A driven wheel has friction forward; an undriven accelerating wheel has friction backward.
+**From sliding to rolling.** Launch a solid disk to the right at $v_0$ with no spin on a rough horizontal floor. Take clockwise spin as positive. The bottom slides right, so kinetic friction acts left. With $I=MR^2/2$, translation and rotation give
+
+$$
+v=v_0-\mu_kgt,\qquad R\omega=\frac{\mu_k MgR^2}{I}t=2\mu_kgt.
+$$
+
+Slip ends when $v-R\omega=0$, at $t=v_0/(3\mu_kg)$ and $v=2v_0/3$. Stop using kinetic friction there. With no other horizontal force or torque, rolling continues at constant speed.
 
 On an accelerating surface, the no-slip condition relates accelerations relative to the surface, where the contact point is at rest.
 

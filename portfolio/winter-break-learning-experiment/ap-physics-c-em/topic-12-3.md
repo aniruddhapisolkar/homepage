@@ -29,6 +29,14 @@ $$
 
 with $\theta_1,\theta_2$ the end angles; on the perpendicular bisector they are equal. As the wire becomes infinite, both approach $\pi/2$, recovering $\mu_0I/(2\pi r)$.
 
+For a straight wire extending from $-a$ to $a$, observe the field on the perpendicular bisector at distance $r$. The cross product supplies a factor $r/\sqrt{x^2+r^2}$. All contributions point the same way, so
+
+$$
+B=\frac{\mu_0 I}{4\pi}\int_{-a}^a\frac{r\,dx}{(x^2+r^2)^{3/2}}=\frac{\mu_0 I}{4\pi r}\left[\frac{x}{\sqrt{x^2+r^2}}\right]_{-a}^a.
+$$
+
+The endpoint ratios are the signed sines of the angles measured from the perpendicular.
+
 At the center of a loop of radius $R$,
 
 $$
@@ -41,7 +49,7 @@ $$
 B=\frac{\mu_0 NI}{2R}.
 $$
 
-On the loop axis,
+On the loop axis at distance $x$, each element lies at distance $s=\sqrt{x^2+R^2}$ and is perpendicular to the line joining it to the observation point. Opposite elements cancel transversely. The axial projection contributes a factor $R/s$, so $B=(\mu_0 I/4\pi s^2)(R/s)\oint d\ell$. Using $\oint d\ell=2\pi R$ gives
 
 $$
 B=\frac{\mu_0 IR^2}{2\left(x^2+R^2\right)^{3/2}},
