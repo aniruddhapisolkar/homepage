@@ -5,49 +5,109 @@ description: "2.6 Determinant formulas and cofactors in the MIT 18.06 Linear Alg
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 2](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-2/)
 
-For $[a,b;c,d]$ elimination gives $a(d-cb/a)=ad-bc$ when $a$ is nonzero. Swapping rows handles a zero first pivot when $c$ is nonzero. A zero first column makes both terms vanish.
+A three-by-three determinant can take a few elimination steps. But what if the first row is almost all zeros? We can use those zeros to turn the whole problem into one two-by-two calculation.
 
-In larger matrices select one entry per row and per column. Multiply them and attach a sign. Count pairs of selected column indices that appear in reversed order down the rows. An odd count gives minus. Add these signed products over all choices. A three by three matrix has six choices.
+## Start with a small square
 
-Group choices by the entry in one row. Its **cofactor** $C_{ij}$ is the determinant left after deleting row $i$ and column $j$, multiplied by $(-1)^{i+j}$. Sum $a_{ij}C_{ij}$ along any row or column. For $[0,2,0;1,3,4;2,0,5]$ the first row gives $-2(5-8)=6$.
+For two rows, multiply down the main diagonal and subtract the product on the other diagonal.
+
+$$\det \begin{bmatrix}a&b\\c&d\end{bmatrix}=ad-bc.$$
+
+You can check this using elimination. When $a$ is nonzero, subtract $c/a$ copies of the first row from the second. The new diagonal is $a,d-cb/a$. Multiply to get $ad-bc$. When $a=0$, a row exchange gives the same formula with the appropriate sign.
+
+Notice how each product picks exactly one number from each row and each column. We'll keep that rule for bigger squares.
+
+## Follow one entry through the calculation
+
+Look at this example. The only useful choice in the first row is 2. Choosing a zero would make the whole product zero.
+
+$$A=\begin{bmatrix}0&2&0\\1&3&4\\2&0&5\end{bmatrix}.$$
+
+We used row one and column two. Cover both with your fingers. What's left? From the middle row keep 1 and 4. From the bottom row keep 2 and 5.
+
+$$\det \begin{bmatrix}1&4\\2&5\end{bmatrix}=1(5)-4(2)=-3.$$
+
+That smaller determinant is called a **minor**. To turn it into a **cofactor**, attach a sign. Start with plus at the top left and alternate like a checkerboard.
+
+$$\begin{bmatrix}+&-&+\\-&+&-\\+&-&+\end{bmatrix}.$$
+
+Our 2 sits in a minus position. Its cofactor is therefore $-(-3)=3$. Multiply the original entry by its cofactor. We get $2(3)=6$. The other two entries contribute zero, so we're done.
+
+## What if several entries survive?
+
+Work across any one row or down any one column. For each entry, delete its row and column, take the smaller determinant, apply the checkerboard sign and multiply by the entry. Add the results. The signed minor in position $(i,j)$ is $C_{ij}=(-1)^{i+j}$ times the minor.
+
+If you keep expanding, you get one term for every way to choose distinct columns down the rows. A three-by-three matrix has $3\cdot2\cdot1=6$ choices. To find a term's sign, count how many pairs of chosen column numbers are out of order. Odd gives minus. Even gives plus.
+
+## Try it yourself
+
+Replace the top middle 2 with 5. Must you recompute its cofactor?
+
+**Check your work.** No. That row is covered when we find the minor. The cofactor stays 3 and the determinant becomes $5(3)=15$.
 
 [MIT OpenCourseWare lesson](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/least-squares-determinants-and-eigenvalues/determinant-formulas-and-cofactors/) · [Gilbert Strang, *Introduction to Linear Algebra*, 5th ed.](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html), Ch. 5
 
 ## Practice questions
 
-*Original problems. Read tuples as column vectors unless specified. A semicolon inside a matrix starts a new row.*
+*Work through one set at a time. Each set uses the same information for four questions. The last four are challenges.*
 
-1. For $A=[1,0,2;3,4,0;0,5,6]$, list surviving permutation products with signs.
+### Questions 1–4
 
-2. For $A=[1,0,2;3,4,0;0,5,6]$, evaluate by expansion on a sparse row or column.
+$$
+A=\begin{bmatrix}1&0&2\\3&4&0\\0&5&6\end{bmatrix}
+$$
 
-3. For $A=[1,0,2;3,4,0;0,5,6]$, compute all first-row cofactors and dot them with row two.
+1. List surviving permutation products with signs.
 
-4. For $A=[1,0,2;3,4,0;0,5,6]$, replace entry $(1,2)$ by $t$ and solve for singularity.
+2. Evaluate by expansion on a sparse row or column.
 
-5. For $A=[0,0,1;2,3,0;4,1,2]$, list surviving permutation products with signs.
+3. Compute all first-row cofactors and dot them with row two.
 
-6. For $A=[0,0,1;2,3,0;4,1,2]$, evaluate by expansion on a sparse row or column.
+4. Replace entry $(1,2)$ by $t$ and solve for singularity.
 
-7. For $A=[0,0,1;2,3,0;4,1,2]$, compute all first-row cofactors and dot them with row two.
+### Questions 5–8
 
-8. For $A=[0,0,1;2,3,0;4,1,2]$, replace entry $(1,2)$ by $t$ and solve for singularity.
+$$
+A=\begin{bmatrix}0&0&1\\2&3&0\\4&1&2\end{bmatrix}
+$$
 
-9. For $A=[1,1,1;1,2,4;1,3,9]$, list surviving permutation products with signs.
+5. List surviving permutation products with signs.
 
-10. For $A=[1,1,1;1,2,4;1,3,9]$, evaluate by expansion on a sparse row or column.
+6. Evaluate by expansion on a sparse row or column.
 
-11. For $A=[1,1,1;1,2,4;1,3,9]$, compute all first-row cofactors and dot them with row two.
+7. Compute all first-row cofactors and dot them with row two.
 
-12. For $A=[1,1,1;1,2,4;1,3,9]$, replace entry $(1,2)$ by $t$ and solve for singularity.
+8. Replace entry $(1,2)$ by $t$ and solve for singularity.
 
-13. For $A=[2,-1,0,0;-1,2,-1,0;0,-1,2,-1;0,0,-1,2]$, list surviving permutation products with signs.
+### Questions 9–12
 
-14. For $A=[2,-1,0,0;-1,2,-1,0;0,-1,2,-1;0,0,-1,2]$, evaluate by expansion on a sparse row or column.
+$$
+A=\begin{bmatrix}1&1&1\\1&2&4\\1&3&9\end{bmatrix}
+$$
 
-15. For $A=[2,-1,0,0;-1,2,-1,0;0,-1,2,-1;0,0,-1,2]$, compute all first-row cofactors and dot them with row two.
+9. List surviving permutation products with signs.
 
-16. For $A=[2,-1,0,0;-1,2,-1,0;0,-1,2,-1;0,0,-1,2]$, replace entry $(1,2)$ by $t$ and solve for singularity.
+10. Evaluate by expansion on a sparse row or column.
+
+11. Compute all first-row cofactors and dot them with row two.
+
+12. Replace entry $(1,2)$ by $t$ and solve for singularity.
+
+### Questions 13–16
+
+$$
+A=\begin{bmatrix}2&-1&0&0\\-1&2&-1&0\\0&-1&2&-1\\0&0&-1&2\end{bmatrix}
+$$
+
+13. List surviving permutation products with signs.
+
+14. Evaluate by expansion on a sparse row or column.
+
+15. Compute all first-row cofactors and dot them with row two.
+
+16. Replace entry $(1,2)$ by $t$ and solve for singularity.
+
+### Challenges
 
 17. Why are cofactors of a row independent of that row?
 
