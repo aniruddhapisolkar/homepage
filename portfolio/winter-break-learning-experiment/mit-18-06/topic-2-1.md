@@ -61,14 +61,6 @@ Does $(2,0,-1)$ lie in that plane?
 
 **Check your work.** Yes. Its dot product with $(1,2,2)$ is $2+0-2=0$. You don't need to draw a three-dimensional picture to check.
 
-## Read and practice
-
-[MIT lesson and recitation](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/least-squares-determinants-and-eigenvalues/orthogonal-vectors-and-subspaces/) · [Lecture summary](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses2-1sum/) · [Problems](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses2-1prob/) · [Solutions](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses2-1sol/)
-
-**MIT’s assigned reading** in Strang’s [fifth edition](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html) is §4.1. Printed pages 194–205 correspond to PDF pages 205–216 in the 585-page copy. See the [reading on OCW](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/least-squares-determinants-and-eigenvalues/orthogonal-vectors-and-subspaces/#suggested-reading).
-
-**Sixth-edition match** from the [book contents](https://math.mit.edu/~gs/linearalgebra/ila6/indexila6.html) — §4.1.
-
 ## Practice questions
 
 *Work through one set at a time. Each set uses the same information for four questions. The last four are challenges.*
