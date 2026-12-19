@@ -35,13 +35,33 @@ For a triangular matrix, multiply the diagonal entries. While getting there, add
 
 These rules also work on columns because $\det(A^T)=\det A$. Doing two transformations in sequence multiplies their signed scale factors, which explains $\det(AB)=\det A\det B$.
 
+## Rebuild the rules from three starting facts
+
+The identity has determinant one. Swapping two rows reverses the sign. And if all other rows stay fixed, the determinant depends linearly on the one row you're changing.
+
+That last rule means we can split a single row into two pieces and add the two resulting determinants. For example, hold the bottom row $(3,4)$ fixed and split the top row $(2,1)$ into $(2,0)+(0,1)$. The two determinants are 8 and $-3$. Their sum is 5, exactly $2(4)-1(3)$.
+
+Two identical rows force zero because swapping them makes the determinant equal its own negative. A zero row forces zero by scaling. Adding a multiple of one row to another contributes an extra determinant with repeated rows. That's the algebra behind the shear rule.
+
+## Watch what happens when every row changes
+
+Doubling one row doubles the determinant. Doubling a whole three-by-three matrix doubles three rows, so the determinant grows by $2^3=8$. In general $\det(cA)=c^n\det A$ for an $n$-by-$n$ matrix. The rule for one row does **not** imply $\det(A+B)=\det A+\det B$. Try $A=B=I$ in two dimensions. The two sides give 4 and 2.
+
+For invertible $A$, take determinants of $AA^{-1}=I$. The inverse must have determinant $1/\det A$. For orthogonal $Q$, $Q^TQ=I$ gives $(\det Q)^2=1$. The sign tells us whether orientation reversed.
+
 ## Try it yourself
 
 A row exchange followed by row additions gives diagonal entries 2, 3 and 4 in an upper triangular matrix. What was the original determinant?
 
 **Check your work.** The final value is $2\cdot3\cdot4=24$. Undo the one sign change to get $-24$.
 
-[MIT OpenCourseWare lesson](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/least-squares-determinants-and-eigenvalues/properties-of-determinants/) · [Gilbert Strang, *Introduction to Linear Algebra*, 5th ed.](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html), Ch. 5
+## Read and practice
+
+[MIT lesson and recitation](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/least-squares-determinants-and-eigenvalues/properties-of-determinants/) · [Lecture summary](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses2-5sum/) · [Problems](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses2-5prob/) · [Solutions](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses2-5sol/)
+
+**MIT’s assigned reading** in Strang’s [fifth edition](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html) is §5.1. Printed pages 247–257 correspond to PDF pages 258–268 in the 585-page copy. See the [reading on OCW](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/least-squares-determinants-and-eigenvalues/properties-of-determinants/#suggested-reading).
+
+**Sixth-edition match** from the [book contents](https://math.mit.edu/~gs/linearalgebra/ila6/indexila6.html) — §§5.1–5.3.
 
 ## Practice questions
 
