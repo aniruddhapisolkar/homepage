@@ -37,13 +37,39 @@ For instance, $A^2=(2I+N)^2=4I+4N$ because $N^2=0$. In $k$ factors we can choose
 
 Over the complex numbers every square matrix can be written in a basis of chains. For one eigenvalue, the nullity of $A-\lambda I$ counts its chains. Each increase in nullity for the next power counts how many chains reach that length. Here the nullities 1 and 2 mean one chain reaches length two.
 
+## What can a coordinate change never alter?
+
+Write $B=S^{-1}AS$. Then $B-\lambda I=S^{-1}(A-\lambda I)S$. Taking determinants cancels the factors $\det S$ and $1/\det S$. The characteristic polynomials agree. In particular the trace and determinant agree too.
+
+If $Av=\lambda v$, the corresponding vector in the new coordinates is $S^{-1}v$. This gives a reversible match between eigenspaces. It explains why the identity and a shear can have identical characteristic polynomials and still fail to be similar.
+
+If two matrices have the same distinct eigenvalues, each has a full eigenbasis over a field containing those roots. Write each in its eigenbasis, ordering the roots the same way. Both become the same diagonal matrix, proving similarity.
+
+## Build a chain when the extra entry isn't one
+
+Take $A=\begin{bmatrix}3&2\\0&3\end{bmatrix}$. Let $N=A-3I$. The horizontal step $v=(1,0)$ satisfies $Nv=0$. To get the standard Jordan block we want a second vector $w$ with $Nw=v$. Since $N(x,y)=(2y,0)$, choose $w=(0,1/2)$.
+
+With $S=[v\ w]$, the columns of $AS$ are $3v$ and $v+3w$. So $S^{-1}AS=\begin{bmatrix}3&1\\0&3\end{bmatrix}$. The 2 disappeared because we changed the scale of the second basis vector.
+
+For a larger example, suppose successive nullities of $N,N^2,N^3,N^4$ are $3,5,6,6$. The increases are $3,2,1,0$. Three chains start, two reach length two, and one reaches length three. The block sizes are 3, 2 and 1.
+
+## What survives when positive matrices are combined?
+
+A symmetric positive definite matrix has a symmetric positive definite inverse. Its perpendicular eigenvectors stay the same and the eigenvalues become their positive reciprocals. Adding two positive definite matrices also works. For a nonzero $x$, the score $x^T(A+B)x$ is the sum of two positive numbers. This argument needs no assumption that the two matrices share eigenvectors.
+
 ## Try it yourself
 
 Would $2I$ be similar to our example?
 
 **Check your work.** No. Every direction is an eigenvector of $2I$. An invertible coordinate change can't turn two independent eigenvectors into just one.
 
-[MIT OpenCourseWare lesson](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/positive-definite-matrices-and-applications/similar-matrices-and-jordan-form/) · [Gilbert Strang, *Introduction to Linear Algebra*, 5th ed.](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html), Ch. 6, 8
+## Read and practice
+
+[MIT lesson and recitation](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/positive-definite-matrices-and-applications/similar-matrices-and-jordan-form/) · [Lecture summary](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses3-4sum/) · [Problems](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses3-4prob/) · [Solutions](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses3-4sol/)
+
+**MIT’s assigned reading** in Strang’s [fifth edition](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html) is §6.2. Printed pages 304–318 correspond to PDF pages 315–329 in the 585-page copy. See the [reading on OCW](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/positive-definite-matrices-and-applications/similar-matrices-and-jordan-form/#suggested-reading).
+
+**Sixth-edition match** from the [book contents](https://math.mit.edu/~gs/linearalgebra/ila6/indexila6.html) — §8.3 and Appendix 5.
 
 ## Practice questions
 
