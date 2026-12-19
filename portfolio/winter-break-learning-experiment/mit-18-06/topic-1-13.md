@@ -5,51 +5,105 @@ description: "1.13 Graphs, networks and incidence matrices in the MIT 18.06 Line
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 1](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-1/)
 
-Label three junctions 1, 2, 3. Direct edges from 1 to 2, 2 to 3 and 1 to 3. Give each edge a row with $-1$ at its tail and $+1$ at its head. This **incidence matrix** $A$ converts node values into differences.
+A trail starts at height 2, passes a lookout at height 5 and ends at height 9. Another trail goes straight from the start to the finish. How much height do you gain on each route?
 
-At heights $(2,5,9)$ the rises are $(3,4,7)$. Going by way of node 2 gives the same rise as going directly. Thus $(1,1,-1)$ lies in $N(A^T)$. As an edge flow it circulates with zero net inflow at every node.
+![A climb from 2 to 5 and then 9 gains seven units, just like the direct route.](/homepage/static/images/linear-algebra/1.13.svg)
 
-![The two rises 3 and 4 add to the direct rise 7](/homepage/static/images/linear-algebra/1.13.svg)
+The first climb gains $5-2=3$. The next gains $9-5=4$. Together they gain seven, just like the direct trail. This small observation lets us check measurements across an entire network.
 
-Adding a constant to every height changes no rise. On a connected graph equal values along each edge force one common value. So $n$ nodes give rank $n-1$. For unit conductances the matrix $A^TA$ sums each node’s differences from its neighbors. Fix one height per connected component to remove the ambiguity.
+## Give each trail one row
+
+Call the three places **nodes** and the trails **edges**. Choose a travel direction on each edge. To calculate a rise, subtract the starting height and add the ending height. Give the start a $-1$, the end a $+1$ and every other node a zero.
+
+The first row below describes the trip from 1 to 2. The next two describe 2 to 3 and 1 to 3. This table is an **incidence matrix**.
+
+$$Ax=\begin{bmatrix}-1&1&0\\0&-1&1\\-1&0&1\end{bmatrix}\begin{bmatrix}2\\5\\9\end{bmatrix}=\begin{bmatrix}3\\4\\7\end{bmatrix}.$$
+
+Read down the result. Each entry is a change along a trail. The input listed places, while the output lists trips.
+
+## What information did we lose?
+
+Add ten to every height. All rises stay the same because the extra tens cancel. In fact, on a connected network, the only way all rises can be zero is for every node to have the same height. Follow any path to see why.
+
+So one starting height is enough to recover the others from consistent rises. A connected graph with $n$ nodes has one free height and rank $n-1$. If the graph falls into separate pieces, each piece needs its own starting height.
+
+## How do we catch a bad reading?
+
+The first two rows add to the third. So the reported rises must satisfy $b_1+b_2-b_3=0$. A report of $(3,4,8)$ fails that test. The weights $(1,1,-1)$ belong to the left nullspace.
+
+Those same weights describe walking up the two short trails and back down the long one. Each node has as much coming in as going out. That's a **circulation**.
+
+For general edge flows $f$, $A^Tf$ computes inflow minus outflow at each node. If you plug in the rises for $f$, you get $A^TAx$. Its first entry is $(2-5)+(2-9)=-10$, the sum of the first height's differences from its neighbors.
+
+## Try it yourself
+
+Reverse the direct edge. What happens to the consistency check?
+
+**Check your work.** Its rise becomes $-7$. Now all three arrows follow a loop, so add the rises. We get $3+4-7=0$.
 
 [MIT OpenCourseWare lesson](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/ax-b-and-the-four-subspaces/graphs-networks-incidence-matrices/) · [Gilbert Strang, *Introduction to Linear Algebra*, 5th ed.](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html), Ch. 10
 
 ## Practice questions
 
-*Original problems. Read tuples as column vectors unless specified. A semicolon inside a matrix starts a new row.*
+*Work through one set at a time. Each set uses the same information for four questions. The last four are challenges.*
 
-1. For $E=(12,23,34)$, read $ij$ as an arrow from $i$ to $j$ and build $A$ on vertices 1 through 4.
+### Questions 1–4
 
-2. For $E=(12,23,34)$, find a basis of constant-on-component potentials.
+$$
+E=(12,23,34)
+$$
 
-3. For $E=(12,23,34)$, find independent circulations spanning $N(A^T)$.
+1. Read $ij$ as an arrow from $i$ to $j$ and build $A$ on vertices 1 through 4.
 
-4. For $E=(12,23,34)$, solve $A^TAx=(1,0,0,-1)$ or explain the obstruction.
+2. Find a basis of constant-on-component potentials.
 
-5. For $E=(12,23,34,41,13)$, read $ij$ as an arrow from $i$ to $j$ and build $A$ on vertices 1 through 4.
+3. Find independent circulations spanning $N(A^T)$.
 
-6. For $E=(12,23,34,41,13)$, find a basis of constant-on-component potentials.
+4. Solve $A^TAx=(1,0,0,-1)$ or explain the obstruction.
 
-7. For $E=(12,23,34,41,13)$, find independent circulations spanning $N(A^T)$.
+### Questions 5–8
 
-8. For $E=(12,23,34,41,13)$, solve $A^TAx=(1,0,0,-1)$ or explain the obstruction.
+$$
+E=(12,23,34,41,13)
+$$
 
-9. For $E=(12,21,34)$, read $ij$ as an arrow from $i$ to $j$ and build $A$ on vertices 1 through 4.
+5. Read $ij$ as an arrow from $i$ to $j$ and build $A$ on vertices 1 through 4.
 
-10. For $E=(12,21,34)$, find a basis of constant-on-component potentials.
+6. Find a basis of constant-on-component potentials.
 
-11. For $E=(12,21,34)$, find independent circulations spanning $N(A^T)$.
+7. Find independent circulations spanning $N(A^T)$.
 
-12. For $E=(12,21,34)$, solve $A^TAx=(1,0,0,-1)$ or explain the obstruction.
+8. Solve $A^TAx=(1,0,0,-1)$ or explain the obstruction.
 
-13. For $E=(12,13,14,23,24,34)$, read $ij$ as an arrow from $i$ to $j$ and build $A$ on vertices 1 through 4.
+### Questions 9–12
 
-14. For $E=(12,13,14,23,24,34)$, find a basis of constant-on-component potentials.
+$$
+E=(12,21,34)
+$$
 
-15. For $E=(12,13,14,23,24,34)$, find independent circulations spanning $N(A^T)$.
+9. Read $ij$ as an arrow from $i$ to $j$ and build $A$ on vertices 1 through 4.
 
-16. For $E=(12,13,14,23,24,34)$, solve $A^TAx=(1,0,0,-1)$ or explain the obstruction.
+10. Find a basis of constant-on-component potentials.
+
+11. Find independent circulations spanning $N(A^T)$.
+
+12. Solve $A^TAx=(1,0,0,-1)$ or explain the obstruction.
+
+### Questions 13–16
+
+$$
+E=(12,13,14,23,24,34)
+$$
+
+13. Read $ij$ as an arrow from $i$ to $j$ and build $A$ on vertices 1 through 4.
+
+14. Find a basis of constant-on-component potentials.
+
+15. Find independent circulations spanning $N(A^T)$.
+
+16. Solve $A^TAx=(1,0,0,-1)$ or explain the obstruction.
+
+### Challenges
 
 17. Prove reversing one edge leaves $A^TA$ unchanged.
 
