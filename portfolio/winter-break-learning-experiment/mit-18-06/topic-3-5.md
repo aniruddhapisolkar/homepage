@@ -43,13 +43,41 @@ Read from the right. Find the input's coordinates in the diagonal directions. St
 
 This works even for rectangular matrices. $A^TA$ is always square. The middle matrix $\Sigma$ has the same shape as $A$ and lists the singular values from largest to smallest along its diagonal. Count the positive ones to find the rank.
 
+## Read the four spaces from one rectangular example
+
+Consider $A=\begin{bmatrix}1&1&0\\0&0&2\end{bmatrix}$. The third input goes straight into the second output at twice its size. The first two inputs are added together. Their difference disappears.
+
+Start with $v_1=(0,0,1)$. Its output $(0,2)$ has length 2, so $u_1=(0,1)$. Next try $v_2=(1,1,0)/\sqrt2$. Its output is $(\sqrt2,0)$, giving $u_2=(1,0)$. Finally $v_3=(1,-1,0)/\sqrt2$ gives zero.
+
+The first two input vectors span the row space. The last spans the nullspace. Both output vectors span the column space and there's no leftover output direction, so the left nullspace is just zero.
+
+$$\Sigma=\begin{bmatrix}2&0&0\\0&\sqrt2&0\end{bmatrix}.$$
+
+A two-by-three matrix lists only two singular values, even though the third input direction vanishes. The extra zero column records the missing direction.
+
+## How do we know the output vectors are the right ones?
+
+Starting with $A^TAv_i=\sigma_i^2v_i$, multiply by $A$ and divide by $\sigma_i$ for each positive value. We get $AA^Tu_i=\sigma_i^2u_i$. Thus the two symmetric matrices share the same positive eigenvalues. Computing $u_i=Av_i/\sigma_i$ keeps signs paired correctly.
+
+We can omit the zero directions and rebuild the matrix one rank-one piece at a time.
+
+$$A=2u_1v_1^T+\sqrt2\,u_2v_2^T.$$
+
+The first term stores the 2. The second stores both ones. Dropping the second term gives a rank-one approximation with squared entry error $1^2+1^2=2$. This is the idea we'll use to compress pictures.
+
 ## Try it yourself
 
 What are the singular values of a rule that triples the horizontal coordinate and reverses the vertical one?
 
 **Check your work.** The horizontal unit arrow has output length 3 and the vertical one length 1. The reversal affects direction, so the singular values are 3 and 1.
 
-[MIT OpenCourseWare lesson](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/positive-definite-matrices-and-applications/singular-value-decomposition/) · [Gilbert Strang, *Introduction to Linear Algebra*, 5th ed.](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html), Ch. 7
+## Read and practice
+
+[MIT lesson and recitation](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/positive-definite-matrices-and-applications/singular-value-decomposition/) · [Lecture summary](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses3-5sum/) · [Problems](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses3-5prob/) · [Solutions](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses3-5sol/)
+
+**MIT’s assigned reading** in Strang’s [fifth edition](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html) is §§7.1–7.2. Printed pages 364–381 correspond to PDF pages 375–392 in the 585-page copy. See the [reading on OCW](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/positive-definite-matrices-and-applications/singular-value-decomposition/#suggested-reading).
+
+**Sixth-edition match** from the [book contents](https://math.mit.edu/~gs/linearalgebra/ila6/indexila6.html) — §§7.1–7.2.
 
 ## Practice questions
 
