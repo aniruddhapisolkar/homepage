@@ -5,57 +5,113 @@ description: "3.1 Symmetric matrices and positive definiteness in the MIT 18.06 
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 3](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-3/)
 
-Consider $A=[2,1;1,2]$. Its two unit eigenvectors $(1,1)/\sqrt2$ and $(1,-1)/\sqrt2$ are perpendicular. Along the first, $A$ triples lengths. Along the second, lengths stay fixed. In those axes the matrix just stretches.
+Imagine drawing a circle on a rubber sheet. Pull the sheet from the sides until the circle is three times as wide. Leave its height alone. You can describe what happened in a sentence because we picked directions that line up with the stretch.
 
-The **spectral theorem** says every real symmetric matrix has an orthonormal eigenbasis and real eigenvalues. Thus $A=QDQ^T$. To see why different eigenvalues separate, compute $u^TAv$ using $Av=\mu v$ and again using $A^Tu=\lambda u$. The results agree only if $\mu=\lambda$ or $u^Tv=0$.
+![In eigenvector coordinates a unit circle becomes an ellipse with radii three and one.](/homepage/static/images/linear-algebra/3.1.svg)
 
-![In eigenvector coordinates the unit circle stretches by three horizontally](/homepage/static/images/linear-algebra/3.1.svg)
+What if the stretch happened along a diagonal? The arithmetic in our usual horizontal and vertical coordinates would look more complicated. We can make it simple again by finding the directions of the stretch.
 
-Write $x=Qc$. Then $x^TAx=\sum_i\lambda_i c_i^2$. Our example gives $3c_1^2+c_2^2$, positive whenever $x$ is nonzero. This is **positive definiteness**. For symmetric matrices it means every eigenvalue is positive. Allowing zero gives positive semidefiniteness. A negative eigenvalue supplies a direction where the expression is negative.
+## Look for the easy directions
+
+Consider this matrix. The numbers on opposite sides of the main diagonal match. That's what **symmetric** means, $A^T=A$.
+
+$$A=\begin{bmatrix}2&1\\1&2\end{bmatrix}.$$
+
+Try $(1,1)$. It becomes $(3,3)$, three times as long. Try $(1,-1)$. It stays $(1,-1)$. These two diagonal directions are perpendicular because $1(1)+1(-1)=0$.
+
+Divide each by $\sqrt2$ so both have length one. Call the results $q_1$ and $q_2$. The picture uses these directions as its horizontal and vertical axes. Now the diagonal stretch looks easy.
+
+## Why symmetry matters
+
+For a real symmetric matrix we can always find a complete set of perpendicular unit eigenvectors. All their eigenvalues are real. This statement is called the **spectral theorem**.
+
+Here's one reason perpendicular directions appear. Suppose $Au=\lambda u$ and $Av=\mu v$. In $u^TAv$, applying $A$ on the right gives $\mu u^Tv$. Because $A$ is symmetric we can also write the same quantity as $(Au)^Tv=\lambda u^Tv$. If the two multipliers differ, the only way both answers can agree is for $u^Tv$ to be zero.
+
+Put the unit eigenvectors in $Q$ and their multipliers in $D$. We get $A=QDQ^T$. The transpose works as the inverse because our axes are orthonormal.
+
+## Does the matrix give a positive score in every direction?
+
+Compute $x^TAx$ by first applying $A$, then taking the dot product with the starting vector. This number is a **quadratic form**. In our new axes write $x=c_1q_1+c_2q_2$. Applying $A$ triples only the first coordinate, so the dot product becomes
+
+$$x^TAx=c_1(3c_1)+c_2(c_2)=3c_1^2+c_2^2.$$
+
+It's positive for every nonzero $x$. We call such a symmetric matrix **positive definite**. In general each squared coordinate gets weighted by its eigenvalue. All positive weights give positive definiteness. Allowing zero weights as well gives positive semidefiniteness.
+
+## Try it yourself
+
+What if the first multiplier were $-3$?
+
+**Check your work.** Choose $x=q_1$. The score would be $-3(1)^2+0=-3$. One negative direction is enough to rule out positive definiteness.
 
 [MIT OpenCourseWare lesson](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/positive-definite-matrices-and-applications/symmetric-matrices-and-positive-definiteness/) · [Gilbert Strang, *Introduction to Linear Algebra*, 5th ed.](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html), Ch. 6
 
 ## Practice questions
 
-*Original problems. Read tuples as column vectors unless specified. A semicolon inside a matrix starts a new row.*
+*Work through one set at a time. Each set uses the same information for four questions. The last four are challenges.*
 
-1. For $A=[4,2;2,1]$, construct an orthonormal eigenbasis.
+### Questions 1–4
 
-2. For $A=[4,2;2,1]$, express the quadratic form in eigenvector coordinates.
+$$
+A=\begin{bmatrix}4&2\\2&1\end{bmatrix}
+$$
 
-3. For $A=[4,2;2,1]$, find the largest and smallest values on the unit sphere and where they occur.
+1. Construct an orthonormal eigenbasis.
 
-4. For $A=[4,2;2,1]$, find all real $t$ making $A+tI$ positive definite.
+2. Express the quadratic form in eigenvector coordinates.
 
-5. For $A=[2,-1;-1,2]$, construct an orthonormal eigenbasis.
+3. Find the largest and smallest values on the unit sphere and where they occur.
 
-6. For $A=[2,-1;-1,2]$, express the quadratic form in eigenvector coordinates.
+4. Find all real $t$ making $A+tI$ positive definite.
 
-7. For $A=[2,-1;-1,2]$, find the largest and smallest values on the unit sphere and where they occur.
+### Questions 5–8
 
-8. For $A=[2,-1;-1,2]$, find all real $t$ making $A+tI$ positive definite.
+$$
+A=\begin{bmatrix}2&-1\\-1&2\end{bmatrix}
+$$
 
-9. For $A=[0,3;3,0]$, construct an orthonormal eigenbasis.
+5. Construct an orthonormal eigenbasis.
 
-10. For $A=[0,3;3,0]$, express the quadratic form in eigenvector coordinates.
+6. Express the quadratic form in eigenvector coordinates.
 
-11. For $A=[0,3;3,0]$, find the largest and smallest values on the unit sphere and where they occur.
+7. Find the largest and smallest values on the unit sphere and where they occur.
 
-12. For $A=[0,3;3,0]$, find all real $t$ making $A+tI$ positive definite.
+8. Find all real $t$ making $A+tI$ positive definite.
 
-13. For $A=[2,0,1;0,3,0;1,0,2]$, construct an orthonormal eigenbasis.
+### Questions 9–12
 
-14. For $A=[2,0,1;0,3,0;1,0,2]$, express the quadratic form in eigenvector coordinates.
+$$
+A=\begin{bmatrix}0&3\\3&0\end{bmatrix}
+$$
 
-15. For $A=[2,0,1;0,3,0;1,0,2]$, find the largest and smallest values on the unit sphere and where they occur.
+9. Construct an orthonormal eigenbasis.
 
-16. For $A=[2,0,1;0,3,0;1,0,2]$, find all real $t$ making $A+tI$ positive definite.
+10. Express the quadratic form in eigenvector coordinates.
+
+11. Find the largest and smallest values on the unit sphere and where they occur.
+
+12. Find all real $t$ making $A+tI$ positive definite.
+
+### Questions 13–16
+
+$$
+A=\begin{bmatrix}2&0&1\\0&3&0\\1&0&2\end{bmatrix}
+$$
+
+13. Construct an orthonormal eigenbasis.
+
+14. Express the quadratic form in eigenvector coordinates.
+
+15. Find the largest and smallest values on the unit sphere and where they occur.
+
+16. Find all real $t$ making $A+tI$ positive definite.
+
+### Challenges
 
 17. Prove $B^TB$ is positive definite exactly for independent columns.
 
 18. Show that the inverse of a symmetric positive definite matrix is positive definite.
 
-19. Construct a symmetric positive square root of $[5,4;4,5]$.
+19. Construct a symmetric positive square root of $\begin{bmatrix}5&4\\4&5\end{bmatrix}$.
 
 20. Can a symmetric matrix with all positive entries have a negative eigenvalue? Prove your answer.
 
