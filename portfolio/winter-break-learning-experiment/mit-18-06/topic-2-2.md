@@ -63,4 +63,4 @@ Collect the work into $P=aa^T/(a^Ta)$ for nonzero $a$. Then $Pb=p$. Projecting a
 
 Previous: [2.1 Orthogonal vectors and subspaces](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-2-1/)
 
-Next: [Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/)
+Next: [2.3 Least squares and projection matrices](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-2-3/)
