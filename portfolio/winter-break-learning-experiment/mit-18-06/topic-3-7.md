@@ -5,51 +5,113 @@ description: "3.7 Change of basis and image compression in the MIT 18.06 Linear 
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 3](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-3/)
 
-The pair $(5,1)$ uses five horizontal steps and one vertical step. Using directions $(1,1),(1,-1)$ it uses three and two. If $B$ contains those directions, $Bc=x$ converts coordinates to the original vector and $B^{-1}x$ finds the new coordinates. From basis $B$ to basis $C$ use $C^{-1}B$.
+You want to reach $(5,1)$. On a regular grid, walk five steps right and one up. Now suppose your two available steps are $(1,1)$ and $(1,-1)$. Can you reach the same place?
 
-A grayscale image is a matrix of brightness values. Look at $A=[5,4;4,5]$. In the orthonormal basis $u=(1,1)/\sqrt2$, $v=(1,-1)/\sqrt2$, the image is $9uu^T+vv^T$. Keep only the first piece and all four entries become 4.5. You retain the average brightness and lose a faint diagonal pattern.
+Take three steps of the first kind and two of the second. The horizontal moves add to five. The vertical moves give $3-2=1$. So $(5,1)$ and $(3,2)$ can describe the same point, provided we say which steps we're using.
 
-![Original four pixels of values 5 and 4 compared with the uniform rank one result](/homepage/static/images/linear-algebra/3.7.svg)
+## Which way does the conversion go?
 
-For larger images the SVD picks separate row and column directions. Keep the first $k$ terms $\sigma_i u_i v_i^T$. This takes $k(m+n+1)$ numbers instead of $mn$ when storing the factors directly. The squared error summed over pixels is the sum of discarded $\sigma_i^2$. No rank-$k$ approximation does better in this measure when $k$ is within the rank. Tiny examples illustrate the arithmetic but may cost more to store.
+Put the new steps in the columns of $B$. Multiplying by $B$ takes a list of step counts and gives the point in ordinary coordinates.
+
+$$B\begin{bmatrix}3\\2\end{bmatrix}=\begin{bmatrix}1&1\\1&-1\end{bmatrix}\begin{bmatrix}3\\2\end{bmatrix}=\begin{bmatrix}5\\1\end{bmatrix}.$$
+
+Going backward means solving for the counts, so use $B^{-1}$. If you want to switch from basis $B$ to another basis $C$, use $C^{-1}B$. First recover the point, then ask how many of each $C$ step reach it.
+
+## Why change coordinates for an image?
+
+Take a tiny grayscale picture. Each entry is a pixel brightness. Look for a pattern that's almost the same everywhere and a smaller detail that makes the pixels different.
+
+![Four pixels with alternating values 5 and 4 become four copies of 4.5.](/homepage/static/images/linear-algebra/3.7.svg)
+
+The four numbers average 4.5. Subtract that from each pixel. The two diagonal pixels are half a unit brighter, and the others are half a unit darker.
+
+$$\begin{bmatrix}5&4\\4&5\end{bmatrix}=\begin{bmatrix}4.5&4.5\\4.5&4.5\end{bmatrix}+\begin{bmatrix}0.5&-0.5\\-0.5&0.5\end{bmatrix}.$$
+
+The first table captures the overall brightness. The second captures the diagonal detail. Keeping just the first gives the picture on the right.
+
+## Where the SVD enters
+
+Use unit steps $u=(1,1)/\sqrt2$ and $v=(1,-1)/\sqrt2$. For the exercises let $B$ now mean the matrix with these **normalized** columns.
+
+Multiply $Au$ for the original picture. Each row gives $9/\sqrt2$, so $Au=9u$. Similarly $Av=v$. In this basis $B^TAB$ is diagonal with entries 9 and 1. Those two numbers tell us how much of each pattern to use.
+
+In ordinary coordinates the result is $A=9uu^T+vv^T$. The first term is the constant table and the second is the detail. Dropping the smaller term changes every pixel by $0.5$, so the total squared error is $4(0.5)^2=1$.
+
+## When does this actually save storage?
+
+A two-by-two example is too small to save space. For a 100-by-100 picture we normally store 10,000 numbers. One SVD term needs a 100-entry column, a 100-entry row and one weight. Keeping ten terms takes $10(100+100+1)=2010$ numbers.
+
+For any image, keep the largest $k$ singular values and their matching directions. This gives the smallest total squared pixel error among matrices of rank at most $k$. Add the squares of the discarded singular values to measure the loss. For nonsymmetric images the left and right directions can differ.
+
+## Try it yourself
+
+If an image has singular values 8, 3 and 1, what error remains after keeping just the first term?
+
+**Check your work.** The discarded squared values add to $3^2+1^2=10$. Keeping the second term too brings that down to 1.
 
 [MIT OpenCourseWare lesson](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/positive-definite-matrices-and-applications/change-of-basis-image-compression/) · [Gilbert Strang, *Introduction to Linear Algebra*, 5th ed.](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html), Ch. 7–8
 
 ## Practice questions
 
-*Original problems. Read tuples as column vectors unless specified. A semicolon inside a matrix starts a new row.*
+*Work through one set at a time. Each set uses the same information for four questions. The last four are challenges.*
 
-1. For $A=[5,1;1,5]$, express the image as $B^TAB$ using the orthonormal basis above.
+### Questions 1–4
 
-2. For $A=[5,1;1,5]$, find an SVD accounting for signs.
+$$
+A=\begin{bmatrix}5&1\\1&5\end{bmatrix}
+$$
 
-3. For $A=[5,1;1,5]$, give a best rank-one image and its squared pixel error.
+1. Express the image as $B^TAB$ using the orthonormal basis above.
 
-4. For $A=[5,1;1,5]$, decide whether that best image is unique and justify.
+2. Find an SVD accounting for signs.
 
-5. For $A=[3,3;3,3]$, express the image as $B^TAB$ using the orthonormal basis above.
+3. Give a best rank-one image and its squared pixel error.
 
-6. For $A=[3,3;3,3]$, find an SVD accounting for signs.
+4. Decide whether that best image is unique and justify.
 
-7. For $A=[3,3;3,3]$, give a best rank-one image and its squared pixel error.
+### Questions 5–8
 
-8. For $A=[3,3;3,3]$, decide whether that best image is unique and justify.
+$$
+A=\begin{bmatrix}3&3\\3&3\end{bmatrix}
+$$
 
-9. For $A=[2,0;0,2]$, express the image as $B^TAB$ using the orthonormal basis above.
+5. Express the image as $B^TAB$ using the orthonormal basis above.
 
-10. For $A=[2,0;0,2]$, find an SVD accounting for signs.
+6. Find an SVD accounting for signs.
 
-11. For $A=[2,0;0,2]$, give a best rank-one image and its squared pixel error.
+7. Give a best rank-one image and its squared pixel error.
 
-12. For $A=[2,0;0,2]$, decide whether that best image is unique and justify.
+8. Decide whether that best image is unique and justify.
 
-13. For $A=[1,2;2,1]$, express the image as $B^TAB$ using the orthonormal basis above.
+### Questions 9–12
 
-14. For $A=[1,2;2,1]$, find an SVD accounting for signs.
+$$
+A=\begin{bmatrix}2&0\\0&2\end{bmatrix}
+$$
 
-15. For $A=[1,2;2,1]$, give a best rank-one image and its squared pixel error.
+9. Express the image as $B^TAB$ using the orthonormal basis above.
 
-16. For $A=[1,2;2,1]$, decide whether that best image is unique and justify.
+10. Find an SVD accounting for signs.
+
+11. Give a best rank-one image and its squared pixel error.
+
+12. Decide whether that best image is unique and justify.
+
+### Questions 13–16
+
+$$
+A=\begin{bmatrix}1&2\\2&1\end{bmatrix}
+$$
+
+13. Express the image as $B^TAB$ using the orthonormal basis above.
+
+14. Find an SVD accounting for signs.
+
+15. Give a best rank-one image and its squared pixel error.
+
+16. Decide whether that best image is unique and justify.
+
+### Challenges
 
 17. Convert coordinates from $(1,2),(2,1)$ to $(1,1),(1,-1)$.
 
