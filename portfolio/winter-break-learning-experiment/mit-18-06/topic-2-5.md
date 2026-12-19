@@ -63,4 +63,4 @@ For $[2,3;4,5]$ subtract twice row one from row two. The new diagonal is $2,-1$,
 
 Previous: [2.4 Orthogonal matrices and Gram–Schmidt](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-2-4/)
 
-Next: [Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/)
+Next: [2.6 Determinant formulas and cofactors](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-2-6/)
