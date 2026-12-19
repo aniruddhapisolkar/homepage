@@ -5,51 +5,113 @@ description: "3.5 Singular value decomposition in the MIT 18.06 Linear Algebra g
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 3](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-3/)
 
-What does a rectangular matrix do to a circle? Try $A=[1,1;1,-1;0,0]$. The two columns are perpendicular and both have length $\sqrt2$. So a unit circle becomes a circle of radius $\sqrt2$ in the first two output coordinates. Unequal stretches would make an ellipse.
+Draw a circle of radius one. Pick a point $(x,y)$ on the circle, add its coordinates, and put the answer on the horizontal axis. In other words, send $(x,y)$ to $(x+y,0)$.
 
-To find the right input directions even when columns lean together, measure squared length as $\|Ax\|^2=x^TA^TAx$. Choose orthonormal eigenvectors $v_i$ of $A^TA$. Their images are perpendicular since $(Av_i)^TAv_j=v_i^T(A^TAv_j)$. Their lengths are the **singular values** $\sigma_i=\sqrt{\lambda_i}$, ordered largest first.
+Where does the circle go? The point $(1,0)$ lands at $(1,0)$. The point $(0,1)$ lands there too. A point with opposite coordinates, like $(1/\sqrt2,-1/\sqrt2)$, lands at zero.
 
-![A rank one map sends a circle to a segment. The falling diagonal collapses to zero.](/homepage/static/images/linear-algebra/3.5.svg)
+![The rule (x,y) goes to (x+y,0). Opposite points on the falling diagonal both land at zero.](/homepage/static/images/linear-algebra/3.5.svg)
 
-For each positive length set $u_i=Av_i/\sigma_i$. Complete the output basis with perpendicular unit vectors. The **SVD** $A=U\Sigma V^T$ reads input coordinates, stretches by a rectangular diagonal matrix, then places the result in the output basis. For $[1,1;0,0]$, the unit diagonal maps to $\sqrt2 e_1$ while the other diagonal vanishes. The rank is one.
+The circle flattens into a segment. How long is the segment? Which direction got stretched the most and which disappeared? These questions lead to the **singular value decomposition**, usually called the SVD.
+
+## Try the two diagonals
+
+Start with $v_1=(1,1)/\sqrt2$. We divided by $\sqrt2$ so the starting length is one. Its coordinates add to $2/\sqrt2=\sqrt2$. The output is $(\sqrt2,0)$. The opposite point gives the other end of the segment.
+
+Now try $v_2=(1,-1)/\sqrt2$. Its coordinates cancel. The output has length zero. We found two perpendicular input directions. One is stretched by $\sqrt2$ and the other is flattened. Those two lengths are the **singular values**.
+
+## Find those directions without guessing
+
+Our matrix $A$ has first row $(1,1)$ and second row $(0,0)$. To measure the squared length of an output, take its dot product with itself.
+
+$$\|Ax\|^2=(Ax)^T(Ax)=x^T(A^TA)x.$$
+
+The middle matrix is symmetric, so the previous lessons tell us to look at its perpendicular eigenvectors. Here
+
+$$A^TA=\begin{bmatrix}1&0\\1&0\end{bmatrix}\begin{bmatrix}1&1\\0&0\end{bmatrix}=\begin{bmatrix}1&1\\1&1\end{bmatrix}.$$
+
+Multiply this by the two diagonal unit vectors. The first doubles and the second vanishes. The eigenvalues 2 and 0 are **squared** output lengths. Take square roots to get $\sqrt2$ and 0.
+
+For different orthonormal eigenvectors $v_i,v_j$, the dot product of their outputs is $v_i^TA^TAv_j=\lambda_jv_i^Tv_j=0$. That's why the surviving output directions are perpendicular too.
+
+## Assemble the three steps
+
+Collect the input directions as columns of $V$. For every positive singular value $\sigma_i$, divide $Av_i$ by its length $\sigma_i$ to obtain the output unit direction $u_i$. Complete the output basis with perpendicular unit vectors if needed. Here we can use the usual horizontal and vertical axes for $U$.
+
+$$A=U\Sigma V^T=I\begin{bmatrix} \sqrt2&0\\0&0\end{bmatrix}\frac{1}{\sqrt2}\begin{bmatrix}1&1\\1&-1\end{bmatrix}.$$
+
+Read from the right. Find the input's coordinates in the diagonal directions. Stretch or flatten each coordinate. Then express the result in the output directions.
+
+This works even for rectangular matrices. $A^TA$ is always square. The middle matrix $\Sigma$ has the same shape as $A$ and lists the singular values from largest to smallest along its diagonal. Count the positive ones to find the rank.
+
+## Try it yourself
+
+What are the singular values of a rule that triples the horizontal coordinate and reverses the vertical one?
+
+**Check your work.** The horizontal unit arrow has output length 3 and the vertical one length 1. The reversal affects direction, so the singular values are 3 and 1.
 
 [MIT OpenCourseWare lesson](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/positive-definite-matrices-and-applications/singular-value-decomposition/) · [Gilbert Strang, *Introduction to Linear Algebra*, 5th ed.](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html), Ch. 7
 
 ## Practice questions
 
-*Original problems. Read tuples as column vectors unless specified. A semicolon inside a matrix starts a new row.*
+*Work through one set at a time. Each set uses the same information for four questions. The last four are challenges.*
 
-1. For $A=[3,0;0,-2]$, find $A^TA$ and its orthonormal eigenbasis.
+### Questions 1–4
 
-2. For $A=[3,0;0,-2]$, build a full SVD with decreasing singular values.
+$$
+A=\begin{bmatrix}3&0\\0&-2\end{bmatrix}
+$$
 
-3. For $A=[3,0;0,-2]$, describe the image of the input unit sphere including any interior points.
+1. Find $A^TA$ and its orthonormal eigenbasis.
 
-4. For $A=[3,0;0,-2]$, read bases for all four fundamental spaces from the factors.
+2. Build a full SVD with decreasing singular values.
 
-5. For $A=[1,1;2,2]$, find $A^TA$ and its orthonormal eigenbasis.
+3. Describe the image of the input unit sphere including any interior points.
 
-6. For $A=[1,1;2,2]$, build a full SVD with decreasing singular values.
+4. Read bases for all four fundamental spaces from the factors.
 
-7. For $A=[1,1;2,2]$, describe the image of the input unit sphere including any interior points.
+### Questions 5–8
 
-8. For $A=[1,1;2,2]$, read bases for all four fundamental spaces from the factors.
+$$
+A=\begin{bmatrix}1&1\\2&2\end{bmatrix}
+$$
 
-9. For $A=[1,0;1,1;0,1]$, find $A^TA$ and its orthonormal eigenbasis.
+5. Find $A^TA$ and its orthonormal eigenbasis.
 
-10. For $A=[1,0;1,1;0,1]$, build a full SVD with decreasing singular values.
+6. Build a full SVD with decreasing singular values.
 
-11. For $A=[1,0;1,1;0,1]$, describe the image of the input unit sphere including any interior points.
+7. Describe the image of the input unit sphere including any interior points.
 
-12. For $A=[1,0;1,1;0,1]$, read bases for all four fundamental spaces from the factors.
+8. Read bases for all four fundamental spaces from the factors.
 
-13. For $A=[1,1,0;0,1,1]$, find $A^TA$ and its orthonormal eigenbasis.
+### Questions 9–12
 
-14. For $A=[1,1,0;0,1,1]$, build a full SVD with decreasing singular values.
+$$
+A=\begin{bmatrix}1&0\\1&1\\0&1\end{bmatrix}
+$$
 
-15. For $A=[1,1,0;0,1,1]$, describe the image of the input unit sphere including any interior points.
+9. Find $A^TA$ and its orthonormal eigenbasis.
 
-16. For $A=[1,1,0;0,1,1]$, read bases for all four fundamental spaces from the factors.
+10. Build a full SVD with decreasing singular values.
+
+11. Describe the image of the input unit sphere including any interior points.
+
+12. Read bases for all four fundamental spaces from the factors.
+
+### Questions 13–16
+
+$$
+A=\begin{bmatrix}1&1&0\\0&1&1\end{bmatrix}
+$$
+
+13. Find $A^TA$ and its orthonormal eigenbasis.
+
+14. Build a full SVD with decreasing singular values.
+
+15. Describe the image of the input unit sphere including any interior points.
+
+16. Read bases for all four fundamental spaces from the factors.
+
+### Challenges
 
 17. Prove that the largest singular value is the maximum output length on unit inputs.
 
