@@ -6,6 +6,8 @@ showList: false
 
 A calculus-based guide to motion, forces, energy, momentum, rotation, and oscillations.
 
+[← Back to Winter Break Learning Experiment](/homepage/portfolio/winter-break-learning-experiment/)
+
 [Start reading](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/topic-1-1/) · 7 units / 41 topics
 
 ## Contents
