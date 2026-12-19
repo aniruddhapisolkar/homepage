@@ -59,14 +59,6 @@ In the three-variable example, what happens at $z=2$?
 
 **Check your work.** Add twice $(1,-2,1)$ to $(1,3,0)$. The result $(3,-1,2)$ gives $3-1+2=4$ and $-1+4=3$.
 
-## Read and practice
-
-[MIT lesson and recitation](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/ax-b-and-the-four-subspaces/solving-ax-b-row-reduced-form-r/) · [Lecture summary](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses1-8sum/) · [Problems](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses1-8prob/) · [Solutions](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses1-8sol/)
-
-**MIT’s assigned reading** in Strang’s [fifth edition](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html) is §§3.3–3.4. Printed pages 150–180 correspond to PDF pages 161–191 in the 585-page copy. See the [reading on OCW](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/ax-b-and-the-four-subspaces/solving-ax-b-row-reduced-form-r/#suggested-reading).
-
-**Sixth-edition match** from the [book contents](https://math.mit.edu/~gs/linearalgebra/ila6/indexila6.html) — §§3.2–3.4.
-
 ## Practice questions
 
 *Work through one set at a time. Each set uses the same information for four questions. The last four are challenges.*
