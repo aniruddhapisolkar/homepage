@@ -39,13 +39,35 @@ Take a matrix with one row $(1,2,2)$. A vector $(x,y,z)$ belongs to its nullspac
 
 With more rows, the vector has to pass every row's test. This is why the nullspace is the orthogonal complement of the row space. Apply the same reasoning to the transpose to pair the column space with the left nullspace.
 
+## Why does the transpose show up in least squares?
+
+Suppose $A$ is tall. We can't invert it, but $A^TA$ is square. Does multiplying by $A^T$ accidentally send extra inputs to zero?
+
+If $Ax=0$, multiplying by $A^T$ still gives zero. For the harder direction, suppose $A^TAx=0$. Multiply by $x^T$ on the left.
+
+$$0=x^TA^TAx=(Ax)^T(Ax)=\|Ax\|^2.$$
+
+A sum of real squares vanishes only when every entry is zero. So $Ax=0$ as well. The two matrices have the same nullspace. Since they have the same number of columns, they also have the same rank. In particular $A^TA$ is invertible exactly when the columns of $A$ are independent.
+
+## Perpendicular spaces need enough dimensions
+
+The horizontal and vertical axes in three dimensions are perpendicular. But the vertical axis alone misses a whole direction perpendicular to the horizontal axis. An orthogonal complement must contain **every** perpendicular vector.
+
+The row space has dimension $r$ and the nullspace has dimension $n-r$. Together they account for all $n$ input dimensions. Their only shared member is zero, since a shared vector would be perpendicular to itself. Thus every input splits uniquely into a row-space piece and a nullspace piece. The output side splits the same way into the column space and left nullspace.
+
 ## Try it yourself
 
 Does $(2,0,-1)$ lie in that plane?
 
 **Check your work.** Yes. Its dot product with $(1,2,2)$ is $2+0-2=0$. You don't need to draw a three-dimensional picture to check.
 
-[MIT OpenCourseWare lesson](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/least-squares-determinants-and-eigenvalues/orthogonal-vectors-and-subspaces/) · [Gilbert Strang, *Introduction to Linear Algebra*, 5th ed.](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html), Ch. 4
+## Read and practice
+
+[MIT lesson and recitation](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/least-squares-determinants-and-eigenvalues/orthogonal-vectors-and-subspaces/) · [Lecture summary](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses2-1sum/) · [Problems](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses2-1prob/) · [Solutions](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses2-1sol/)
+
+**MIT’s assigned reading** in Strang’s [fifth edition](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html) is §4.1. Printed pages 194–205 correspond to PDF pages 205–216 in the 585-page copy. See the [reading on OCW](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/least-squares-determinants-and-eigenvalues/orthogonal-vectors-and-subspaces/#suggested-reading).
+
+**Sixth-edition match** from the [book contents](https://math.mit.edu/~gs/linearalgebra/ila6/indexila6.html) — §4.1.
 
 ## Practice questions
 
