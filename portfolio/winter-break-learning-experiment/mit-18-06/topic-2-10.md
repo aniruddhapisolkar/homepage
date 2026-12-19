@@ -63,14 +63,6 @@ What changes if the rooms start at 24 and 16?
 
 **Check your work.** The average is still 20. The difference starts at 8, so the temperatures are $20+4e^{-2t}$ and $20-4e^{-2t}$.
 
-## Read and practice
-
-[MIT lesson and recitation](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/least-squares-determinants-and-eigenvalues/differential-equations-and-exp-at/) · [Lecture summary](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses2-10sum/) · [Problems](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses2-10prob/) · [Solutions](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses2-10sol/)
-
-**MIT’s assigned reading** in Strang’s [fifth edition](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html) is §6.3. Printed pages 319–337 correspond to PDF pages 330–348 in the 585-page copy. See the [reading on OCW](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/least-squares-determinants-and-eigenvalues/differential-equations-and-exp-at/#suggested-reading).
-
-**Sixth-edition match** from the [book contents](https://math.mit.edu/~gs/linearalgebra/ila6/indexila6.html) — §6.5.
-
 ## Practice questions
 
 *Work through one set at a time. Each set uses the same information for four questions. The last four are challenges.*
