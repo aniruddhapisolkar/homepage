@@ -37,13 +37,39 @@ $$x^TAx=c_1(3c_1)+c_2(c_2)=3c_1^2+c_2^2.$$
 
 It's positive for every nonzero $x$. We call such a symmetric matrix **positive definite**. In general each squared coordinate gets weighted by its eigenvalue. All positive weights give positive definiteness. Allowing zero weights as well gives positive semidefiniteness.
 
+## Why are the eigenvalues real?
+
+A real matrix can have complex eigenvectors. To measure a complex vector, conjugate its entries before turning it into a row. We write that row $x^*$. For example, the squared length of $(1,i)$ is $1+(-i)i=2$.
+
+Suppose $S$ is real symmetric and $Sx=\lambda x$. Then $x^*Sx=\lambda x^*x$. Taking the complex conjugate of that scalar gives $x^*S^*x$. Since $S^*=S$, the scalar is unchanged, hence real. Divide by the positive number $x^*x$ to see that $\lambda$ is real too.
+
+If several independent eigenvectors share an eigenvalue, their combinations stay in that eigenspace. This lets us use Gram–Schmidt inside it. For comparison, a real skew-symmetric matrix satisfies $K^T=-K$. The same conjugation changes the sign, so its eigenvalues have zero real part.
+
+## Connect the positivity tests
+
+Take $S=\begin{bmatrix}4&2\\2&3\end{bmatrix}$. Its first pivot is 4. Subtract half the first row from the second to get the next pivot 2. The leading determinants are 4 and 8. Each is the product of the pivots so far. These tests agree because each new pivot is the ratio of consecutive leading determinants, starting with 1.
+
+Completing squares gives $4(x+y/2)^2+2y^2$. This also writes $S=B^TB$ with $B=\begin{bmatrix}2&1\\0&\sqrt2\end{bmatrix}$. The columns are independent, so $Bz$ has positive squared length for every nonzero $z$. This triangular square-root factorization is called **Cholesky factorization**.
+
+More generally, when symmetric elimination gives $S=LDL^T$ with no zero pivots, the number of positive and negative pivots matches the number of positive and negative eigenvalues. The actual numbers needn't agree. A positive determinant alone is insufficient. Two negative eigenvalues have a positive product.
+
+## Rebuild a matrix from perpendicular projections
+
+If $q_i$ are the orthonormal eigenvectors, $q_iq_i^T$ projects onto a single axis. Expanding $QDQ^T$ gives $S=\sum_i\lambda_i q_iq_i^T$. For the opening example this is three times the projection onto one diagonal plus the projection onto the other. Replace the weights 3 and 1 with $\sqrt3$ and 1 and you get a symmetric matrix whose square is $S$. Cross terms vanish because different axes are perpendicular.
+
 ## Try it yourself
 
 What if the first multiplier were $-3$?
 
 **Check your work.** Choose $x=q_1$. The score would be $-3(1)^2+0=-3$. One negative direction is enough to rule out positive definiteness.
 
-[MIT OpenCourseWare lesson](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/positive-definite-matrices-and-applications/symmetric-matrices-and-positive-definiteness/) · [Gilbert Strang, *Introduction to Linear Algebra*, 5th ed.](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html), Ch. 6
+## Read and practice
+
+[MIT lesson and recitation](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/positive-definite-matrices-and-applications/symmetric-matrices-and-positive-definiteness/) · [Lecture summary](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses3-1sum/) · [Problems](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses3-1prob/) · [Solutions](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses3-1sol/)
+
+**MIT’s assigned reading** in Strang’s [fifth edition](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html) is §§6.4–6.5. Printed pages 338–363 correspond to PDF pages 349–374 in the 585-page copy. See the [reading on OCW](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/positive-definite-matrices-and-applications/symmetric-matrices-and-positive-definiteness/#suggested-reading).
+
+**Sixth-edition match** from the [book contents](https://math.mit.edu/~gs/linearalgebra/ila6/indexila6.html) — §6.3.
 
 ## Practice questions
 
