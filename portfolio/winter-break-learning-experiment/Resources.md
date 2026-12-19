@@ -3,10 +3,4 @@ title: "Resources"
 description: "Courses, books, and materials for the Winter Break Learning Experiment."
 ---
 
-Linear Algebra
-- [MIT 18.06SC](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/)
-
-Physics
-- https://atlasclass.app/physics/ for visuals
-- [Mechanics Textbook](https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_(OpenStax)/Book%3A_University_Physics_I_-_Mechanics_Sound_Oscillations_and_Waves_(OpenStax)) for practice problems
-- [Electromagnetism Textbook](https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_(OpenStax)/University_Physics_II_-_Thermodynamics_Electricity_and_Magnetism_(OpenStax)) for practice problems
+For Linear Algebra, I used [MIT 18.06SC](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/) as my primary resource. For Physics, I used [Lumisource](https://lumisource.io) to learn the concepts. I used OpenStax's University Physics textbooks for practice problems (here's [Mechanics](https://openstax.org/details/books/university-physics-volume-1) and [Electromagnetism](https://openstax.org/details/books/university-physics-volume-2)), and as needed, [AtlasClass](https://atlasclass.app/physics/) to visualize hard concepts.
