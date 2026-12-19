@@ -35,13 +35,33 @@ Those same weights describe walking up the two short trails and back down the lo
 
 For general edge flows $f$, $A^Tf$ computes inflow minus outflow at each node. If you plug in the rises for $f$, you get $A^TAx$. Its first entry is $(2-5)+(2-9)=-10$, the sum of the first height's differences from its neighbors.
 
+## Choose enough edges to connect everyone
+
+A **tree** connects all the nodes without a loop. To build one, start with one node and add a new node with one edge at a time. Connecting $n$ nodes takes $n-1$ edges. Their incidence rows are independent because a leaf appears in only one edge. Any combination giving zero must give that edge weight zero. Remove the leaf and repeat.
+
+Each extra edge closes a loop with the path already in the tree. Give that loop flow one, with negative signs where you go against an arrow. These flows are independent because each uses its own new edge. A connected graph with $m$ edges therefore has $m-n+1$ independent loops.
+
+For a connected drawing with no crossing edges, each extra edge splits a face into two. A tree starts with just the outside face. Counting the outside gives $f=1+(m-n+1)$, or Euler's formula $n-m+f=2$. Our triangle has three nodes, three edges and two faces.
+
+## From heights to an electrical network
+
+Read the node values as voltages. With our arrow convention $Ax$ measures end voltage minus start voltage. Current flows toward lower voltage, so the current along each arrow is its negative rise times its conductance. If $G$ holds the conductances on its diagonal, $i=-GAx$.
+
+Kirchhoff's current law says inflow and external supply must balance. With external supply $s$, write $A^Ti+s=0$. Substitution gives $A^TGAx=s$. The supplies must sum to zero because every internal current leaves one node and enters another. Choose one voltage as zero to remove the arbitrary common shift.
+
 ## Try it yourself
 
 Reverse the direct edge. What happens to the consistency check?
 
 **Check your work.** Its rise becomes $-7$. Now all three arrows follow a loop, so add the rises. We get $3+4-7=0$.
 
-[MIT OpenCourseWare lesson](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/ax-b-and-the-four-subspaces/graphs-networks-incidence-matrices/) · [Gilbert Strang, *Introduction to Linear Algebra*, 5th ed.](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html), Ch. 10
+## Read and practice
+
+[MIT lesson and recitation](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/ax-b-and-the-four-subspaces/graphs-networks-incidence-matrices/) · [Lecture summary](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses1-12sum/) · [Problems](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses1-12prob/) · [Solutions](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses1-12sol/)
+
+**MIT’s assigned reading** in Strang’s [fifth edition](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html) is §10.1. Printed pages 452–461 correspond to PDF pages 463–472 in the 585-page copy. See the [reading on OCW](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/ax-b-and-the-four-subspaces/graphs-networks-incidence-matrices/#suggested-reading).
+
+**Sixth-edition match** from the [book contents](https://math.mit.edu/~gs/linearalgebra/ila6/indexila6.html) — §3.5 for the four spaces. Use MIT’s network lesson for the graph applications.
 
 ## Practice questions
 
