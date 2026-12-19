@@ -5,51 +5,111 @@ description: "2.4 Orthogonal matrices and Gram–Schmidt in the MIT 18.06 Linear
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 2](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-2/)
 
-A slanted pair of axes makes coordinates hard to read. Start with $a=(1,1,0)$ and $b=(1,0,1)$. Keep the direction of $a$ and make its length one by dividing by $\sqrt2$. Call the result $q_1$.
+Imagine measuring a room with two rulers fixed at an awkward angle. A step along the second ruler also moves you partway along the first. How do you separate the two movements?
 
-Subtract the part of $b$ along $q_1$. The remainder $b-q_1(q_1^Tb)=(1,-1,2)/2$ is perpendicular to $a$. Divide by its length to get $q_2=(1,-1,2)/\sqrt6$. We kept the same plane because we can add the removed piece back.
+Keep the first direction. Break the second arrow into the part that follows the first and the part that's perpendicular. Keep just the perpendicular part.
 
-![Subtracting the horizontal projection leaves the vertical component](/homepage/static/images/linear-algebra/2.4.svg)
+![A vector splits into its shadow along the first axis and the perpendicular remainder.](/homepage/static/images/linear-algebra/2.4.svg)
 
-Repeat with each column, subtracting its projections on all earlier unit directions. A zero remainder signals dependence. For independent columns this **Gram–Schmidt** process gives $A=QR$. Column $j$ uses only the first $j$ directions, so $R=Q^TA$ is upper triangular. Since $Q^TQ=I$, coordinates are dot products and the projector is $QQ^T$. For square $Q$, its transpose is its inverse.
+This is the idea behind **Gram–Schmidt**. We want perpendicular directions that still reach all the points the original arrows could reach.
+
+## Make the first step one unit long
+
+Try $a=(1,1,0)$ and $b=(1,0,1)$. The picture shows the plane of these two vectors with the first direction drawn horizontally. The length of $a$ is $\sqrt2$. Divide by that length to get the unit vector $q_1=(1,1,0)/\sqrt2$.
+
+A unit vector simplifies projection. The denominator $q_1^Tq_1$ equals 1. So the amount of $b$ along the first direction is just $q_1^Tb=1/\sqrt2$.
+
+## Subtract the shared part
+
+Multiply that amount by $q_1$. The piece to remove is $(1/2,1/2,0)$. Subtract it from $b$.
+
+$$r=\begin{bmatrix}1\\0\\1\end{bmatrix}-\begin{bmatrix}1/2\\1/2\\0\end{bmatrix}=\begin{bmatrix}1/2\\-1/2\\1\end{bmatrix}.$$
+
+Check with the original first vector. The dot product gives $1/2-1/2+0=0$. Good. The length of $r$ is $\sqrt6/2$, so the next unit vector is $q_2=(1,-1,2)/\sqrt6$.
+
+These directions are **orthonormal**. Each has length one and their dot product is zero. We can reconstruct $b$ by adding the part we took away to the remainder, so we still span the same plane.
+
+## Where QR comes from
+
+Put $a,b$ into $A$ and $q_1,q_2$ into $Q$. The amounts needed to rebuild each original column form $R$.
+
+$$A=QR,\qquad R=\begin{bmatrix}\sqrt2&1/\sqrt2\\0&\sqrt6/2\end{bmatrix}.$$
+
+Read the second column of $R$. It says $b$ uses $1/\sqrt2$ units of $q_1$ and $\sqrt6/2$ units of $q_2$. The zero below the diagonal says the first arrow didn't need the second.
+
+With a third arrow, subtract its projection on each earlier unit direction before dividing by the remaining length. A zero remainder means the arrow was already in the span. Skip it.
+
+Because $Q^TQ=I$, multiplying by $Q^T$ reads off the amounts along each direction. A square $Q$ with this property is called an orthogonal matrix.
+
+## Try it yourself
+
+Start with $(2,0)$ and $(3,4)$. What's left of the second arrow after removing its projection?
+
+**Check your work.** The first unit direction is $(1,0)$. Remove $(3,0)$, leaving $(0,4)$. Dividing by four gives $(0,1)$.
 
 [MIT OpenCourseWare lesson](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/least-squares-determinants-and-eigenvalues/orthogonal-matrices-and-gram-schmidt/) · [Gilbert Strang, *Introduction to Linear Algebra*, 5th ed.](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html), Ch. 4
 
 ## Practice questions
 
-*Original problems. Read tuples as column vectors unless specified. A semicolon inside a matrix starts a new row.*
+*Work through one set at a time. Each set uses the same information for four questions. The last four are challenges.*
 
-1. For $A=[1,1;1,0]$, orthogonalize the columns and discard zero remainders.
+### Questions 1–4
 
-2. For $A=[1,1;1,0]$, compute the reduced $Q,R$ and verify $QR=A$.
+$$
+A=\begin{bmatrix}1&1\\1&0\end{bmatrix}
+$$
 
-3. For $A=[1,1;1,0]$, project the first unit vector using $Q$.
+1. Orthogonalize the columns and discard zero remainders.
 
-4. For $A=[1,1;1,0]$, solve the least squares problem with first unit right side using $R$.
+2. Compute the reduced $Q,R$ and verify $QR=A$.
 
-5. For $A=[1,1;1,2;1,3]$, orthogonalize the columns and discard zero remainders.
+3. Project the first unit vector using $Q$.
 
-6. For $A=[1,1;1,2;1,3]$, compute the reduced $Q,R$ and verify $QR=A$.
+4. Solve the least squares problem with first unit right side using $R$.
 
-7. For $A=[1,1;1,2;1,3]$, project the first unit vector using $Q$.
+### Questions 5–8
 
-8. For $A=[1,1;1,2;1,3]$, solve the least squares problem with first unit right side using $R$.
+$$
+A=\begin{bmatrix}1&1\\1&2\\1&3\end{bmatrix}
+$$
 
-9. For $A=[1,1,0;0,1,1;1,0,1]$, orthogonalize the columns and discard zero remainders.
+5. Orthogonalize the columns and discard zero remainders.
 
-10. For $A=[1,1,0;0,1,1;1,0,1]$, compute the reduced $Q,R$ and verify $QR=A$.
+6. Compute the reduced $Q,R$ and verify $QR=A$.
 
-11. For $A=[1,1,0;0,1,1;1,0,1]$, project the first unit vector using $Q$.
+7. Project the first unit vector using $Q$.
 
-12. For $A=[1,1,0;0,1,1;1,0,1]$, solve the least squares problem with first unit right side using $R$.
+8. Solve the least squares problem with first unit right side using $R$.
 
-13. For $A=[1,2;2,4;2,4]$, orthogonalize the columns and discard zero remainders.
+### Questions 9–12
 
-14. For $A=[1,2;2,4;2,4]$, compute the reduced $Q,R$ and verify $QR=A$.
+$$
+A=\begin{bmatrix}1&1&0\\0&1&1\\1&0&1\end{bmatrix}
+$$
 
-15. For $A=[1,2;2,4;2,4]$, project the first unit vector using $Q$.
+9. Orthogonalize the columns and discard zero remainders.
 
-16. For $A=[1,2;2,4;2,4]$, solve the least squares problem with first unit right side using $R$.
+10. Compute the reduced $Q,R$ and verify $QR=A$.
+
+11. Project the first unit vector using $Q$.
+
+12. Solve the least squares problem with first unit right side using $R$.
+
+### Questions 13–16
+
+$$
+A=\begin{bmatrix}1&2\\2&4\\2&4\end{bmatrix}
+$$
+
+13. Orthogonalize the columns and discard zero remainders.
+
+14. Compute the reduced $Q,R$ and verify $QR=A$.
+
+15. Project the first unit vector using $Q$.
+
+16. Solve the least squares problem with first unit right side using $R$.
+
+### Challenges
 
 17. Prove that orthonormal columns preserve lengths.
 
