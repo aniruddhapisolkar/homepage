@@ -33,13 +33,37 @@ The checking weights $(-2,1)$ cancel the two rows of $A$. All weights that do th
 
 For $m$ rows, $n$ columns and $r$ pivots, both the row and column spaces have dimension $r$. The input nullspace gets the remaining $n-r$ dimensions. The left nullspace gets $m-r$. In our example those last two counts are $3-1=2$ and $2-1=1$.
 
+## Find the four bases with one reduction
+
+Use a matrix with rows $(1,2,0),(0,1,1),(1,3,1)$. The last row is the sum of the first two. Put an identity matrix beside it to remember which subtractions you make.
+
+Subtract the first two rows from the last. Then subtract twice row two from row one. The result is
+
+$$\left[\begin{array}{ccc|ccc}1&0&-2&1&-2&0\\0&1&1&0&1&0\\0&0&0&-1&-1&1\end{array}\right].$$
+
+**Row space.** The nonzero reduced rows $(1,0,-2)$ and $(0,1,1)$ span it because each row operation can be undone.
+
+**Nullspace.** Set the third coordinate to one. The first two equations give $(2,-1,1)$ as a basis vector.
+
+**Column space.** Return to the original pivot columns, $(1,0,1)$ and $(2,1,3)$. Using the reduced columns here would incorrectly force the third output to zero.
+
+**Left nullspace.** Read the last row on the right. The weights $(-1,-1,1)$ tell us which original rows combined to give the zero row on the left. Apply those same weights to a target to test whether $-b_1-b_2+b_3=0$.
+
+This also explains why row rank equals column rank. Each pivot gives both a nonzero reduced row and an independent original column. Both counts are two here.
+
 ## Try it yourself
 
 A matrix has four rows, six columns and three pivots. How long is a left null vector and how many are in a basis?
 
 **Check your work.** Each vector needs four weights, one per row. The basis has $4-3=1$ vector. Length of a list and dimension of a space are different counts.
 
-[MIT OpenCourseWare lesson](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/ax-b-and-the-four-subspaces/the-four-fundamental-subspaces/) · [Gilbert Strang, *Introduction to Linear Algebra*, 5th ed.](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html), Ch. 3
+## Read and practice
+
+[MIT lesson and recitation](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/ax-b-and-the-four-subspaces/the-four-fundamental-subspaces/) · [Lecture summary](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses1-10sum/) · [Problems](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses1-10prob/) · [Solutions](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses1-10sol/)
+
+**MIT’s assigned reading** in Strang’s [fifth edition](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html) is §3.5. Printed pages 181–193 correspond to PDF pages 192–204 in the 585-page copy. See the [reading on OCW](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/ax-b-and-the-four-subspaces/the-four-fundamental-subspaces/#suggested-reading).
+
+**Sixth-edition match** from the [book contents](https://math.mit.edu/~gs/linearalgebra/ila6/indexila6.html) — [§3.5 PDF](https://math.mit.edu/~gs/linearalgebra/ila6/ila6_3_5.pdf).
 
 ## Practice questions
 
