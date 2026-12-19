@@ -43,13 +43,47 @@ $$A^+=V\Sigma^+U^T.$$
 
 The answer $A^+b$ lives in the input space. Multiply once more by $A$ to get the fitted readings $AA^+b$. The other product $A^+A$ removes any invisible part of an input by projecting it onto the row space.
 
+## When can we undo a matrix on one side?
+
+If $LA=I$, then $Ax=0$ forces $x=LAx=0$. The columns must be independent. If $AR=I$, every output $b$ can be reached by choosing $x=Rb$. The rows must be independent. Both are possible at once only for a square invertible matrix.
+
+One-sided inverses can be plentiful. For the sensor column $(1,2)$, the row $(1,0)$ recovers perfect inputs, as does $(0,1/2)$. On noisy readings $(1,3)$ they disagree. The pseudoinverse uses both readings and minimizes the squared residual.
+
+## Why the shortest answer is unique
+
+Split any input into a row-space part and a nullspace part. Dropping the nullspace part leaves the output unchanged and can only shorten the input. Could two different row-space inputs give the same output? Their difference would belong to both the row space and the nullspace. Those spaces are perpendicular, so the difference must be zero.
+
+This is the piece of $A$ we can always undo. It sends the row space one-to-one onto the column space. The pseudoinverse first projects data into that column space and then reverses this pairing.
+
+## Try a matrix that fails both inverse tests
+
+Let $A=\begin{bmatrix}1&2\\2&4\end{bmatrix}=uu^T$ with $u=(1,2)$. Its only positive singular value is $u^Tu=5$. The unit direction on both sides is $u/\sqrt5$. Reciprocate the stretch to get $A^+=uu^T/25$.
+
+For $b=(1,1)$ the result is $(3,6)/25$. Multiplying back gives $(3,6)/5$. The remaining error $(2,-1)/5$ is perpendicular to $u$, so the fit is best. Every other best input adds some multiple of $(-2,1)$, increasing the length. Here $AA^+=A^+A=uu^T/5$. In general these two orthogonal projections can even have different sizes.
+
+## Why MIT also assigns a section about choosing a basis
+
+The same transformation can look simple or complicated depending on the coordinates. In singular-vector coordinates the pseudoinverse divides by each positive stretch. In a Jordan basis a repeated eigenvalue can come with a short chain. In a Fourier basis a circular shift becomes diagonal.
+
+For example, shift $(1,i,-1,-i)$ one place to the right, wrapping around. The result $(-i,1,i,-1)$ is $-i$ times the original vector. Any weighted sum of circular shifts, called a **circulant** operator, has the same Fourier directions as eigenvectors. In those coordinates you just multiply by the corresponding weights evaluated at the shift eigenvalues.
+
+For functions, changing basis can simplify a fit. On $[-1,1]$, start with $1,t,t^2$. The last function overlaps the constant because its average is $1/3$. Subtract that average. Now $1,t,t^2-1/3$ are mutually orthogonal under ordinary integration. Rescale the third by $3/2$ to get the second Legendre polynomial. With the weight $1/\sqrt{1-t^2}$ instead, the Chebyshev polynomials $T_k(\cos\theta)=\cos(k\theta)$ are orthogonal. Substituting $t=\cos\theta$ turns their weighted dot products into ordinary cosine integrals from zero to $\pi$.
+
 ## Try it yourself
 
 A machine sends $(x,y)$ to $(2x,0)$. What does its pseudoinverse return for $(6,5)$?
 
 **Check your work.** Match the 6 by taking $x=3$. No input can reproduce the 5. The second input changes nothing, so choose $y=0$ for the shortest answer, $(3,0)$.
 
-[MIT OpenCourseWare lesson](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/positive-definite-matrices-and-applications/left-and-right-inverses-pseudoinverse/) · [Gilbert Strang, *Introduction to Linear Algebra*, 5th ed.](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html), Ch. 4, 7
+For more on the calculation itself, revisit fifth-edition §7.2, printed pages 371–381 (PDF pages 382–392), and the MIT lecture summary below.
+
+## Read and practice
+
+[MIT lesson and recitation](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/positive-definite-matrices-and-applications/left-and-right-inverses-pseudoinverse/) · [Lecture summary](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses3-8sum/) · [Problems](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses3-8prob/) · [Solutions](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses3-8sol/)
+
+**MIT’s assigned reading** in Strang’s [fifth edition](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html) is §8.3. Printed pages 421–430 correspond to PDF pages 432–441 in the 585-page copy. See the [reading on OCW](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/positive-definite-matrices-and-applications/left-and-right-inverses-pseudoinverse/#suggested-reading).
+
+**Sixth-edition match** from the [book contents](https://math.mit.edu/~gs/linearalgebra/ila6/indexila6.html) — §4.5 and §7.1. MIT’s summary treats the pseudoinverse directly.
 
 ## Practice questions
 
