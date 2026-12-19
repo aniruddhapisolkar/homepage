@@ -5,51 +5,109 @@ description: "2.1 Orthogonal vectors and subspaces in the MIT 18.06 Linear Algeb
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 2](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-2/)
 
-Walk three blocks east and four north. Your distance from the start is five. Squared length comes from the **dot product** $x^Tx=\sum_i x_i^2$. Its square root is written $\|x\|$. Now turn a quarter turn. The new direction $(-4,3)$ has dot product $-12+12=0$ with the old one.
+Walk three blocks east and four north. Now imagine turning your whole route a quarter turn to the left. East becomes north, and north becomes west. Your new trip goes four west and three north.
 
-Expand $\|x-y\|^2$. The result $\|x\|^2+\|y\|^2-2x^Ty$ explains the zero. Exactly when the cross term disappears we get the Pythagorean relation. We call such vectors **orthogonal**, including zero by convention.
+![The arrows point three right and four up, and four left and three up. They meet at a right angle.](/homepage/static/images/linear-algebra/2.1.svg)
 
-![Perpendicular steps (3,4) and (-4,3) from the same origin](/homepage/static/images/linear-algebra/2.1.svg)
+The arrows have the same length, five blocks. They meet at a right angle. How could you check that angle using only the numbers $(3,4)$ and $(-4,3)$?
 
-Two subspaces are orthogonal when every cross pair has zero dot product. Testing basis vectors suffices by linearity. Each row of $A$ has zero dot product with every solution of $Ax=0$. Since their dimensions add to $n$, the row space and nullspace are full orthogonal complements. Apply this to $A^T$ for the output side.
+## Multiply matching entries and add
+
+The **dot product** pairs the first numbers, then the second numbers, and adds the products. Here we get
+
+$$(3)(-4)+(4)(3)=-12+12=0.$$
+
+We write this operation $x^Ty$. Turning the column $x$ into a row makes ordinary matrix multiplication do the arithmetic. Vectors whose dot product is zero are called **orthogonal**.
+
+Pair a vector with itself and something familiar happens. We get $3^2+4^2=25$, the square of the length. The symbol $\|x\|$ means length, so $\|x\|=\sqrt{x^Tx}$.
+
+## Why does zero mean a right angle?
+
+Draw arrows $x$ and $y$ from the same starting point. The third side joining their tips has length $\|x-y\|$. Expand its square just as you would expand $(a-b)^2$.
+
+$$\|x-y\|^2=x^Tx-2x^Ty+y^Ty.$$
+
+When the dot product vanishes, the squared lengths of the two arrows add to the squared length of the third side. That's the Pythagorean theorem. It works in reverse too. For two nonzero arrows, this equality tells us the angle is a right angle.
+
+The zero vector has no direction, but it still has dot product zero with every vector.
+
+## A whole space of perpendicular directions
+
+In three dimensions, think of a vertical pole and a level floor. Every horizontal direction is perpendicular to the pole. All the vectors perpendicular to a given space form its **orthogonal complement**.
+
+Take a matrix with one row $(1,2,2)$. A vector $(x,y,z)$ belongs to its nullspace exactly when $x+2y+2z=0$. That's the dot product with the row. So the nullspace is the plane perpendicular to the row.
+
+With more rows, the vector has to pass every row's test. This is why the nullspace is the orthogonal complement of the row space. Apply the same reasoning to the transpose to pair the column space with the left nullspace.
+
+## Try it yourself
+
+Does $(2,0,-1)$ lie in that plane?
+
+**Check your work.** Yes. Its dot product with $(1,2,2)$ is $2+0-2=0$. You don't need to draw a three-dimensional picture to check.
 
 [MIT OpenCourseWare lesson](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/least-squares-determinants-and-eigenvalues/orthogonal-vectors-and-subspaces/) · [Gilbert Strang, *Introduction to Linear Algebra*, 5th ed.](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html), Ch. 4
 
 ## Practice questions
 
-*Original problems. Read tuples as column vectors unless specified. A semicolon inside a matrix starts a new row.*
+*Work through one set at a time. Each set uses the same information for four questions. The last four are challenges.*
 
-1. For $A=[1,2,2]$, find the orthogonal complement of the rows.
+### Questions 1–4
 
-2. For $A=[1,2,2]$, find the orthogonal complement of the columns.
+$$
+A=\begin{bmatrix}1&2&2\end{bmatrix}
+$$
 
-3. For $A=[1,2,2]$, compute $A^TA$ and compare its nullspace with $N(A)$.
+1. Find the orthogonal complement of the rows.
 
-4. For $A=[1,2,2]$, split the all-ones input into a row-space part and a perpendicular part.
+2. Find the orthogonal complement of the columns.
 
-5. For $A=[1,1,0;0,1,1]$, find the orthogonal complement of the rows.
+3. Compute $A^TA$ and compare its nullspace with $N(A)$.
 
-6. For $A=[1,1,0;0,1,1]$, find the orthogonal complement of the columns.
+4. Split the all-ones input into a row-space part and a perpendicular part.
 
-7. For $A=[1,1,0;0,1,1]$, compute $A^TA$ and compare its nullspace with $N(A)$.
+### Questions 5–8
 
-8. For $A=[1,1,0;0,1,1]$, split the all-ones input into a row-space part and a perpendicular part.
+$$
+A=\begin{bmatrix}1&1&0\\0&1&1\end{bmatrix}
+$$
 
-9. For $A=[1,2;2,4;3,6]$, find the orthogonal complement of the rows.
+5. Find the orthogonal complement of the rows.
 
-10. For $A=[1,2;2,4;3,6]$, find the orthogonal complement of the columns.
+6. Find the orthogonal complement of the columns.
 
-11. For $A=[1,2;2,4;3,6]$, compute $A^TA$ and compare its nullspace with $N(A)$.
+7. Compute $A^TA$ and compare its nullspace with $N(A)$.
 
-12. For $A=[1,2;2,4;3,6]$, split the all-ones input into a row-space part and a perpendicular part.
+8. Split the all-ones input into a row-space part and a perpendicular part.
 
-13. For $A=[1,0,1,0;0,1,0,1]$, find the orthogonal complement of the rows.
+### Questions 9–12
 
-14. For $A=[1,0,1,0;0,1,0,1]$, find the orthogonal complement of the columns.
+$$
+A=\begin{bmatrix}1&2\\2&4\\3&6\end{bmatrix}
+$$
 
-15. For $A=[1,0,1,0;0,1,0,1]$, compute $A^TA$ and compare its nullspace with $N(A)$.
+9. Find the orthogonal complement of the rows.
 
-16. For $A=[1,0,1,0;0,1,0,1]$, split the all-ones input into a row-space part and a perpendicular part.
+10. Find the orthogonal complement of the columns.
+
+11. Compute $A^TA$ and compare its nullspace with $N(A)$.
+
+12. Split the all-ones input into a row-space part and a perpendicular part.
+
+### Questions 13–16
+
+$$
+A=\begin{bmatrix}1&0&1&0\\0&1&0&1\end{bmatrix}
+$$
+
+13. Find the orthogonal complement of the rows.
+
+14. Find the orthogonal complement of the columns.
+
+15. Compute $A^TA$ and compare its nullspace with $N(A)$.
+
+16. Split the all-ones input into a row-space part and a perpendicular part.
+
+### Challenges
 
 17. Prove $N(A^TA)=N(A)$ using squared length.
 
