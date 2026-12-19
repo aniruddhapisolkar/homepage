@@ -61,4 +61,4 @@ Undo the shear first, then halve. The inverse sends $(s,t)$ to $((s-t)/2,t)$. Th
 
 Previous: [1.3 Elimination with matrices](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-1-3/)
 
-Next: [Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/)
+Next: [1.5 Saving elimination in LU](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-1-5/)
