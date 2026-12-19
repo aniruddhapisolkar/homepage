@@ -61,4 +61,4 @@ What collections of readings can we freely mix? Triples with $a+b+c=0$ stay in t
 
 Previous: [1.5 Saving elimination in LU](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-1-5/)
 
-Next: [Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/)
+Next: [1.7 Column space and nullspace](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-1-7/)
