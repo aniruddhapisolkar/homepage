@@ -5,51 +5,111 @@ description: "2.10 Differential equations and the matrix exponential in the MIT 
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 2](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-2/)
 
-Two rooms exchange heat. In suitable units their temperatures satisfy $x'=y-x$ and $y'=x-y$. Add the equations and the total stays fixed. Subtract them and the difference obeys $d'=-2d$. Starting at $(30,10)$ gives $d=20e^{-2t}$, so the temperatures are $20\pm10e^{-2t}$.
+Two rooms share a wall. One starts at 30 degrees and the other at 10. Heat flows from the warmer room to the cooler one. Suppose the rooms lose no heat to the outside and have equal heat capacities. Where do the temperatures end up?
 
-The constant and fading parts point along $(1,1)$ and $(1,-1)$. For $u'=Au$, each eigenvector $v$ supplies a solution $e^{\lambda t}v$. Differentiate to check. Express the initial state in an eigenbasis and use the same weights on these solutions.
+You might guess 20 degrees in each. Let's find out what happens along the way.
 
-![The two temperatures approach their common average of 20](/homepage/static/images/linear-algebra/2.10.svg)
+![Both temperatures approach 20 degrees. Their sum stays at 40.](/homepage/static/images/linear-algebra/2.10.svg)
 
-The **matrix exponential** $e^{At}=I+tA+t^2A^2/2!+\cdots$ works even without an eigenbasis. For $A=SDS^{-1}$ it becomes $Se^{Dt}S^{-1}$ with scalar exponentials on the diagonal. Negative real parts make eigenmodes decay. A repeated zero root with too few vectors can allow linear growth.
+## Read the equations as rates
+
+Write the two temperatures as $x(t)$ and $y(t)$. A prime means the rate of change at that instant. In suitable time units our model is
+
+$$x'=y-x,\qquad y'=x-y.$$
+
+At the start the first room cools at 20 degrees per time unit. The other warms at exactly the same rate. Those rates get smaller as the temperatures get closer.
+
+Add the equations. We get $x'+y'=0$. The total never changes, so $x+y=40$.
+
+Subtract the second equation from the first. This gives $x'-y'=-2(x-y)$. Call the difference $d$. Now we have one simple equation, $d'=-2d$.
+
+## Solve for the difference first
+
+Which function gives itself times $-2$ when differentiated? The chain rule tells us $e^{-2t}$ does. At time zero that function equals 1. Our starting difference is 20, so we need $d(t)=20e^{-2t}$.
+
+We know the sum and the difference. Add them to get twice the first temperature. Subtract to get twice the second.
+
+$$x(t)=20+10e^{-2t},\qquad y(t)=20-10e^{-2t}.$$
+
+At zero we recover 30 and 10. As time passes the exponential approaches zero and both rooms approach 20.
+
+## Connect this to eigenvectors
+
+The temperature pair is $20(1,1)+10e^{-2t}(1,-1)$. The shared part stays constant. The temperature imbalance fades. These two directions are eigenvectors of the rate matrix $A=\begin{bmatrix}-1&1\\1&-1\end{bmatrix}$ with eigenvalues 0 and $-2$.
+
+For $u'=Au$, an eigenvector $v$ with eigenvalue $\lambda$ gives the solution $e^{\lambda t}v$. Differentiating multiplies it by $\lambda$, exactly what $A$ does. Split the initial state into eigenvectors and let each piece evolve that way.
+
+The matrix doing this for every starting state is $e^{At}$. Its series starts $I+tA+t^2A^2/2!+\cdots$. When $A=SDS^{-1}$, use $Se^{Dt}S^{-1}$ and exponentiate each diagonal entry of $Dt$. The series still works if an eigenbasis doesn't exist.
+
+## Try it yourself
+
+What changes if the rooms start at 24 and 16?
+
+**Check your work.** The average is still 20. The difference starts at 8, so the temperatures are $20+4e^{-2t}$ and $20-4e^{-2t}$.
 
 [MIT OpenCourseWare lesson](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/least-squares-determinants-and-eigenvalues/differential-equations-and-exp-at/) · [Gilbert Strang, *Introduction to Linear Algebra*, 5th ed.](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html), Ch. 6
 
 ## Practice questions
 
-*Original problems. Read tuples as column vectors unless specified. A semicolon inside a matrix starts a new row.*
+*Work through one set at a time. Each set uses the same information for four questions. The last four are challenges.*
 
-1. For $A=[-2,1;1,-2]$, find the eigenvalues and predict possible growth.
+### Questions 1–4
 
-2. For $A=[-2,1;1,-2]$, compute $e^{At}$ and check its value at zero.
+$$
+A=\begin{bmatrix}-2&1\\1&-2\end{bmatrix}
+$$
 
-3. For $A=[-2,1;1,-2]$, solve $u'=Au$ from $(1,2)$ and verify by differentiation.
+1. Find the eigenvalues and predict possible growth.
 
-4. For $A=[-2,1;1,-2]$, describe all initial states giving bounded solutions for $t\ge0$.
+2. Compute $e^{At}$ and check its value at zero.
 
-5. For $A=[0,-2;2,0]$, find the eigenvalues and predict possible growth.
+3. Solve $u'=Au$ from $(1,2)$ and verify by differentiation.
 
-6. For $A=[0,-2;2,0]$, compute $e^{At}$ and check its value at zero.
+4. Describe all initial states giving bounded solutions for $t\ge0$.
 
-7. For $A=[0,-2;2,0]$, solve $u'=Au$ from $(1,2)$ and verify by differentiation.
+### Questions 5–8
 
-8. For $A=[0,-2;2,0]$, describe all initial states giving bounded solutions for $t\ge0$.
+$$
+A=\begin{bmatrix}0&-2\\2&0\end{bmatrix}
+$$
 
-9. For $A=[0,1;0,0]$, find the eigenvalues and predict possible growth.
+5. Find the eigenvalues and predict possible growth.
 
-10. For $A=[0,1;0,0]$, compute $e^{At}$ and check its value at zero.
+6. Compute $e^{At}$ and check its value at zero.
 
-11. For $A=[0,1;0,0]$, solve $u'=Au$ from $(1,2)$ and verify by differentiation.
+7. Solve $u'=Au$ from $(1,2)$ and verify by differentiation.
 
-12. For $A=[0,1;0,0]$, describe all initial states giving bounded solutions for $t\ge0$.
+8. Describe all initial states giving bounded solutions for $t\ge0$.
 
-13. For $A=[1,2;0,-1]$, find the eigenvalues and predict possible growth.
+### Questions 9–12
 
-14. For $A=[1,2;0,-1]$, compute $e^{At}$ and check its value at zero.
+$$
+A=\begin{bmatrix}0&1\\0&0\end{bmatrix}
+$$
 
-15. For $A=[1,2;0,-1]$, solve $u'=Au$ from $(1,2)$ and verify by differentiation.
+9. Find the eigenvalues and predict possible growth.
 
-16. For $A=[1,2;0,-1]$, describe all initial states giving bounded solutions for $t\ge0$.
+10. Compute $e^{At}$ and check its value at zero.
+
+11. Solve $u'=Au$ from $(1,2)$ and verify by differentiation.
+
+12. Describe all initial states giving bounded solutions for $t\ge0$.
+
+### Questions 13–16
+
+$$
+A=\begin{bmatrix}1&2\\0&-1\end{bmatrix}
+$$
+
+13. Find the eigenvalues and predict possible growth.
+
+14. Compute $e^{At}$ and check its value at zero.
+
+15. Solve $u'=Au$ from $(1,2)$ and verify by differentiation.
+
+16. Describe all initial states giving bounded solutions for $t\ge0$.
+
+### Challenges
 
 17. Derive the exponential for $A^2=-I$ by grouping even and odd powers.
 
