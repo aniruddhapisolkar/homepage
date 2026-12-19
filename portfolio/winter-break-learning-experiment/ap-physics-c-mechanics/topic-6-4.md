@@ -35,7 +35,7 @@ It is exact for isolated systems and approximate when external torques are negli
 
 A system can have zero total angular momentum while its parts rotate oppositely.
 
-Clay of mass $m$ moving tangentially at speed $v$ sticks to a disk’s rim. During impact the axle force has no lever arm about the axle. With negligible other external angular impulse, $mvR=(I_{\rm disk}+mR^2)\omega_f$. The clay contributes to the final inertia.
+Clay of mass $m$ moving tangentially at speed $v$ sticks to a disk’s rim. During impact the axle force has no lever arm about the axle. With negligible other external angular impulse, $mvR=(I_\mathrm{disk}+mR^2)\omega_f$. The clay contributes to the final inertia.
 
 ---
 

@@ -49,7 +49,7 @@ Inductor current cannot jump: a discontinuity would make $dI/dt$ and the emf inf
 
 The first-order linear equation gives the exponential; initial current, final current, and $\tau$ fix the response.
 
-After switching, find the resistance seen by the inductor with ideal voltage sources replaced by wires. For a single inductor, $I(t)=I_f+(I_0-I_f)e^{-R_{\rm eq}t/L}$. The initial slope is $(I_f-I_0)/\tau$, so the tangent at zero meets the final horizontal level at $t=\tau$. A different discharge path can change this time.
+After switching, find the resistance seen by the inductor with ideal voltage sources replaced by wires. For a single inductor, $I(t)=I_f+(I_0-I_f)e^{-R_\mathrm{eq}t/L}$. The initial slope is $(I_f-I_0)/\tau$, so the tangent at zero meets the final horizontal level at $t=\tau$. A different discharge path can change this time.
 
 ---
 

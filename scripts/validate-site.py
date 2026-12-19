@@ -64,7 +64,7 @@ def main():
 
     winter = Page(SITE / "portfolio" / "winter-break-learning-experiment" / "index.html")
     for slug in ("Tracker", "Schedule", "Resources", "Methodology",
-                 "ap-physics-c-mechanics", "ap-physics-c-em",
+                 "ap-physics-c-mechanics", "ap-physics-c-em", "experimental-physics",
                  "Error-Logs/Electromagnetism-Error-Log",
                  "Error-Logs/Mechanics-Error-Log",
                  "Error-Logs/Linear-Algebra-Error-Log"):

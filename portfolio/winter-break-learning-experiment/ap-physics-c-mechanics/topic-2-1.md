@@ -37,7 +37,7 @@ The center of mass need not lie inside the material, as for a ring. It can remai
 
 Including all interacting bodies makes their forces internal and removes them from the center-of-mass equation; excluding some keeps them external and requires them. Both choices must agree. The **center-of-mass frame** moves with the center of mass. It is inertial only when the center of mass has constant velocity. In this frame $\mathbf{v}_{\mathrm{cm}}=0$, where total momentum is zero.
 
-A rod gets denser toward its right end. For $\lambda(x)=dm/dx=cx$ on $0\le x\le L$, each slice weighs in proportion to $x\,dx$. Its mass is $dm=cx\,dx$, so $M=\int_0^L cx\,dx=cL^2/2$ and $x_{\rm cm}=\int_0^L cx^2\,dx/M=2L/3$. The extra factor of $x$ weights each slice by location. For sheets and solids use $dm=\sigma\,dA$ and $dm=\rho\,dV$. A point model preserves bulk motion but loses deformation and rotation. If matter crosses the boundary, track the momentum and energy it carries.
+A rod gets denser toward its right end. For $\lambda(x)=dm/dx=cx$ on $0\le x\le L$, each slice weighs in proportion to $x\,dx$. Its mass is $dm=cx\,dx$, so $M=\int_0^L cx\,dx=cL^2/2$ and $x_\mathrm{cm}=\int_0^L cx^2\,dx/M=2L/3$. The extra factor of $x$ weights each slice by location. For sheets and solids use $dm=\sigma\,dA$ and $dm=\rho\,dV$. A point model preserves bulk motion but loses deformation and rotation. If matter crosses the boundary, track the momentum and energy it carries.
 
 ---
 

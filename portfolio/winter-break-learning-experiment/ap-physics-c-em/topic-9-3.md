@@ -5,7 +5,7 @@ description: "Conservation of Electric Energy in the AP Physics C: Electricity a
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-em/) · [Unit 9](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-em/unit-9/)
 
-An electron moves from 2 V to 7 V. Its potential energy changes by $(-e)(5\,{\rm V})=-5$ eV. If the electric force alone does work, kinetic energy rises by 5 eV. The sign of the charge determines which way the energy changes.
+An electron moves from 2 V to 7 V. Its potential energy changes by $(-e)(5\,\mathrm{V})=-5$ eV. If the electric force alone does work, kinetic energy rises by 5 eV. The sign of the charge determines which way the energy changes.
 
 With only conservative electric forces,
 

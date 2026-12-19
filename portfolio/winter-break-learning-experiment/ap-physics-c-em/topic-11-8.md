@@ -63,7 +63,7 @@ Charging from zero: the battery supplies $C\varepsilon^2$, the capacitor stores 
 
 The first-order linear equation makes both transients exponential; initial value and final asymptote fix the curve, $\tau$ fixes its speed.
 
-A capacitor sits across $R_2$ in a voltage divider fed through $R_1$. At steady state $V_f=\varepsilon R_2/(R_1+R_2)$. Replace the ideal voltage source with a wire to find the resistance seen by the capacitor, $R_{\rm eq}=R_1R_2/(R_1+R_2)$. Separating $dV/(V-V_f)=-dt/(R_{\rm eq}C)$ gives $V(t)=V_f+(V_0-V_f)e^{-t/(R_{\rm eq}C)}$. For discharge, plot $\ln(V/V_0)$ against time. The slope is $-1/\tau$.
+A capacitor sits across $R_2$ in a voltage divider fed through $R_1$. At steady state $V_f=\varepsilon R_2/(R_1+R_2)$. Replace the ideal voltage source with a wire to find the resistance seen by the capacitor, $R_\mathrm{eq}=R_1R_2/(R_1+R_2)$. Separating $dV/(V-V_f)=-dt/(R_\mathrm{eq}C)$ gives $V(t)=V_f+(V_0-V_f)e^{-t/(R_\mathrm{eq}C)}$. For discharge, plot $\ln(V/V_0)$ against time. The slope is $-1/\tau$.
 
 ---
 

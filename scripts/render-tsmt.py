@@ -153,6 +153,29 @@ def check_physics_links(page, html, required, project_path):
     return parsed.images
 
 
+def render_math_article(source, page):
+    _, _, body = source.read_text(encoding="utf-8").split("---\n", 2)
+    result = subprocess.run(
+        ["pandoc", "--from=gfm+tex_math_dollars-raw_html", "--to=html5",
+         "--mathml", "--wrap=none"],
+        input=body, text=True, encoding="utf-8", capture_output=True, check=True,
+    )
+    count_math = result.stdout.count("<math ")
+    if result.stderr.strip() or not count_math or count_math != len(MATH.findall(body)):
+        raise ValueError(f"{source}: Markdown math did not fully render: {result.stderr}")
+    content = article_body(page.read_text(encoding="utf-8"), result.stdout)
+    return content, count_math
+
+
+def render_experimental_physics():
+    relative = Path("portfolio/winter-break-learning-experiment")
+    source = ROOT / relative / "experimental-physics.md"
+    page = SITE / relative / "experimental-physics" / "index.html"
+    content, count_math = render_math_article(source, page)
+    page.write_text(content, encoding="utf-8")
+    print(f"Validated Experimental Physics and {count_math} native MathML equations.")
+
+
 def render_physics():
     article_count = unit_count = equation_count = 0
     assets_used = set()
@@ -174,17 +197,8 @@ def render_physics():
             unit_count += 1
             for topic in topics:
                 source = ROOT / "portfolio" / project / f"{topic}.md"
-                _, _, body = source.read_text(encoding="utf-8").split("---\n", 2)
-                result = subprocess.run(
-                    ["pandoc", "--from=gfm+tex_math_dollars-raw_html", "--to=html5",
-                     "--mathml", "--wrap=none"],
-                    input=body, text=True, encoding="utf-8", capture_output=True, check=True,
-                )
-                count_math = result.stdout.count("<math ")
-                if result.stderr.strip() or not count_math or count_math != len(MATH.findall(body)):
-                    raise ValueError(f"{source}: Markdown math did not fully render: {result.stderr}")
                 page = project_dir / topic / "index.html"
-                content = article_body(page.read_text(encoding="utf-8"), result.stdout)
+                content, count_math = render_math_article(source, page)
                 images = check_physics_links(source, content, [project_path, unit_path], project_path)
                 for src in images:
                     asset = SITE / src.removeprefix(BASE + "/")
@@ -204,4 +218,5 @@ def render_physics():
 if __name__ == "__main__":
     render_tsmt()
     render_physics()
+    render_experimental_physics()
     render_portfolio_index()
