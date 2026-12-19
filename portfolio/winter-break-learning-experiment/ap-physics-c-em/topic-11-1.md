@@ -5,6 +5,8 @@ description: "Electric Current in the AP Physics C: Electricity and Magnetism gu
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-em/) · [Unit 11](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-em/unit-11/)
 
+A wire narrows to half its diameter. In steady state the same charge crosses each section per second. The area falls to one quarter, so current density quadruples. With unchanged carrier density the drift speed also quadruples.
+
 **Electric current** is charge flow rate:
 
 $$
@@ -15,13 +17,13 @@ Treat current as a scalar with a sign relative to a chosen positive direction al
 
 **Conventional current** points the way positive charge would move; in metals electrons drift opposite it. Circuit diagrams and right-hand rules use the conventional direction.
 
-For $n$ carriers per volume, charge $q$, drift speed $v_d$, area $A$,
+For $n$ carriers per volume, signed charge $q$, signed drift velocity component $v_d$, area $A$,
 
 $$
 I=nqAv_d.
 $$
 
-Drift speed is the average along the wire; random thermal speed is much larger and averages to zero.
+Drift velocity is the average carrier velocity; random thermal speed is much larger and averages to zero.
 
 **Current density** is
 

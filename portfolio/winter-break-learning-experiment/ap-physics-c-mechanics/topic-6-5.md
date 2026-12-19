@@ -5,6 +5,8 @@ description: "Rolling in the AP Physics C: Mechanics guide."
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/) · [Unit 6](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/unit-6/)
 
+Mark a tire with chalk and film it side-on. Over one full turn the center should advance $2\pi R$ if the tire rolls without slipping. A smaller advance indicates wheelspin. The contact point can have zero instantaneous velocity while accelerating toward the hub.
+
 A body **rolls without slipping** when the point touching the surface is instantaneously at rest relative to that surface. On a stationary surface,
 
 $$

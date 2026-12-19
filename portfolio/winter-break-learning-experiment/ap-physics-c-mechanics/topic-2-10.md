@@ -5,6 +5,8 @@ description: "Circular Motion in the AP Physics C: Mechanics guide."
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/) · [Unit 2](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/unit-2/)
 
+A car rounds a flat bend. Static friction supplies the entire horizontal force, so $mv^2/r\le\mu_s mg$. The largest speed without skidding is $\sqrt{\mu_s gr}$. Doubling speed demands four times the friction at the same radius.
+
 Circular motion requires an inward radial component of the net force:
 
 $$
@@ -15,7 +17,7 @@ Tension, gravity, the normal force, friction, or a combination of these forces s
 
 ![Object on a circle with velocity tangent to its path and centripetal acceleration inward](/homepage/static/images/physics-c/mechanics/2.10-circular-motion.svg)
 
-In an inertial frame there is no outward force. An object tends to move straight; the inward force deflects it. A passenger feels pushed outward because the car accelerates inward while the passenger's inertia carries them outward.
+An inertial observer adds no fictitious outward force. An object tends to move straight; the inward force deflects it. A passenger feels pushed outward because the car accelerates inward while the passenger's inertia carries them outward.
 
 A **conical pendulum** with string length $L$ at angle $\theta$ has $r=L\sin\theta$ and
 

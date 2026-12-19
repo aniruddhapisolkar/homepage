@@ -5,6 +5,8 @@ description: "Kirchhoff’s Loop Rule in the AP Physics C: Electricity and Magne
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-em/) · [Unit 11](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-em/unit-11/)
 
+Two opposing batteries of 12 V and 4 V share a loop with resistances 2 Ω and 6 Ω. Traverse from minus to plus across the larger battery. The loop equation $12-2I-4-6I=0$ gives 1 A. A potential graph starting at zero visits 12, 10, 6 and 0 V.
+
 When no changing magnetic flux threads the circuit loop, choose either direction around it and add the signed potential changes:
 
 $$

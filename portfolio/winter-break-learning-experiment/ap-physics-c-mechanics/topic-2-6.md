@@ -5,6 +5,8 @@ description: "Gravitational Force in the AP Physics C: Mechanics guide."
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/) · [Unit 2](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/unit-2/)
 
+A satellite moves from the surface radius $R$ to altitude $R$. Its distance from the planet’s center doubles, so the gravitational field falls to one quarter. On a graph of $g$ against $1/r^2$, the slope outside a spherical planet is $GM$.
+
 Every pair of masses attracts with
 
 $$

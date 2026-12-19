@@ -5,6 +5,8 @@ description: "Scalars and Vectors in the AP Physics C: Mechanics guide."
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/) · [Unit 1](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/unit-1/)
 
+Walk 3 m east and 4 m north. Your displacement is $(3,4)$ m, so its magnitude is 5 m. Walk the two legs in reverse order and the endpoint stays put. That is why vector addition works component by component.
+
 A **scalar** is fully specified by one number and a unit: mass, time, speed, energy. A **vector** has magnitude and direction and combines by the parallelogram rule: displacement, velocity, acceleration, force, momentum.
 
 Bold $\mathbf{v}$ denotes a vector; $v=|\mathbf{v}|\ge0$. Vectors are equal when their magnitudes and directions match, wherever drawn. $-\mathbf{v}$ has equal magnitude and opposite direction.

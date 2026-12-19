@@ -5,6 +5,8 @@ description: "Conservation of Electric Charge and the Process of Charging in the
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-em/) · [Unit 8](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-em/unit-8/)
 
+Bring a negative rod near a neutral metal sphere. Electrons move to the far side. Ground the sphere and some electrons leave. Disconnect ground first, then remove the rod. The sphere retains a positive charge. Reverse the last two steps and electrons return while the ground is still connected.
+
 The net charge of an isolated system is constant:
 
 $$
@@ -21,7 +23,7 @@ Charge is a conserved scalar: a body's net charge is the algebraic sum of its po
 
 **Induced charge separation** redistributes charge without contact: the external field pushes mobile charge toward or away from itself, leaving one region negative and another positive while net charge stays zero.
 
-A neutral conductor near a positive rod becomes negative on the near side and positive on the far side, so it is attracted. A neutral insulator polarizes only slightly, so the force is weaker.
+A neutral conductor near a positive rod becomes negative on the near side and positive on the far side, so it is attracted. A neutral insulator can also be attracted because its nearer bound charges experience a stronger field.
 
 **Grounding** connects a conductor to a large, approximately neutral reservoir (Earth) that can absorb or supply charge with negligible potential change. The conductor reaches $V=0$.
 

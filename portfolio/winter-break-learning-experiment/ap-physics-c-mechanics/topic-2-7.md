@@ -5,6 +5,8 @@ description: "Kinetic and Static Friction in the AP Physics C: Mechanics guide."
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/) · [Unit 2](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/unit-2/)
 
+A 20 N normal force and $\mu_s=0.5$ allow up to 10 N of static friction. Push horizontally with 3 N and friction supplies 3 N. To measure $\mu_s$, tilt the board slowly until slipping starts, repeat, and use the threshold angles. Measuring during steady sliding gives a different coefficient.
+
 **Friction** is a contact force parallel to the surfaces. It opposes their relative sliding or the sliding that would otherwise occur.
 
 **Static friction** prevents sliding and adjusts up to
@@ -35,7 +37,7 @@ giving a direct measurement of $\mu_s$.
 
 In the ideal model, friction is independent of contact area and, for kinetic friction, of speed; real surfaces deviate at high speed or with lubrication.
 
-Static friction can do positive work (a walking person, a block on an accelerating belt). Kinetic friction dissipates mechanical energy because contact points have relative displacement. Friction is an emergent contact interaction with two model regimes, not a fundamental force, and each coefficient depends on both surfaces, not on either alone.
+Static friction can do positive work (a block carried along by an accelerating belt). Kinetic friction dissipates mechanical energy because contact points have relative displacement. Friction is an emergent contact interaction with two model regimes, not a fundamental force, and each coefficient depends on both surfaces, not on either alone.
 
 If no other force has a tangential component on an object at rest, $f_s=0$. At the threshold of sliding, $f_s=\mu_sN$. When you pull upward at angle $\theta$ on an object that stays on a horizontal surface, $N=mg-F\sin\theta$. Pulling upward lowers the friction limit; pushing downward raises it.
 

@@ -65,6 +65,8 @@ For fixed geometry, $Q\propto E\propto\Delta V$ at constant $C$.
 
 A battery fixes $\Delta V$; an isolated capacitor fixes $Q$. Geometry or dielectric changes therefore produce different responses.
 
+To find capacitance from geometry, assign charges $\pm Q$, find the field, then integrate for the voltage magnitude. Between concentric spherical conductors, $\Delta V=\int_a^b kQ\,dr/r^2=kQ(1/a-1/b)$. Dividing $Q$ by this voltage cancels the arbitrary test charge.
+
 ---
 
 Previous: [10.2 Redistribution of Charge between Conductors](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-em/topic-10-2/)

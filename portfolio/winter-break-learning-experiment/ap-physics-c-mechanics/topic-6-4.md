@@ -25,7 +25,7 @@ Since $K_{\mathrm{rot}}=L^2/(2I)$, decreasing $I$ at constant $L$ increases rota
 
 A planet's gravitational force is center-directed, so $L$ about the Sun is conserved: $mvr_\perp$ is constant, giving faster motion near the Sun (Kepler's second law). For a projectile, angular momentum about its launch point is constant only if the net external torque about that point vanishes. Gravity generally exerts a torque about the launch point once the projectile has moved horizontally; purely vertical motion through that point is a case with constant $mvr_\perp$ (zero).
 
-A collision with a pivoted body conserves angular momentum about the pivot if the pivot exerts no torque about itself; linear momentum generally is not conserved because the pivot exerts a force.
+A collision with a pivoted body conserves angular momentum about the pivot if the total external angular impulse about the pivot is negligible; linear momentum generally is not conserved because the pivot exerts a force.
 
 A ball landing on a freely rotating turntable conserves total angular momentum about its axis, changing the rotation rate.
 
@@ -34,6 +34,8 @@ Conservation applies separately to each axis: zero external torque about $z$ con
 It is exact for isolated systems and approximate when external torques are negligible during a short interaction.
 
 A system can have zero total angular momentum while its parts rotate oppositely.
+
+Clay of mass $m$ moving tangentially at speed $v$ sticks to a disk’s rim. During impact the axle force has no lever arm about the axle. With negligible other external angular impulse, $mvR=(I_{\rm disk}+mR^2)\omega_f$. The clay contributes to the final inertia.
 
 ---
 

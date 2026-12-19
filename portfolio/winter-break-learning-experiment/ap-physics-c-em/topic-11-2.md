@@ -5,6 +5,8 @@ description: "Simple Circuits in the AP Physics C: Electricity and Magnetism gui
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-em/) · [Unit 11](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-em/unit-11/)
 
+Trace the two terminals of a bulb back to the battery. If both terminals connect by ideal wires to the same node, the voltage across the bulb is zero. Redrawing the wires as straight segments can make a hidden bypass obvious.
+
 A **circuit** has conducting paths that connect its elements. A **closed loop** is a continuous path that returns to its starting point. A **closed circuit** has a complete path between the terminals of a source; an **open circuit** has a break in that path. A **short circuit** provides a path of negligible resistance between two points.
 
 One element may lie in several loops, so a circuit can have more loops than independent equations.

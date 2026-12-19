@@ -49,7 +49,7 @@ $$
 \oint \mathbf{E}\cdot d\mathbf{s}=-\frac{d\Phi_B}{dt}.
 $$
 
-A changing flux produces a nonconservative $\mathbf{E}$: nonzero work around a closed path, so no global scalar potential.
+For a stationary loop, a changing magnetic flux produces a nonconservative $\mathbf{E}$: nonzero work around a closed path, so no global scalar potential.
 
 Maxwell's equations predict self-sustaining electromagnetic waves in vacuum at
 
@@ -60,6 +60,8 @@ $$
 ![A rod slides right along rails, increasing the enclosed area in a uniform magnetic field directed into the page. The induced current goes counterclockwise, up the rod.](/homepage/static/images/physics-c/electromagnetism/13.2-motional-emf.svg)
 
 Emf depends on the rate of flux change, not on flux: steady flux gives none, and a small flux changing fast can give a large emf.
+
+Rotate a coil so its normal makes angle $\omega t$ with a uniform field. Flux per turn is $BA\cos(\omega t)$, so the emf is $NBA\omega\sin(\omega t)$. At maximum flux the graph is flat and the emf vanishes. At zero flux the graph is steepest.
 
 ---
 

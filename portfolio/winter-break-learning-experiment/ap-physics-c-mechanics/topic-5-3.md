@@ -5,6 +5,8 @@ description: "Torque in the AP Physics C: Mechanics guide."
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/) · [Unit 5](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/unit-5/)
 
+A 20 N pull acts 0.30 m from a hinge at $30^\circ$ to the door. The perpendicular component is 10 N, giving 3 N·m. Extend the force line back toward the hinge and its shortest distance is 0.15 m, giving the same torque.
+
 **Torque** is the rotational effect of a force about an axis:
 
 $$
@@ -29,7 +31,7 @@ $$
 
 Torques with opposite signs subtract and cancel completely if their magnitudes match. Two equal and opposite forces with distinct lines of action form a **couple**. Their net force vanishes, but their net torque is nonzero and perpendicular to the plane of the forces. Every axis perpendicular to that plane gives the same torque magnitude, so moving the point about which you take torques cannot make it vanish.
 
-A force produces both center-of-mass acceleration and torque about the center of mass. Compute torque using $F_t r$ or $F r_\perp$.
+A force through the center of mass contributes no torque about it. Compute torque using $F_t r$ or $F r_\perp$.
 
 Equilibrium requires zero net torque about every axis; if it is zero about one axis and net force is zero, it is zero about every parallel axis.
 

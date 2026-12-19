@@ -5,6 +5,8 @@ description: "Energy of Simple Harmonic Oscillators in the AP Physics C: Mechani
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/) · [Unit 7](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/unit-7/)
 
+At $x=A/2$, the spring stores one quarter of the total energy. The remaining three quarters are kinetic, so speed is $\sqrt3/2$ of its maximum. The energy graph alone cannot tell which direction the mass is moving.
+
 For a spring–mass oscillator,
 
 $$

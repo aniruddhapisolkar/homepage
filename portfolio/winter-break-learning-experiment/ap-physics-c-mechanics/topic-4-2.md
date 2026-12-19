@@ -5,6 +5,8 @@ description: "Change in Momentum and Impulse in the AP Physics C: Mechanics guid
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/) · [Unit 4](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/unit-4/)
 
+A triangular force pulse peaks at 60 N and lasts 0.10 s. Its area gives 3 N·s. On the matching momentum–time graph, the slope starts at zero, reaches 60 N, then returns to zero. For constant velocity and changing mass, $d(mv)/dt=v\,dm/dt$. When matter enters or leaves, include its momentum flow in the force balance.
+
 **Impulse** is the time integral of force:
 
 $$
@@ -37,7 +39,7 @@ Extending contact time reduces average force for fixed $\Delta p$; airbags, crum
 
 Impulse can be found from momentum change without knowing the force law, which is why collisions use momentum.
 
-Impulse is frame-dependent, but the theorem holds in every inertial frame.
+For fixed mass, subtracting the same frame velocity from both endpoint velocities leaves their difference unchanged. Net impulse is therefore the same in all Galilean inertial frames.
 
 For a system,
 

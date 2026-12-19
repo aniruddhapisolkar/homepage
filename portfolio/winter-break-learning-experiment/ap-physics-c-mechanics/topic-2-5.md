@@ -5,6 +5,8 @@ description: "Newton’s Second Law in the AP Physics C: Mechanics guide."
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/) · [Unit 2](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/unit-2/)
 
+Pull two carts of masses $m$ and $2m$ along a frictionless track with force $F$ on the heavier cart. The pair accelerates at $F/(3m)$. Isolate the lighter cart to get $T=ma=F/3$. Changing the system boundary reveals the tension that canceled in the first equation.
+
 The net force equals the momentum derivative:
 
 $$
@@ -19,7 +21,7 @@ $$
 
 with components $F_{\mathrm{net},x}=ma_x$, $F_{\mathrm{net},y}=ma_y$, $F_{\mathrm{net},z}=ma_z$. Acceleration is along the net force, inversely proportional to mass, and not generally along velocity.
 
-The law applies in an inertial frame, or in a non-inertial frame with $-m\mathbf{a}_{\mathrm{frame}}$ included.
+The law applies in an inertial frame, or in a translating, nonrotating frame with $-m\mathbf{a}_{\mathrm{frame}}$ included.
 
 To solve a force problem, choose the object or system and draw every external force. Choose axes (preferably with one along the acceleration), write a force equation for each component, and add any constraints. After solving, check units, signs, and limiting cases.
 

@@ -5,6 +5,8 @@ description: "Conservation of Energy in the AP Physics C: Mechanics guide."
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/) · [Unit 3](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/unit-3/)
 
+Follow a falling stone alone and gravity does external work $mgh$. Include Earth and the same interaction reduces gravitational potential energy by $mgh$. Counting both in one energy balance would predict twice the actual gain in kinetic energy.
+
 **Mechanical energy** is
 
 $$

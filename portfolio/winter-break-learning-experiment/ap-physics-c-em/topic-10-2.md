@@ -5,9 +5,11 @@ description: "Redistribution of Charge between Conductors in the AP Physics C: E
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-em/) · [Unit 10](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-em/unit-10/)
 
+Connect well-separated spheres of radii $R$ and $2R$ carrying a total of 9 nC. Equal potentials require the larger sphere to hold twice the charge. The shares are 3 and 6 nC. Four times the area spreads twice the charge, so the larger sphere has half the average surface density.
+
 Connected conductors exchange charge until all their surfaces have the same potential. In equilibrium they act as one equipotential body, with $\mathbf{E}=0$ inside the conducting material.
 
-For spheres of radii $R_1,R_2$ joined by a thin wire,
+For widely separated spheres of radii $R_1,R_2$ joined by a thin wire, neglecting mutual influence and external fields,
 
 $$
 k\frac{q_1}{R_1}=k\frac{q_2}{R_2},\qquad \frac{q_1}{q_2}=\frac{R_1}{R_2}.

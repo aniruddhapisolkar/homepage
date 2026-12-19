@@ -59,12 +59,12 @@ $$
 V(x)=\frac{kQ}{\sqrt{x^2+R^2}},
 $$
 
-maximum at the center, where $E=-dV/dx=0$.
+for positive charge, maximum at the center, where $E=-dV/dx=0$.
 
 At the center of an arc of radius $R$ and angular extent $\theta_0$,
 
 $$
-V=\frac{kQ}{R}=\frac{k\lambda\theta_0}{R},
+V=\frac{kQ}{R}=k\lambda\theta_0,
 $$
 
 since all charge is at distance $R$.
@@ -74,8 +74,6 @@ An infinite line cannot use infinity as reference. Referenced to $r_0$,
 $$
 V(r)-V(r_0)=-2k\lambda\ln\frac{r}{r_0}.
 $$
-
-A finite wire gives a logarithmic potential with the reference outside the charge.
 
 **Field and potential** are related by
 
@@ -87,7 +85,7 @@ The field points toward decreasing potential. For a uniform field, $\Delta V=-E\
 
 An **equipotential** has constant $V$ and is perpendicular to $\mathbf{E}$; otherwise motion along it would change $V$. No work is done along an equipotential, so it is also a surface of constant $U_E$ for a given charge.
 
-Equipotentials can be drawn perpendicular to field lines, and field lines perpendicular to equipotentials from high to low $V$. Closely spaced equipotentials mean a strong field.
+Equipotentials can be drawn perpendicular to field lines, and field lines perpendicular to equipotentials from high to low $V$. For equal voltage intervals, closely spaced equipotentials mean a strong field.
 
 A conductor in equilibrium is an equipotential volume with $\mathbf{E}=0$ inside.
 
@@ -96,6 +94,8 @@ A battery maintains a terminal potential difference by chemical charge separatio
 ![Equipotential curves around a dipole, perpendicular to the electric field lines](/homepage/static/images/physics-c/electromagnetism/9.2-equipotentials-dipole.svg)
 
 Equipotentials never cross and never terminate on charge; they close or extend to infinity.
+
+For a uniform wire from $0$ to $L$, a point on its extension at $x>L$ has $V=k\lambda\int_0^L du/(x-u)=k\lambda\ln[x/(x-L)]$. On the perpendicular bisector at distance $a$, pair equal halves to get $V=2k\lambda\int_0^{L/2}du/\sqrt{a^2+u^2}=2k\lambda\ln[(L/2+\sqrt{a^2+L^2/4})/a]$. Both reduce to $kQ/r$ far away. For an infinite cylinder use a finite reference and integrate the radial field separately inside and outside.
 
 ---
 

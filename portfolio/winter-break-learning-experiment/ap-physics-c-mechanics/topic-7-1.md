@@ -5,6 +5,8 @@ description: "Defining Simple Harmonic Motion in the AP Physics C: Mechanics gui
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/) · [Unit 7](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/unit-7/)
 
+Displace a mass slightly and plot net force against displacement. A straight line through equilibrium with slope $-12$ N/m means a 3 kg mass obeys $a=-4x$ in SI units. Comparing with $a=-\omega^2x$ gives $\omega=2$ rad/s.
+
 **Simple harmonic motion** has acceleration proportional and opposite to displacement from equilibrium:
 
 $$

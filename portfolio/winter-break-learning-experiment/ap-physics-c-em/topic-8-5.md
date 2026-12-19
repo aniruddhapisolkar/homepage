@@ -5,6 +5,8 @@ description: "Electric Flux in the AP Physics C: Electricity and Magnetism guide
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-em/) · [Unit 8](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-em/unit-8/)
 
+Put a charge at the center of a cube. Symmetry gives each face one sixth of the total flux, $q/(6\varepsilon_0)$. Move the charge toward a corner without crossing the surface. The total stays fixed while the six shares change.
+
 **Electric flux** adds up the electric field component perpendicular to a surface over its area. Its unit is $\mathrm{N\cdot m^2/C}$:
 
 $$

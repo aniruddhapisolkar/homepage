@@ -5,6 +5,8 @@ description: "Newton’s First Law in the AP Physics C: Mechanics guide."
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/) · [Unit 2](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/unit-2/)
 
+A puck slides steadily across level ice. Its velocity tells you which way it moves. The fact that velocity stays constant tells you the forces balance. Weight and the upward support force still act.
+
 With zero net force, velocity stays constant. An object initially at rest stays at rest; an object already moving continues in a straight line at the same speed. A frame in which this holds is an **inertial frame**. The first law identifies the frames where the second law applies without fictitious forces.
 
 Constant velocity and rest are the same state in different inertial frames; no experiment inside a constant-velocity frame distinguishes it from rest.

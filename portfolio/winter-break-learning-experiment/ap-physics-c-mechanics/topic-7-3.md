@@ -5,6 +5,8 @@ description: "Representing and Analyzing SHM in the AP Physics C: Mechanics guid
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/) · [Unit 7](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/unit-7/)
 
+Start at $x=A$ and follow one quarter cycle. Position falls to zero, velocity becomes most negative, and acceleration rises from $-\omega^2A$ to zero. Use the slope of each graph to check the next one.
+
 For $x=A\cos(\omega t+\varphi)$,
 
 $$
@@ -33,7 +35,7 @@ Period is read as time between corresponding points, or twice the time between s
 
 **Damping** decreases amplitude. With light damping, motion remains nearly sinusoidal as the amplitude slowly decays, and the period stays near its undamped value. **Critical damping** is the smallest amount of damping that returns a displaced oscillator released from rest to equilibrium without overshooting. Greater damping is overdamped; smaller damping is underdamped.
 
-A driven oscillator resonates near its natural frequency; there amplitude is limited only by damping. Below resonance the response is in phase with the drive, at resonance it lags by a quarter cycle, and well above it is nearly opposite.
+A periodic driving force can produce a large response near the natural frequency. Damping limits the amplitude.
 
 ---
 

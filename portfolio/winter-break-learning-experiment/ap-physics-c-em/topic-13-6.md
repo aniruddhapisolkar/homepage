@@ -49,11 +49,13 @@ from $\frac12LI_{\max}^2=Q_{\max}^2/(2C)$.
 
 The analogue of a mass-spring system: $q\leftrightarrow x$, $I\leftrightarrow v$, $1/C\leftrightarrow k$, $L\leftrightarrow m$.
 
-Energy returns to the capacitor each half-cycle. Resistance damps the oscillation and lowers its frequency slightly; charge decays as $e^{-Rt/(2L)}\cos(\omega't+\phi)$ and eventually stops.
+Energy returns to the capacitor each half-cycle. Small resistance damps the oscillation and lowers its frequency slightly; charge decays as $e^{-Rt/(2L)}\cos(\omega't+\phi)$ and approaches zero.
 
 ![Charge and current versus time in an LC circuit, a quarter-cycle out of phase, with constant total energy](/homepage/static/images/physics-c/electromagnetism/13.6-lc-oscillation.svg)
 
 An ideal LC circuit oscillates indefinitely at a frequency independent of amplitude: initial charge and $C$ fix the energy; $L$ and $C$ fix the frequency.
+
+Start with charge $Q$ and zero current. After a quarter period the capacitor is empty and the current magnitude peaks. After half a period the capacitor holds $-Q$. Plotting $q^2/(2C)$ shows why energy completes two cycles for each charge cycle.
 
 ---
 

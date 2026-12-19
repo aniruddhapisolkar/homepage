@@ -43,6 +43,8 @@ a uniform disk, with $dm=2\pi r\sigma\,dr$, gives $I=\frac12MR^2$.
 
 Rotational inertia is the rotational analogue of mass but axis-dependent. It can be measured from angular acceleration under known torque, or from a physical pendulum's period.
 
+For a rod with $\lambda=cx$, rotating about its thin end, $I=\int_0^L x^2(cx)\,dx=cL^4/4$. Since $M=cL^2/2$, this becomes $ML^2/2$. More mass sits far from the axis than in a uniform rod, so the larger result makes sense.
+
 ---
 
 Previous: [5.3 Torque](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/topic-5-3/)

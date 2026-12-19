@@ -5,6 +5,8 @@ description: "Power in the AP Physics C: Mechanics guide."
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/) · [Unit 3](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/unit-3/)
 
+A motor lifts a load at constant speed, then doubles that speed. The lifting force still balances weight. The same height takes half the time, so power doubles while work stays fixed. On a power–time graph the area gives the transferred energy.
+
 **Power** is the rate at which work is done or energy is transferred:
 
 $$
@@ -23,7 +25,7 @@ Power is a rate, not an amount: $1\ \mathrm{kW\cdot h}=3.6\times10^6\ \mathrm{J}
 
 Lifting at constant speed takes $P=mgv$. Accelerating from rest to $v$ in time $t$ at constant acceleration takes $P=mv^2/t$ at the final instant, since $F=ma$.
 
-At constant power against resistive force,
+At steady speed against a resistive force,
 
 $$
 P=f_{\mathrm{resist}}v;

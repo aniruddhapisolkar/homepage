@@ -5,6 +5,8 @@ description: "Gauss’s Law in the AP Physics C: Electricity and Magnetism guide
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-em/) · [Unit 8](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-em/unit-8/)
 
+Before choosing a surface, ask which motions leave the source unchanged. Rotating a spherical distribution about its center changes nothing, so the field must be radial and equally strong at equal radii. A cube around that source encloses the same charge as a suitable sphere, but the normal component varies across each face.
+
 **Gauss's law** relates outward electric flux through a closed surface to the net charge it encloses:
 
 $$

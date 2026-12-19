@@ -5,6 +5,8 @@ description: "Motion of Orbiting Satellites in the AP Physics C: Mechanics guide
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/) · [Unit 6](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/unit-6/)
 
+At the closest and farthest points of an elliptical orbit, velocity is perpendicular to radius. Angular momentum conservation gives $r_pv_p=r_av_a$. If $r_a=3r_p$, the satellite moves three times faster at closest approach. Elsewhere use only the transverse velocity component.
+
 For a circular orbit of radius $r$ about mass $M$, gravity is the centripetal force:
 
 $$
@@ -19,7 +21,7 @@ $$
 
 Speed decreases with radius; the period squared is proportional to radius cubed (Kepler's third law), with a constant depending only on $M$.
 
-A **geostationary** orbit has one sidereal-day period, lies in the equatorial plane, and has a radius fixed by Kepler's third law.
+A **geostationary** orbit is circular, follows Earth’s rotation, has one sidereal-day period, lies in the equatorial plane, and has a radius fixed by Kepler's third law.
 
 For a circular orbit,
 

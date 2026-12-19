@@ -5,6 +5,8 @@ description: "Resistance, Resistivity, and Ohm’s Law in the AP Physics C: Elec
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-em/) · [Unit 11](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-em/unit-11/)
 
+Measure current for several applied voltages and plot $I$ vertically against $\Delta V$. A straight line through the origin rising 0.20 A per volt has slope 0.20 S and resistance 5 Ω. If the graph curves, the tangent slope measures differential conductance, which can differ from $I/V$.
+
 **Resistance** is
 
 $$
@@ -43,7 +45,7 @@ Resistance converts electric energy to thermal energy; temperature rises until h
 
 ![Current versus potential difference for an ohmic resistor (straight line) and a nonohmic element (curve)](/homepage/static/images/physics-c/electromagnetism/11.3-iv-graph.svg)
 
-On a graph of $I$ against $V$, inverse slope gives conductance $1/R$. For a line through the origin, $I/V=1/R$ everywhere.
+On a graph of $I$ against $V$, slope for an ohmic resistor gives conductance $1/R$. For a line through the origin, $I/V=1/R$ everywhere.
 
 Resistivity and resistance differ: same material and length can give different $R$ if areas differ; same shape can give different $R$ if materials differ.
 

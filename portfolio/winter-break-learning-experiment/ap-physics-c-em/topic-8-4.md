@@ -59,9 +59,11 @@ $$
 E=k\lambda\left(\frac{1}{x-L}-\frac{1}{x}\right).
 $$
 
-The point-charge element $k\,dq/r^2$ is exact only for infinitesimal $dq$; an extended distribution requires the integral. Replacing it by its total charge is valid only when its size is negligible.
+Treat each infinitesimal charge element as a point source; an extended distribution requires the integral. Replacing it by its total charge is a far-field approximation in general and exact outside a spherically symmetric distribution.
 
 ![Geometry for the field of a charged ring on its axis, showing a charge element and its field components](/homepage/static/images/physics-c/electromagnetism/8.4-ring-axis.svg)
+
+Pair opposite elements of a uniformly charged ring. Their sideways fields cancel and their axial components add. Each element lies at distance $s=\sqrt{x^2+R^2}$ and contributes $dE_x=(k\,dq/s^2)(x/s)$. Since $s$ is constant around the ring, integrating leaves $kxQ/s^3$. For a wire along $0\le u\le L$ observed at $x>L$, distance varies instead. Integrate $k\lambda\int_0^L (x-u)^{-2}du$ before substituting the endpoints.
 
 ---
 

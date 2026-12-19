@@ -5,6 +5,8 @@ description: "Work in the AP Physics C: Mechanics guide."
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/) · [Unit 3](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/unit-3/)
 
+A force varies as $F_x=F_0(1-x/L)$ from 0 to $L$. Its graph is a triangle, so $W=F_0L/2$. If this is the only force doing work on a particle initially at rest, $mv_f^2/2=W$ gives $v_f=\sqrt{F_0L/m}$.
+
 A force does **work** by transferring energy as its point of application moves. Integrate the force component along the displacement:
 
 $$
@@ -49,7 +51,7 @@ $$
 
 negative when moving away from equilibrium, positive when returning.
 
-For kinetic friction over path length $s$,
+For constant kinetic friction on a body sliding over a stationary surface through path length $s$,
 
 $$
 W_f=-f_ks,

@@ -5,6 +5,8 @@ description: "Rotational Kinematics in the AP Physics C: Mechanics guide."
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/) · [Unit 5](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/unit-5/)
 
+A wheel has $\omega(t)=6-2t$ in SI units. From 0 to 4 s the signed area is $9-1=8$ rad. The wheel turns through 10 rad in total because it reverses at 3 s. The slope stays at $-2$ rad/s² throughout.
+
 **Angular position** $\theta$ specifies orientation about an axis in radians; one revolution is $2\pi$. Choose a zero orientation and a positive rotation direction. Counterclockwise is the usual positive direction.
 
 **Angular velocity** and **angular acceleration** are

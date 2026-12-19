@@ -71,6 +71,8 @@ Magnetic fields superpose as vectors.
 
 For any loop, Ampère's law gives circulation; only symmetry gives the field at a point.
 
+Inside a long wire with $J(s)=cs$, a thin annulus carries $dI=cs(2\pi s\,ds)$. Integrating to radius $r$ gives $I_{\rm enc}=2\pi cr^3/3$. Divide $\mu_0I_{\rm enc}$ by $2\pi r$ to get $B=\mu_0cr^2/3$. Beyond the wire the enclosed current stops growing and the field falls as $1/r$.
+
 ---
 
 Previous: [12.3 Magnetic Fields of Current-Carrying Wires](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-em/topic-12-3/)

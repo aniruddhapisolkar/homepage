@@ -5,6 +5,8 @@ description: "Conservation of Electric Energy in the AP Physics C: Electricity a
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-em/) · [Unit 9](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-em/unit-9/)
 
+An electron moves from 2 V to 7 V. Its potential energy changes by $(-e)(5\,{\rm V})=-5$ eV. If the electric force alone does work, kinetic energy rises by 5 eV. The sign of the charge determines which way the energy changes.
+
 With only conservative electric forces,
 
 $$
@@ -43,7 +45,7 @@ The field sets the instantaneous acceleration; the potential difference sets the
 
 A **potential energy diagram** plots $U_E(x)$; $E_{\text{tot}}=K+U_E$ is horizontal, $K$ is the gap to the curve, and turning points satisfy $U_E=E_{\text{tot}}$. Regions with $E_{\text{tot}}\lt U_E$ are forbidden.
 
-A positive charge released from rest moves toward decreasing $U_E$ and $V$; a negative charge moves toward increasing $U_E$, hence increasing $V$ since $U_E=qV$ with $q\lt 0$.
+A positive charge released from rest moves toward decreasing $U_E$ and $V$; a negative charge released from rest also moves toward decreasing $U_E$, hence increasing $V$ since $U_E=qV$ with $q\lt 0$.
 
 Between parallel plates the potential falls linearly along $\mathbf{E}$, and a charge from rest has constant acceleration
 

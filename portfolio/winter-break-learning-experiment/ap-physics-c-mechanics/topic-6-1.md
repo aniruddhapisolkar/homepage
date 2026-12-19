@@ -45,6 +45,8 @@ For equal mass and radius, a hoop stores a larger fraction in rotation than a di
 
 Use the rotational inertia about the actual axis; a center-of-mass value gives wrong energy for another axis.
 
+A disk and hoop roll down the same height from rest. Set $I=\beta MR^2$. Energy gives $Mgh=Mv^2(1+\beta)/2$, hence $v=\sqrt{2gh/(1+\beta)}$. The disk reaches the bottom faster because less of its energy goes into rotation at a given speed.
+
 ---
 
 Previous: [5.6 Newton’s Second Law in Rotational Form](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/topic-5-6/)

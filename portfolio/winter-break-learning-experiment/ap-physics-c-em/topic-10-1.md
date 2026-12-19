@@ -5,6 +5,8 @@ description: "Electrostatics with Conductors in the AP Physics C: Electricity an
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-em/) · [Unit 10](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-em/unit-10/)
 
+Place $+3$ nC in a cavity inside a conductor carrying $-1$ nC. A closed surface in the metal has zero flux, so the cavity wall carries $-3$ nC. Charge conservation leaves $+2$ nC on the outer surface. Moving the charge off center changes the inner distribution while preserving both totals.
+
 An **ideal conductor** has charge carriers, usually electrons, that move freely. In electrostatic equilibrium, $\mathbf{E}=0$ inside; otherwise a nonzero field would keep moving the charge carriers until it went to zero. Equilibrium is reached in negligible time.
 
 Excess charge then resides entirely on the surface, where mutual repulsion spreads it as far as possible; the interior has zero net charge.
@@ -19,7 +21,7 @@ outward for $\sigma\gt 0$, inward for $\sigma\lt 0$.
 
 Every point on and in the conductor has the same potential, so the surface is an equipotential.
 
-Surface density is greatest at sharp points and edges, where curvature is smallest, and the external field is strongest there.
+Surface density is greatest at sharp points and edges, where the radius of curvature is small, and the external field is strongest there.
 
 An external field **polarizes** a conductor: surface charge redistributes until the interior field is zero and the surface stays equipotential; external field lines meet it perpendicularly.
 

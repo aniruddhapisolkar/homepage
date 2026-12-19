@@ -5,6 +5,8 @@ description: "Torque and Work in the AP Physics C: Mechanics guide."
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/) · [Unit 6](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/unit-6/)
 
+A motor’s torque falls linearly from 8 N·m to zero over 3 rad. The area under the torque graph is 12 J. With no losses and $I=1.5$ kg·m², a rotor starting from rest reaches $\sqrt{2W/I}=4$ rad/s.
+
 Work by a torque through an angle is
 
 $$
@@ -27,7 +29,7 @@ $$
 W_{\mathrm{net}}=\Delta K_{\mathrm{rot}}=\tfrac12I\omega_f^2-\tfrac12I\omega_i^2,
 $$
 
-for constant $I$ about a fixed axis. With changing $I$, the theorem still holds but $\Delta K_{\mathrm{rot}}$ includes the inertia change. Positive work raises rotational kinetic energy; negative work lowers it.
+for constant $I$ about a fixed axis. If the mass distribution changes, internal work can change rotational energy even with zero external torque. Positive work raises rotational kinetic energy; negative work lowers it.
 
 Work is the signed area under a torque–angle graph. Torque and angular displacement must be measured about the same axis, and the sign of the work follows their relative sign.
 

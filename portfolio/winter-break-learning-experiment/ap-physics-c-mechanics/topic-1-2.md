@@ -5,6 +5,8 @@ description: "Displacement, Velocity, and Acceleration in the AP Physics C: Mech
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/) · [Unit 1](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/unit-1/)
 
+A cart has $x(t)=t^3-3t$ in SI units. At $t=1$ s, $v=3t^2-3=0$ while $a=6t=6$ m/s². Just before that instant the cart moves left, and just afterward it moves right. A moment of rest can mark a reversal.
+
 **Position** $\mathbf{r}$ is location relative to an origin. **Displacement** is
 
 $$

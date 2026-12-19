@@ -51,6 +51,8 @@ Solve by choosing body and axis, drawing forces, computing torques, applying $\t
 
 Rotational inertia is measured by applying known torque through a string on a pulley and measuring $\alpha$; then $I=\tau/\alpha$.
 
+Wind a string around an axle of radius $r$ and hang a mass $m$. Measure its downward acceleration $a$. Since $T=m(g-a)$, plotting $m(g-a)r$ against $a/r$ gives slope $I$ and a positive intercept for constant opposing axle friction. Using $mgr$ would overestimate the driving torque.
+
 ---
 
 Previous: [5.5 Rotational Equilibrium and Newton’s First Law](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/topic-5-5/)

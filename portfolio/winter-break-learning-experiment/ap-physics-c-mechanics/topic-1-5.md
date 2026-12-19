@@ -5,6 +5,8 @@ description: "Motion in Two or Three Dimensions in the AP Physics C: Mechanics g
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/) · [Unit 1](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/unit-1/)
 
+A ball leaves a table horizontally at speed $u$. A second ball drops from rest beside it. Both fall through $h=gt^2/2$, so both land at $t=\sqrt{2h/g}$. The first travels $u\sqrt{2h/g}$ horizontally. Doubling the table height multiplies its range by $\sqrt2$.
+
 In two or three dimensions,
 
 $$

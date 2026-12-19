@@ -5,6 +5,8 @@ description: "Electric Fields in the AP Physics C: Electricity and Magnetism gui
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-em/) · [Unit 8](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-em/unit-8/)
 
+At the midpoint between $+Q$ and $-Q$, both fields point toward the negative charge. If each source is distance $a$ away, the net field is $2kQ/a^2$. Replace the negative source with $+Q$ and the two arrows cancel.
+
 The **electric field** is the force per unit positive test charge:
 
 $$

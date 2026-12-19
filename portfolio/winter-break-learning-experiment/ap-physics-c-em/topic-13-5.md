@@ -41,13 +41,15 @@ $$
 
 falling to $37$ percent at $t=\tau$. The inductor drives current in the original direction, dissipating $\frac12LI_0^2$ in $R$.
 
-Opening the switch makes $dI/dt$ large, so $L\,dI/dt$ can be very large and spark; this is the ignition-coil principle. At the instant of opening, the induced emf is opposite the applied potential difference and can equal it in magnitude.
+Opening the switch makes $dI/dt$ large, so $L\,dI/dt$ can be very large and spark; this is the ignition-coil principle. The discharge path determines the voltage immediately after switching.
 
 Inductor current cannot jump: a discontinuity would make $dI/dt$ and the emf infinite. Current is continuous; inductor voltage is not.
 
 ![Current versus time in an LR circuit after the switch closes, rising exponentially toward ε/R with the time constant marked](/homepage/static/images/physics-c/electromagnetism/13.5-lr-curve.svg)
 
 The first-order linear equation gives the exponential; initial current, final current, and $\tau$ fix the response.
+
+After switching, find the resistance seen by the inductor with ideal voltage sources replaced by wires. For a single inductor, $I(t)=I_f+(I_0-I_f)e^{-R_{\rm eq}t/L}$. The initial slope is $(I_f-I_0)/\tau$, so the tangent at zero meets the final horizontal level at $t=\tau$. A different discharge path can change this time.
 
 ---
 

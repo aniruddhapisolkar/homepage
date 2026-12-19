@@ -5,6 +5,8 @@ description: "Connecting Linear and Rotational Motion in the AP Physics C: Mecha
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/) · [Unit 5](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/unit-5/)
 
+Place two marks at radii $r$ and $2r$ on a spinning disk. Both complete a revolution together. The outer mark travels twice as far and has twice the inward acceleration because $(2v)^2/(2r)=2v^2/r$.
+
 For a point at distance $r$ from the axis,
 
 $$

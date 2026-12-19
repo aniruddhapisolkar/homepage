@@ -5,6 +5,8 @@ description: "Spring Forces in the AP Physics C: Mechanics guide."
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/) · [Unit 2](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/unit-2/)
 
+Hang several known masses from a spring and measure extension from the unloaded length. Plot $mg$ vertically against extension. The slope is $k$ in N/m. A constant error in the zero of length shifts the intercept, so inspect the fitted line before forcing it through the origin.
+
 An ideal spring exerts a restoring force
 
 $$

@@ -5,6 +5,8 @@ description: "Electric Potential Energy in the AP Physics C: Electricity and Mag
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-em/) · [Unit 9](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-em/unit-9/)
 
+Build a line of three identical charges at positions $0,a,2a$. The first costs no work to place. The second adds $kq^2/a$, and the third adds $kq^2/a+kq^2/(2a)$. The total is $5kq^2/(2a)$. Each pair enters once.
+
 **Electric potential energy** is the work an external agent does to bring two charges from infinity to separation $r$ without changing kinetic energy:
 
 $$

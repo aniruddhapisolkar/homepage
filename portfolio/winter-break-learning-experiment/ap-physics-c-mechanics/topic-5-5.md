@@ -5,6 +5,8 @@ description: "Rotational Equilibrium and Newton’s First Law in the AP Physics 
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/) · [Unit 5](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/unit-5/)
 
+A flywheel spinning steadily on a frictionless axle is in rotational equilibrium. For a fixed moment of inertia, zero net torque keeps angular velocity constant, including a nonzero value. Push a free disk through its center and it can accelerate across the floor while its spin stays constant.
+
 A rigid body is in **static equilibrium** if it remains at rest, with no translation or rotation:
 
 $$

@@ -5,6 +5,8 @@ description: "Magnetism and Moving Charges in the AP Physics C: Electricity and 
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-em/) · [Unit 12](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-em/unit-12/)
 
+A positive ion enters a field into the page while moving right. Its force points up. A negative ion curves down. Measure orbit radius at several speeds and plot $r$ against $v$ at fixed perpendicular field. The slope gives $m/(|q|B)$.
+
 A moving point charge produces
 
 $$

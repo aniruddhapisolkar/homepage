@@ -69,6 +69,8 @@ same-direction currents attract, opposite repel.
 
 Biot–Savart is the magnetic analogue of Coulomb's law: an infinitesimal source plus superposition.
 
+At the center of a circular arc, each current element is perpendicular to the radius and contributes in the same direction. With $d\ell=R\,d\phi$, integrate $dB=\mu_0 I\,d\phi/(4\pi R)$ from 0 to $\theta$. A semicircle gives $\mu_0I/(4R)$. Straight radial leads contribute zero because their cross products vanish.
+
 ---
 
 Previous: [12.2 Magnetism and Moving Charges](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-em/topic-12-2/)

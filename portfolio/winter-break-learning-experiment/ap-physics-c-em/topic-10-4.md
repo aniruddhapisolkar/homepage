@@ -5,6 +5,8 @@ description: "Dielectrics in the AP Physics C: Electricity and Magnetism guide."
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-em/) · [Unit 10](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-em/unit-10/)
 
+Fill the gap with a dielectric of $\kappa=3$. Disconnect the battery first and the same charge produces one third the voltage. Leave it connected and the battery supplies enough extra charge to triple the original charge. In both cases the capacitance triples.
+
 A **dielectric** is an insulator in a capacitor. Its molecules polarize, producing bound surface charge and an internal field opposite the applied field. Bound charge remains attached to molecules in the material. It can shift locally as the material polarizes, but it cannot flow through the dielectric as free charge does in a conductor.
 
 The **dielectric constant** is
@@ -43,7 +45,7 @@ $$
 
 the extra energy coming from the battery.
 
-**Dielectric strength** is the maximum field before breakdown, when the material conducts and sparks discharge the capacitor. A dielectric raises the maximum safe voltage for a given separation.
+**Dielectric strength** is the maximum field before breakdown, when the material conducts and sparks discharge the capacitor. At fixed separation, a higher breakdown field permits a higher voltage.
 
 ![A polarized dielectric between capacitor plates, with bound surface charges and the opposing internal field](/homepage/static/images/physics-c/electromagnetism/10.4-dielectric-polarization.svg)
 

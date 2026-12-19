@@ -5,6 +5,8 @@ description: "Induced Currents and Magnetic Forces in the AP Physics C: Electric
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-em/) · [Unit 13](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-em/unit-13/)
 
+As a rectangular loop crosses a finite field region wider than the loop, sketch flux against time. At constant speed it rises linearly, stays flat, then falls linearly. The induced current reverses on exit. The edge in the field also switches, so the magnetic force opposes motion during both crossings.
+
 An induced current in a magnetic field feels
 
 $$
@@ -41,7 +43,7 @@ $$
 F_{\text{ext}}v_t=I^2R.
 $$
 
-A loop entering or leaving a field feels a force opposing its motion. Entirely inside a uniform field, flux is constant, no current flows, and opposite-side forces cancel even with current.
+A loop entering or leaving a field feels a force opposing its motion. For rigid translation entirely inside a steady uniform field, flux is constant, no current flows, and opposite-side forces cancel even with current.
 
 **Eddy currents** are bulk induced currents in a moving conductor; they dissipate energy and retard motion, producing electromagnetic braking.
 

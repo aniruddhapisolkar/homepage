@@ -19,7 +19,7 @@ $$
 
 opposing the change: opposite the current when rising, along it when falling.
 
-A straight wire has negligible inductance; an **inductor**, usually a solenoid, has significant $L$. A ferromagnetic core raises $\mu$ and therefore $L$.
+Short connecting wires are often modeled with negligible inductance; an **inductor**, usually a solenoid, has significant $L$. A ferromagnetic core raises $\mu$ and therefore $L$.
 
 For a long solenoid with $N$ turns, length $\ell$, area $A$, permeability $\mu$,
 
@@ -50,6 +50,8 @@ An ideal inductor opposes change, not steady current; after a long time at const
 ![A solenoid with current, showing the magnetic field along its axis and the inductance geometry](/homepage/static/images/physics-c/electromagnetism/13.4-solenoid.svg)
 
 $L$ is geometric and material-dependent. With constant $\mu$ it is current-independent; a ferromagnetic core makes $L$ current-dependent because $\mu$ varies with field.
+
+For a long coil, $B=\mu NI/\ell$. Each turn links flux $BA$, so the full linkage is $\mu N^2IA/\ell$. One factor of $N$ comes from making the field and the other from linking it. Doubling turns at fixed geometry and current quadruples stored energy.
 
 ---
 

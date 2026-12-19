@@ -59,6 +59,8 @@ In an accelerating frame, $T=2\pi\sqrt{L/g_{\mathrm{eff}}}$, where $g_{\mathrm{e
 
 A pendulum clock's period depends on length, so thermal expansion changes its rate.
 
+Measure several pendulum lengths from pivot to bob center. Keep the release angle small, time multiple swings, and plot $T^2$ against $L$. The fitted slope $s$ gives $g=4\pi^2/s$. A fixed length offset changes the intercept. Timing more swings reduces the fractional effect of reaction time.
+
 ---
 
 Previous: [7.4 Energy of Simple Harmonic Oscillators](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/topic-7-4/)

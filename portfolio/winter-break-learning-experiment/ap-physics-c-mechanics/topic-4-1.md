@@ -5,6 +5,8 @@ description: "Linear Momentum in the AP Physics C: Mechanics guide."
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/) · [Unit 4](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/unit-4/)
 
+Two carts move toward each other with momenta $+6$ and $-6$ kg·m/s. The system has zero momentum even though both carts carry kinetic energy. In a frame moving right at speed $u$, total momentum shifts by $-Mu$.
+
 **Linear momentum** is
 
 $$
@@ -19,7 +21,7 @@ $$
 \mathbf{F}_{\mathrm{net}}=\frac{d\mathbf{p}}{dt},
 $$
 
-which gives $m\mathbf{a}$ for constant mass but is required for changing mass.
+which gives $m\mathbf{a}$ for constant mass for a fixed collection of particles. For an open system, account for momentum carried across the boundary.
 
 For a system,
 
@@ -50,8 +52,6 @@ $$
 $$
 
 pure translation gives $M\mathbf{v}$, while opposite rotating elements can cancel.
-
-For a photon, $p=E/c$; for relativistic massive objects, $\mathbf{p}=\gamma m\mathbf{v}$.
 
 ---
 

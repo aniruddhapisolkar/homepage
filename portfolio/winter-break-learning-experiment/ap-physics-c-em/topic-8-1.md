@@ -5,6 +5,8 @@ description: "Electric Charge and Electric Force in the AP Physics C: Electricit
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-em/) · [Unit 8](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-em/unit-8/)
 
+Two equal positive charges sit on opposite sides of a third positive charge. At the midpoint their forces cancel. Move one source twice as far away and its force falls to one quarter, leaving a net force toward the more distant source.
+
 **Electric charge** is a signed scalar; it has no spatial direction.
 
 Charge is quantized in units of the elementary charge:

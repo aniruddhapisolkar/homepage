@@ -21,7 +21,7 @@ where $r_\perp$ is the shortest distance from the chosen origin to the line alon
 
 It is perpendicular to the plane of $\mathbf{r}$ and $\mathbf{v}$ by the right-hand rule; in planar motion only its signed normal component matters.
 
-A particle in straight-line motion has constant nonzero $L$ about any point off that line, since $r_\perp$ is constant.
+A particle moving at constant nonzero velocity has constant nonzero $L$ about any point off that line, since $r_\perp$ is constant.
 
 For a rigid body about a fixed axis,
 
@@ -55,7 +55,7 @@ Angular momentum depends on origin: it can be zero about one point and nonzero a
 
 About an axis not through the center of mass, $L=I\omega$ with $I$ about that axis; center-of-mass motion contributes about other points.
 
-Angular momentum is quantized in units of $\hbar$, negligible for macroscopic bodies.
+A puck slides at constant speed along $y=b$ toward increasing $x$. About the origin, $L_z=xp_y-yp_x=-bmv$. Although the distance to the origin changes, the perpendicular distance to the line of motion stays fixed.
 
 ---
 

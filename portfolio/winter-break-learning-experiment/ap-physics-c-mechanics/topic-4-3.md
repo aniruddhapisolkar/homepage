@@ -5,6 +5,8 @@ description: "Conservation of Linear Momentum in the AP Physics C: Mechanics gui
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/) · [Unit 4](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/unit-4/)
 
+A projectile breaks apart at its highest point. Gravity continues to change vertical momentum, but horizontal momentum stays constant if drag is negligible. For equal fragments, $v_{1x}+v_{2x}=2v_{0x}$. One fragment can stop horizontally if the other doubles its horizontal speed.
+
 If the net external force on a system is zero,
 
 $$
@@ -17,7 +19,7 @@ Conservation is componentwise: a zero external force along one axis conserves th
 
 During a brief collision, finite external forces deliver negligible impulse while internal forces are large, so momentum is conserved to good approximation.
 
-An **explosion** is the time reverse of a perfectly inelastic collision. From rest,
+In an **explosion**, a system separates into parts as stored energy becomes kinetic energy. From rest,
 
 $$
 \sum_i m_i\mathbf{v}_i=0,

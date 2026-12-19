@@ -39,6 +39,8 @@ Place an **ideal ammeter** in series so the branch current passes through it. It
 
 The method works for any number of nested groups. Equivalent resistance alone does not give branch currents; after reduction, use the total current and the series/parallel rules to reconstruct them.
 
+Vary a load and measure battery terminal voltage and current together. Plot voltage against current. The intercept estimates emf and the slope is $-r$. A drop of 0.30 V for a 0.60 A increase gives $r=0.50\,\Omega$. Keep the battery temperature steady and repeat readings to check drift.
+
 ---
 
 Previous: [11.4 Electric Power](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-em/topic-11-4/)

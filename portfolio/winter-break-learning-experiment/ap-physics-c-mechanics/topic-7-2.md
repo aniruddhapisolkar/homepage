@@ -57,6 +57,8 @@ $$
 
 The formulas assume massless springs, small angles, no damping, and a fixed support; damping lengthens the period slightly, and large amplitudes make pendulum period amplitude-dependent.
 
+Time ten complete cycles for each of several masses and divide each time by ten. Plot $T^2$ against $m$. Since the slope is $4\pi^2/k$, a steeper line means a softer spring. Repeat each timing from the same phase and direction.
+
 ---
 
 Previous: [7.1 Defining Simple Harmonic Motion](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/topic-7-1/)

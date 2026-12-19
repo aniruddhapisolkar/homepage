@@ -5,6 +5,8 @@ description: "Potential Energy in the AP Physics C: Mechanics guide."
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/) · [Unit 3](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/unit-3/)
 
+For $U(x)=ax^2-bx$ with $a>0$, the force is $b-2ax$. Just left of $x=b/(2a)$ it pushes right, and just right it pushes left. This sign test explains why the minimum is stable.
+
 A force is **conservative** if its work depends only on the start and end points. Equivalently, it does zero net work around every closed path. Gravity, ideal springs, and electrostatic forces are conservative; friction and drag are not.
 
 For a conservative force,

@@ -5,6 +5,8 @@ description: "Elastic and Inelastic Collisions in the AP Physics C: Mechanics gu
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/) · [Unit 4](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-mechanics/unit-4/)
 
+A cart of mass $m$ moving at $u$ sticks to a stationary cart of mass $3m$. Momentum gives $v_f=u/4$. The final kinetic energy is $4m(u/4)^2/2=mu^2/8$, one quarter of the original. The remaining energy goes into deformation, heating and sound.
+
 In a **collision**, objects exchange momentum over a short time. The total momentum of the colliding objects stays constant if external impulses are negligible.
 
 To classify a collision, compare total kinetic energy before and after. It is unchanged in an **elastic** collision. In an **inelastic** collision, some kinetic energy goes into internal energy, deformation, or sound. A **perfectly inelastic** collision is the case where the objects stick together.
@@ -21,7 +23,7 @@ $$
 \Delta K=-\frac{m_1m_2}{2(m_1+m_2)}(v_1-v_2)^2,
 $$
 
-negative for any relative speed and largest for equal masses.
+negative for nonzero relative speed, with greatest magnitude for equal masses at fixed total mass and relative speed.
 
 For a one-dimensional elastic collision,
 
@@ -47,7 +49,7 @@ $$
 
 with $e=1$ elastic, $e=0$ perfectly inelastic, and $0\lt e\lt1$ real. It depends on materials and impact speed.
 
-A **ballistic pendulum** combines an inelastic collision (momentum conservation to find the common speed) with energy conservation for the subsequent swing; energy is not conserved across the collision.
+A **ballistic pendulum** combines an inelastic collision (momentum conservation to find the common speed) with energy conservation for the subsequent swing; mechanical energy decreases during the collision.
 
 In two dimensions, conserve momentum components; kinetic-energy conservation adds one scalar equation, insufficient without symmetry or mass conditions.
 

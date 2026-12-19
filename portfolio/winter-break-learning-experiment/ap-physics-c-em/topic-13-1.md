@@ -37,6 +37,8 @@ A loop with normal at $\theta$ to $\mathbf{B}$ has flux $BA\cos\theta$; edge-on 
 
 Flux is a signed scalar, additive over separate surfaces, and can be positive, negative, or zero; equal area and orientation give equal flux in a uniform field regardless of shape. For $N$ turns, the linked flux is $N\Phi_B$, and flux through a closed surface is zero even in a nonuniform field.
 
+A rectangular loop of length $\ell$ parallel to a long wire spans radii $a$ to $b$. The field varies across its width. Choose the normal along the field and add narrow strips to get $\Phi_B=\int_a^b[\mu_0 I/(2\pi r)]\ell\,dr=\mu_0 I\ell\ln(b/a)/(2\pi)$.
+
 ---
 
 Previous: [12.4 Ampère’s Law](/homepage/portfolio/winter-break-learning-experiment/ap-physics-c-em/topic-12-4/)
