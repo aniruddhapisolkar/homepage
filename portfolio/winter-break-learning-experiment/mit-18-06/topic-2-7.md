@@ -61,14 +61,6 @@ What happens if the destination is exactly $a_2$?
 
 **Check your work.** Replacing the first column gives two identical sides, so the first weight is zero. Replacing the second changes nothing, so the second weight is one.
 
-## Read and practice
-
-[MIT lesson and recitation](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/least-squares-determinants-and-eigenvalues/cramers-rule-inverse-matrix-and-volume/) · [Lecture summary](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses2-7sum/) · [Problems](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses2-7prob/) · [Solutions](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses2-7sol/)
-
-**MIT’s assigned reading** in Strang’s [fifth edition](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html) is §5.3. Printed pages 273–287 correspond to PDF pages 284–298 in the 585-page copy. See the [reading on OCW](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/least-squares-determinants-and-eigenvalues/cramers-rule-inverse-matrix-and-volume/#suggested-reading).
-
-**Sixth-edition match** from the [book contents](https://math.mit.edu/~gs/linearalgebra/ila6/indexila6.html) — §§5.2–5.3.
-
 ## Practice questions
 
 *Work through one set at a time. Each set uses the same information for four questions. The last four are challenges.*
