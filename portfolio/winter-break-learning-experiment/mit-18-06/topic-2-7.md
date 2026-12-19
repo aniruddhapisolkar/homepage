@@ -5,51 +5,103 @@ description: "2.7 Cramer’s rule, inverse and volume in the MIT 18.06 Linear Al
 
 [Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/) · [Unit 2](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-2/)
 
-The columns $(2,1),(1,3)$ enclose a parallelogram of area five. Replace the first column by $b=(5,5)$. The new signed area is ten. Why does dividing by five give the first weight in the mixture for $b$?
+Suppose you can walk in two directions, $a_1=(2,1)$ and $a_2=(1,3)$. You want to reach $b=(5,5)$. How far should you walk in each direction?
 
-Write $b=x_1a_1+x_2a_2$. Expand the new determinant in its first column. The $x_2$ term repeats column two and disappears. What remains is $x_1\det A$. Thus $x_1=2$ and replacing column two gives $x_2=1$. This is **Cramer’s rule** for any invertible square system.
+We could solve two equations. Let's see how an area measurement can also give the answer.
 
-![Replacing the first edge doubles the area while the second edge stays fixed](/homepage/static/images/linear-algebra/2.7.svg)
+## Keep one side fixed
 
-Expanding the replacement column also gives the inverse entry $(A^{-1})_{ij}=C_{ji}/\det A$. Notice the reversed indices. For volume take the absolute determinant of the edge columns. Subtract a common starting vertex first. A triangle occupies half its parallelogram and a tetrahedron one sixth of its parallelepiped.
+Start with the parallelogram formed by $a_1$ and $a_2$. Its signed area is $2(3)-1(1)=5$. Now replace only the first side with the destination arrow $b$. The new area is $5(3)-1(5)=10$.
+
+![Both shapes keep the same green side (1,3). Replacing (2,1) with (5,5) doubles the area.](/homepage/static/images/linear-algebra/2.7.svg)
+
+Why did the area double? Think of the green side as the base. Sliding the other arrow along the base doesn't change the height. Only the part that moves away from the base matters.
+
+Write the trip as $b=x_1a_1+x_2a_2$. The $x_2a_2$ part slides along the base. The $x_1a_1$ part scales the height by $x_1$. The new signed area must therefore equal $x_1$ times the old one. Divide to get $x_1=10/5=2$.
+
+## Find the other weight
+
+Put the first side back. Replace the second side with $b$ instead. The new signed area is $2(5)-5(1)=5$. Divide by the original 5 to get $x_2=1$.
+
+Check by walking. Two steps of $(2,1)$ plus one of $(1,3)$ land at $(5,5)$.
+
+This is **Cramer's rule**. To find $x_j$ in $Ax=b$, replace column $j$ by $b$ and divide the new determinant by $\det A$. Keep the signs. A negative answer means walking backward. If the original determinant is zero, the rule can't be used.
+
+## Two more uses of the same calculation
+
+Expand a replacement determinant along the new column. The entries of $b$ multiply the old cofactors in that column. Those weights become a row of the inverse after division. This explains the switch of indices in $(A^{-1})_{ij}=C_{ji}/\det A$.
+
+For ordinary areas and volumes, take absolute values. A triangle takes half its parallelogram. A tetrahedron takes one sixth of its parallelepiped. If the corners don't start at zero, subtract the same starting corner from the others to get the edge vectors first.
+
+## Try it yourself
+
+What happens if the destination is exactly $a_2$?
+
+**Check your work.** Replacing the first column gives two identical sides, so the first weight is zero. Replacing the second changes nothing, so the second weight is one.
 
 [MIT OpenCourseWare lesson](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/least-squares-determinants-and-eigenvalues/cramers-rule-inverse-matrix-and-volume/) · [Gilbert Strang, *Introduction to Linear Algebra*, 5th ed.](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html), Ch. 5
 
 ## Practice questions
 
-*Original problems. Read tuples as column vectors unless specified. A semicolon inside a matrix starts a new row.*
+*Work through one set at a time. Each set uses the same information for four questions. The last four are challenges.*
 
-1. For $A=[2,-1;1,3],b=(4,9)$, find the simplex volume with vertices zero and the columns.
+### Questions 1–4
 
-2. For $A=[2,-1;1,3],b=(4,9)$, compute every replacement determinant.
+$$
+A=\begin{bmatrix}2&-1\\1&3\end{bmatrix},b=(4,9)
+$$
 
-3. For $A=[2,-1;1,3],b=(4,9)$, solve $Ax=b$ and explain whether ratios work.
+1. Find the simplex volume with vertices zero and the columns.
 
-4. For $A=[2,-1;1,3],b=(4,9)$, form the transposed cofactor matrix and check its product with $A$.
+2. Compute every replacement determinant.
 
-5. For $A=[1,2;3,6],b=(2,6)$, find the simplex volume with vertices zero and the columns.
+3. Solve $Ax=b$ and explain whether ratios work.
 
-6. For $A=[1,2;3,6],b=(2,6)$, compute every replacement determinant.
+4. Form the transposed cofactor matrix and check its product with $A$.
 
-7. For $A=[1,2;3,6],b=(2,6)$, solve $Ax=b$ and explain whether ratios work.
+### Questions 5–8
 
-8. For $A=[1,2;3,6],b=(2,6)$, form the transposed cofactor matrix and check its product with $A$.
+$$
+A=\begin{bmatrix}1&2\\3&6\end{bmatrix},b=(2,6)
+$$
 
-9. For $A=[1,0,2;2,1,0;0,1,1],b=(1,3,2)$, find the simplex volume with vertices zero and the columns.
+5. Find the simplex volume with vertices zero and the columns.
 
-10. For $A=[1,0,2;2,1,0;0,1,1],b=(1,3,2)$, compute every replacement determinant.
+6. Compute every replacement determinant.
 
-11. For $A=[1,0,2;2,1,0;0,1,1],b=(1,3,2)$, solve $Ax=b$ and explain whether ratios work.
+7. Solve $Ax=b$ and explain whether ratios work.
 
-12. For $A=[1,0,2;2,1,0;0,1,1],b=(1,3,2)$, form the transposed cofactor matrix and check its product with $A$.
+8. Form the transposed cofactor matrix and check its product with $A$.
 
-13. For $A=[0,1,2;1,0,1;2,1,0],b=(2,1,4)$, find the simplex volume with vertices zero and the columns.
+### Questions 9–12
 
-14. For $A=[0,1,2;1,0,1;2,1,0],b=(2,1,4)$, compute every replacement determinant.
+$$
+A=\begin{bmatrix}1&0&2\\2&1&0\\0&1&1\end{bmatrix},b=(1,3,2)
+$$
 
-15. For $A=[0,1,2;1,0,1;2,1,0],b=(2,1,4)$, solve $Ax=b$ and explain whether ratios work.
+9. Find the simplex volume with vertices zero and the columns.
 
-16. For $A=[0,1,2;1,0,1;2,1,0],b=(2,1,4)$, form the transposed cofactor matrix and check its product with $A$.
+10. Compute every replacement determinant.
+
+11. Solve $Ax=b$ and explain whether ratios work.
+
+12. Form the transposed cofactor matrix and check its product with $A$.
+
+### Questions 13–16
+
+$$
+A=\begin{bmatrix}0&1&2\\1&0&1\\2&1&0\end{bmatrix},b=(2,1,4)
+$$
+
+13. Find the simplex volume with vertices zero and the columns.
+
+14. Compute every replacement determinant.
+
+15. Solve $Ax=b$ and explain whether ratios work.
+
+16. Form the transposed cofactor matrix and check its product with $A$.
+
+### Challenges
 
 17. Find the area of the triangle $(1,2),(4,4),(2,6)$.
 
