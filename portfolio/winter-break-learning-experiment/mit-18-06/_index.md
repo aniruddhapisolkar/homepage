@@ -8,11 +8,12 @@ How do you solve a system when the equations disagree? How can you predict a tho
 
 [← Back to Winter Break Learning Experiment](/homepage/portfolio/winter-break-learning-experiment/)
 
-[Start reading](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-1-1/) · 1 units / 13 topics
+[Start reading](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-1-1/) · 2 units / 14 topics
 
 ## Contents
 
 - [Unit 1: Ax = b and the Four Subspaces](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-1/)
+- [Unit 2: Least Squares, Determinants and Eigenvalues](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/unit-2/)
 
 ## Study plan
 
