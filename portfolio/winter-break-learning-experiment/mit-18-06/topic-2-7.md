@@ -33,13 +33,41 @@ Expand a replacement determinant along the new column. The entries of $b$ multip
 
 For ordinary areas and volumes, take absolute values. A triangle takes half its parallelogram. A tetrahedron takes one sixth of its parallelepiped. If the corners don't start at zero, subtract the same starting corner from the others to get the edge vectors first.
 
+## Why do cofactors appear transposed?
+
+Put all the signed cofactors in a matrix $C$. An entry of $AC^T$ pairs a row of $A$ with a row of cofactors. When the row numbers agree, that's exactly a cofactor expansion of $\det A$.
+
+What if they differ? Pair row one of $A$ with the cofactors for row two. Imagine copying row one over row two. The cofactors for row two haven't changed because their calculation deletes row two. The new matrix has two identical rows, so this sum is zero.
+
+Thus $AC^T=(\det A)I$, even for a singular matrix. The transpose $C^T$ is called the **adjugate**. For a singular matrix the identity still holds, but we can't divide by the determinant to make an inverse.
+
+## Move the starting corner before measuring
+
+A triangle has corners $(1,2),(4,4),(2,6)$. Start at the first corner. The two edges are $(3,2)$ and $(1,4)$. Their determinant is $3(4)-1(2)=10$. The triangle occupies half the parallelogram, so the area is 5.
+
+The same local area calculation works for a curved change of variables. At a point, put the two small coordinate directions into the columns of the derivative matrix, called the Jacobian. In polar coordinates these directions are $(\cos t,\sin t)$ and $(-r\sin t,r\cos t)$. Their determinant is $r$. This is the extra factor in the area element $r\,dr\,dt$.
+
+## Find a perpendicular arrow and an area at once
+
+In three dimensions two edges can tilt out of the coordinate planes. The **cross product** $u\times v$ points perpendicular to both edges. Its three coordinates are the signed first-row cofactors of a matrix whose second and third rows are $u^T$ and $v^T$.
+
+Take $u=(1,0,1)$ and $v=(0,1,1)$. Deleting each column in turn gives $0-1$, $-(1-0)$ and $1-0$. Thus $u\times v=(-1,-1,1)$. Both dot products with the edges vanish. Its length $\sqrt3$ is the parallelogram area. Exchanging the two edges reverses the normal.
+
+For a third edge $w$, the signed volume is $w^T(u\times v)$ by cofactor expansion. Divide its absolute value by the base area to get the perpendicular height. For $w=(0,0,2)$ the volume is 2 and the height is $2/\sqrt3$.
+
 ## Try it yourself
 
 What happens if the destination is exactly $a_2$?
 
 **Check your work.** Replacing the first column gives two identical sides, so the first weight is zero. Replacing the second changes nothing, so the second weight is one.
 
-[MIT OpenCourseWare lesson](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/least-squares-determinants-and-eigenvalues/cramers-rule-inverse-matrix-and-volume/) · [Gilbert Strang, *Introduction to Linear Algebra*, 5th ed.](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html), Ch. 5
+## Read and practice
+
+[MIT lesson and recitation](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/least-squares-determinants-and-eigenvalues/cramers-rule-inverse-matrix-and-volume/) · [Lecture summary](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses2-7sum/) · [Problems](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses2-7prob/) · [Solutions](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses2-7sol/)
+
+**MIT’s assigned reading** in Strang’s [fifth edition](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html) is §5.3. Printed pages 273–287 correspond to PDF pages 284–298 in the 585-page copy. See the [reading on OCW](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/least-squares-determinants-and-eigenvalues/cramers-rule-inverse-matrix-and-volume/#suggested-reading).
+
+**Sixth-edition match** from the [book contents](https://math.mit.edu/~gs/linearalgebra/ila6/indexila6.html) — §§5.2–5.3.
 
 ## Practice questions
 
