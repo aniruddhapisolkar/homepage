@@ -39,13 +39,37 @@ Complex lengths require one change to the dot product. Squaring the entries of $
 
 Write $x^*$ for the conjugate transpose. The Fourier matrix $F$ has perpendicular columns under this dot product, each of squared length four. Thus $F^*F=4I$. To recover the samples multiply by $F^*/4$. The scaled matrix $F/2$ preserves lengths, which is what **unitary** means.
 
+## Which real matrix rules survive?
+
+For complex entries the inner product $x^*y$ conjugates the first vector. Swapping the vectors gives the conjugate answer. For example, the inner product of $(1,i)$ with $(1,1)$ is $1-i$. Reversing the order gives $1+i$.
+
+A **Hermitian** matrix satisfies $H^*=H$. Its diagonal must be real. For example, $\begin{bmatrix}2&i\\-i&2\end{bmatrix}$ is Hermitian because exchanging the off-diagonal entries and conjugating them restores the original matrix. Its characteristic equation is $(2-\lambda)^2-1=0$, giving real eigenvalues 1 and 3. Hermitian matrices have perpendicular unit eigenbases, just like real symmetric matrices.
+
+If $U^*U=I$ for square $U$, then $\|Ux\|^2=x^*U^*Ux=x^*x$. An eigenvector keeps its length, so every eigenvalue of a unitary matrix has magnitude one.
+
+## Why Fourier columns are perpendicular
+
+Set $w=e^{-2\pi i/n}$. Index the rows and columns from zero. Entry $(j,k)$ of $F$ is $w^{jk}$. Pair two different columns using the conjugate transpose. The sum is $1+r+\cdots+r^{n-1}$, where $r$ is a nontrivial power of $w$. Multiplying by $1-r$ leaves $1-r^n=0$. Since $r\ne1$, the sum vanishes. A column paired with itself gives $n$, hence $F^{-1}=F^*/n$.
+
+For even $n$, let $E_k,O_k$ be the shorter transforms of the even and odd samples. The two outputs are $E_k+w^kO_k$ and $E_k-w^kO_k$ because $w^{n/2}=-1$. At length eight, four such pairs combine two length-four transforms. At length 32 there are five stages of 16 pairs, or 80 combinations.
+
+## Break down the cost
+
+A direct length-$n$ transform takes about $n^2$ complex multiplications. At each FFT stage there are $n/2$ pairs, each using at most one multiplication by a power of $w$. Thus a power-of-two transform needs at most $(n/2)\log_2 n$ of these multiplications. For 1024 samples that compares 1,048,576 with 5,120. A circular right shift of the samples multiplies output $k$ by $w^k$ because every power advances by one and $w^n=1$.
+
 ## Try it yourself
 
 What are the four outputs for $(1,0,0,0)$?
 
 **Check your work.** The polynomial is just 1. Every evaluation gives 1, so the transform is $(1,1,1,1)$.
 
-[MIT OpenCourseWare lesson](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/positive-definite-matrices-and-applications/complex-matrices-fast-fourier-transform-fft/) · [Gilbert Strang, *Introduction to Linear Algebra*, 5th ed.](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html), Ch. 9
+## Read and practice
+
+[MIT lesson and recitation](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/positive-definite-matrices-and-applications/complex-matrices-fast-fourier-transform-fft/) · [Lecture summary](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses3-2sum/) · [Problems](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses3-2prob/) · [Solutions](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses3-2sol/)
+
+**MIT’s assigned reading** in Strang’s [fifth edition](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html) is §§9.2–9.3. Printed pages 438–451 correspond to PDF pages 449–462 in the 585-page copy. See the [reading on OCW](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/positive-definite-matrices-and-applications/complex-matrices-fast-fourier-transform-fft/#suggested-reading).
+
+**Sixth-edition match** from the [book contents](https://math.mit.edu/~gs/linearalgebra/ila6/indexila6.html) — §6.4 for complex matrices. For the FFT use MIT’s summary and fifth-edition §9.3.
 
 ## Practice questions
 
