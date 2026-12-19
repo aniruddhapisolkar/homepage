@@ -47,13 +47,35 @@ The slope equations say $Ap=b$. At such a point $p$, a move $v$ changes the heig
 
 The numbers 2 and $3/2$ in our squares are also the pivots of $A$ under elimination without swaps. For a symmetric matrix, all positive pivots in that elimination guarantee positive definiteness. A direction with a negative quadratic value lets the function fall without bound as you go farther.
 
+## Use curvature when the function isn't quadratic
+
+At a stationary point both first derivatives vanish. The next question is how those slopes change. Put the second derivatives into the **Hessian**. For two smooth variables it looks like
+
+$$H=\begin{bmatrix}f_{xx}&f_{xy}\\f_{yx}&f_{yy}\end{bmatrix}.$$
+
+Near the stationary point, the change in height is approximately $\tfrac12 v^THv$ for a small move $v$. For our original quadratic the approximation is exact and $H=2A$. A positive definite Hessian guarantees a strict local minimum. A negative definite one gives a local maximum. If the form takes both signs we have a saddle.
+
+For example $f=x^2-y^2$ has zero slope at the origin. Moving along $x$ raises the height while moving along $y$ lowers it. The Hessian has diagonal entries 2 and $-2$. A zero eigenvalue can leave the test undecided. Both $x^2+y^4$ and $x^2-y^4$ have the same Hessian at zero. Only the first has a minimum there.
+
+## Read a contour from the eigenvalues
+
+Take the level curve $v^TAv=1$ for the earlier matrix. In perpendicular eigenvector coordinates the equation is $3s^2+t^2=1$. Setting $t=0$ gives a radius $1/\sqrt3$. Setting $s=0$ gives radius 1. The larger eigenvalue points along the shorter axis because height grows faster there.
+
+The same idea explains a flat direction. If $A$ is positive semidefinite and $Ap=b$ has a solution, every point $p+v$ with $Av=0$ is also a minimum. If $b$ has a component along a null direction, the quadratic cost stays fixed there while the linear term can keep decreasing.
+
 ## Try it yourself
 
 If the change in height is $(h+k)^2$, is the lowest point unique?
 
 **Check your work.** No. Every move with $h=-k$ leaves the height unchanged. There's a whole line of equally low points.
 
-[MIT OpenCourseWare lesson](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/positive-definite-matrices-and-applications/positive-definite-matrices-and-minima/) · [Gilbert Strang, *Introduction to Linear Algebra*, 5th ed.](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html), Ch. 6
+## Read and practice
+
+[MIT lesson and recitation](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/positive-definite-matrices-and-applications/positive-definite-matrices-and-minima/) · [Lecture summary](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses3-3sum/) · [Problems](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses3-3prob/) · [Solutions](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses3-3sol/)
+
+**MIT’s assigned reading** in Strang’s [fifth edition](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html) is §6.5. Printed pages 350–363 correspond to PDF pages 361–374 in the 585-page copy. See the [reading on OCW](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/positive-definite-matrices-and-applications/positive-definite-matrices-and-minima/#suggested-reading).
+
+**Sixth-edition match** from the [book contents](https://math.mit.edu/~gs/linearalgebra/ila6/indexila6.html) — §§6.3 and 9.1.
 
 ## Practice questions
 
