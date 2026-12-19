@@ -35,13 +35,37 @@ The two columns now point in different directions. By combining them we can reac
 
 Saving twice the total instead of the difference would have given us two readings, but we could predict the second from the first. The rank would still be one.
 
+## The difference between a reading and a change
+
+A running total reads 3, then 8, then 6. Starting from zero, you must have added 3, added 5, then taken away 2. A **difference matrix** does those subtractions.
+
+$$D=\begin{bmatrix}1&0&0\\-1&1&0\\0&-1&1\end{bmatrix},\qquad D\begin{bmatrix}3\\8\\6\end{bmatrix}=\begin{bmatrix}3\\5\\-2\end{bmatrix}.$$
+
+Read each row. The first copies the starting reading. The second subtracts the first reading from the second. The third subtracts the second from the third.
+
+Can you go backward? Add up the changes as you go. The matrix for these running sums has rows $(1,0,0),(1,1,0),(1,1,1)$. Call it $S$. Try multiplying $SD$. The subtractions cancel, leaving the identity. Taking differences and taking running sums undo each other, much like differentiation and integration with a known starting value.
+
+## What if the readings go around a circle?
+
+Instead of measuring the first reading from zero, subtract the last reading from it. Our changes become $(-3,5,-2)$. They add to zero. Every reading appears once with a plus and once with a minus sign.
+
+This time $(13,18,16)$ gives the same changes. An unknown common starting level has disappeared. Any triple of changes $(a,b,c)$ with sum zero is possible. Start at 0, take the next readings to be $b$ and $b+c$, and the first change is $-(b+c)=a$. We have described a whole plane of outputs with a single condition.
+
 ## Try it yourself
 
 A rule returns $(x+y,3x+3y)$. Which inputs give $(4,12)$?
 
 **Check your work.** Pick any first score $t$. The other must be $4-t$. The second reading merely confirms that three times four is twelve.
 
-[MIT OpenCourseWare lesson](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/ax-b-and-the-four-subspaces/an-overview-of-key-ideas/) · [Gilbert Strang, *Introduction to Linear Algebra*, 5th ed.](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html), Ch. 1–3
+## Read and practice
+
+[MIT lesson and recitation](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/ax-b-and-the-four-subspaces/an-overview-of-key-ideas/) · [Lecture summary](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses1-13sum/) · [Recitation video](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/an-overview-of-key-ideas/)
+
+MIT provides a recitation for this overview. Use the exercises below for written practice.
+
+**MIT’s assigned reading** in Strang’s [fifth edition](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html) is §1.3. Printed pages 22–30 correspond to PDF pages 33–41 in the 585-page copy. See the [reading on OCW](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/ax-b-and-the-four-subspaces/an-overview-of-key-ideas/#suggested-reading).
+
+**Sixth-edition match** from the [book contents](https://math.mit.edu/~gs/linearalgebra/ila6/indexila6.html) — §§1.3–1.4 and 2.2.
 
 ## Practice questions
 
