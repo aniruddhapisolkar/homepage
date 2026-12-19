@@ -39,13 +39,41 @@ Read from the right. $S^{-1}$ splits a starting vector into the two easy directi
 
 For $\begin{bmatrix}1&1\\0&1\end{bmatrix}$ the only eigenvalue is 1. The equation $Av=v$ forces the second coordinate to zero. We can't build a plane from that one line. The rule adds $y$ to $x$ each time, so after $k$ steps the output is $(x+ky,y)$.
 
+## Turn a recurrence into a matrix power
+
+Start with $F_0=0$, $F_1=1$ and add the previous two numbers to get the next. To keep going we only need the latest pair. Store it as $u_k=(F_{k+1},F_k)$.
+
+$$u_{k+1}=\begin{bmatrix}1&1\\1&0\end{bmatrix}u_k.$$
+
+The first row adds the pair. The second saves the old first entry. The characteristic equation is $\lambda^2-\lambda-1=0$. Call the roots $\phi=(1+\sqrt5)/2$ and $\psi=(1-\sqrt5)/2$. For either root $(\lambda,1)$ is an eigenvector since $\lambda+1=\lambda^2$.
+
+Subtract the two eigenvectors. You get $(\sqrt5,0)$, so dividing by $\sqrt5$ gives our starting pair $(1,0)$. After $k$ steps the first vector has been multiplied by $\phi^k$ and the second by $\psi^k$. Read the lower coordinate to obtain
+
+$$F_k=\frac{\phi^k-\psi^k}{\sqrt5}.$$
+
+## Decide whether repeated steps settle down
+
+Since $|\psi|<1$, its contribution fades. Since $\phi>1$, its contribution grows. If all eigenvalues have magnitude below one, every starting vector tends to zero. For diagonalizable matrices this follows by taking each power separately.
+
+A multiplier 1 preserves its component. A multiplier $-1$ alternates. A repeated root needs a separate check. The identity and the shear in the earlier example both have two roots equal to 1, but the shear can grow because it lacks a second independent eigenvector. Distinct roots guarantee independent eigenvectors. Repeated roots require counting the directions in each eigenspace.
+
+## Why distinct eigenvalues are enough
+
+Suppose a dependent list of eigenvectors with distinct eigenvalues exists. Pick a shortest relation with nonzero coefficients. Apply $A$ to the relation, then subtract the original relation multiplied by the last eigenvalue. The last vector cancels. Every other coefficient is multiplied by a nonzero eigenvalue difference. That leaves a shorter relation, contradicting our choice. Thus $n$ distinct roots of an $n$-by-$n$ matrix supply a basis.
+
 ## Try it yourself
 
 What happens to $(0,1)$ after three steps of the original rule?
 
 **Check your work.** Write it as $(u-v)/2$. After three steps we get $(27u-v)/2=(13,14)$.
 
-[MIT OpenCourseWare lesson](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/least-squares-determinants-and-eigenvalues/diagonalization-and-powers-of-a/) · [Gilbert Strang, *Introduction to Linear Algebra*, 5th ed.](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html), Ch. 6
+## Read and practice
+
+[MIT lesson and recitation](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/least-squares-determinants-and-eigenvalues/diagonalization-and-powers-of-a/) · [Lecture summary](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses2-9sum/) · [Problems](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses2-9prob/) · [Solutions](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses2-9sol/)
+
+**MIT’s assigned reading** in Strang’s [fifth edition](https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html) is §6.2. Printed pages 304–318 correspond to PDF pages 315–329 in the 585-page copy. See the [reading on OCW](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/least-squares-determinants-and-eigenvalues/diagonalization-and-powers-of-a/#suggested-reading).
+
+**Sixth-edition match** from the [book contents](https://math.mit.edu/~gs/linearalgebra/ila6/indexila6.html) — §6.2.
 
 ## Practice questions
 
