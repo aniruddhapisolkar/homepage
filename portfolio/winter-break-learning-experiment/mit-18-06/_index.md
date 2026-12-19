@@ -18,7 +18,7 @@ How do you solve a system when the equations disagree? How can you predict a tho
 
 ## How to check your progress
 
-Each lesson lists the fifth-edition sections MIT assigns and a separate guide to the closest material in Strang’s sixth edition. In the 585-page fifth-edition PDF, add 11 to the printed page number. For example, the first section starts on printed page 2, PDF page 13. Some applications moved to appendices or separate readings. The section numbers in the two books can mean different things.
+In the 585-page fifth-edition PDF, add 11 to the printed page number. For example, the first section starts on printed page 2, PDF page 13. Some applications moved to appendices or separate readings. The section numbers in the two books can mean different things.
 
 Start with a worked example. Cover the next step and say why it should work. Then try the practice sets and an unfamiliar MIT problem without notes. Compare your reasoning with MIT’s solution and write down the first step where you got stuck. Redo that problem the next day from a blank page.
 
