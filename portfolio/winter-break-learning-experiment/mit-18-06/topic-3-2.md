@@ -63,4 +63,4 @@ The **FFT** saves work by splitting $p(z)=(a+cz^2)+z(b+dz^2)$. Opposite roots sh
 
 Previous: [3.1 Symmetric matrices and positive definiteness](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-3-1/)
 
-Next: [Guide contents](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/)
+Next: [3.3 Positive definite matrices and minima](/homepage/portfolio/winter-break-learning-experiment/mit-18-06/topic-3-3/)
