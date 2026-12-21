@@ -11,7 +11,9 @@ description: "My personal corner of the internet — a home for writing, project
 <article class="arc-card">
 <div class="arc-card-copy">
 
-**Hello!** My name is Aniruddha. I'm currently a high schooler, and this is my little corner of the internet; a space for the things I'm learning, the things I'm building, and the questions I'm still figuring out.
+# Hello!
+
+My name is Aniruddha. This is my little corner of the internet; a space for the things I'm learning, the things I'm building, and the questions I'm still figuring out.
 
 ### Make yourself at home
 
@@ -58,7 +60,7 @@ Right now, I'm focusing on building the following.
 - Accelerating human learning
 - Compressing AI model intelligence
 
-Check out the [blog](https://aniruddhapisolkar.github.io/homepage/blog/) for more info on this.
+Check out the [blog](https://aniruddhapisolkar.github.io/homepage/blog/) for more info on this if you'd like.
 
 </div>
 </article>
@@ -69,7 +71,6 @@ Check out the [blog](https://aniruddhapisolkar.github.io/homepage/blog/) for mor
 ### Outside the screen
 
 When I feel like [touching grass](https://touchgrass.com/), I usually do one of 3 things:
-
 - sprint
 - play violin
 - rock climb
