@@ -50,23 +50,13 @@ def main():
         raise ValueError("Graph artifacts are still published")
 
     portfolio = Page(SITE / "portfolio" / "index.html")
-    for project in ("tsmt", "lle1", "winter-break-learning-experiment"):
+    for project in ("tsmt", "lle1"):
         href = f"{BASE}/portfolio/{project}/"
         if portfolio.index_links.count(href) != 1 or portfolio.links.count(href) != 1:
             raise ValueError(f"Expected exactly one native Portfolio entry: {href}")
         landing = Page(SITE / "portfolio" / project / "index.html")
         if landing.index_links:
             raise ValueError(f"Unexpected automatic child listing for {project}")
-
-    winter = Page(SITE / "portfolio" / "winter-break-learning-experiment" / "index.html")
-    for slug in ("Tracker", "Schedule", "Resources", "Methodology",
-                 "experimental-physics",
-                 "Error-Logs/Electromagnetism-Error-Log",
-                 "Error-Logs/Mechanics-Error-Log",
-                 "Error-Logs/Linear-Algebra-Error-Log"):
-        href = f"{BASE}/portfolio/winter-break-learning-experiment/{slug}/"
-        if href not in winter.links or not (SITE / "portfolio" / "winter-break-learning-experiment" / slug / "index.html").is_file():
-            raise ValueError(f"Missing Winter Break Learning Experiment page: {href}")
 
     experiment = Page(SITE / "portfolio" / "lle1" / "index.html")
     for slug in ("methodology", "daily-observations", "weekly-analyses",

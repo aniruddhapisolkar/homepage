@@ -29,18 +29,6 @@ My name is Aniruddha. This is my little corner of the internet; a space for the 
 <article class="arc-card">
 <div class="arc-card-copy">
 
-### What I'm focusing on right now
-
-During winter break, I'm planning to self study both AP Physics C courses (Mechanics and Electromagnetism), along with MIT's Linear Algebra course, 18.06.
-
-Follow along with that [here](https://aniruddhapisolkar.github.io/homepage/portfolio/winter-break-learning-experiment/).
-
-</div>
-</article>
-
-<article class="arc-card">
-<div class="arc-card-copy">
-
 ### Things I'm building
 
 Right now, I'm focusing on building the following.
