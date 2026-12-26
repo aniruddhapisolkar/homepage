@@ -8,29 +8,43 @@
   },
   "theme": {
     "preset": "quiet",
-    "fontHeading": "Inter",
-    "fontBody": "Inter",
-    "fontMono": "Inter",
-    "accent": "#8b4a2d",
+    "fontHeading": "Newsreader",
+    "fontBody": "Newsreader",
+    "fontMono": "Obel Mono",
+    "accent": "#b18b52",
     "background": {
-      "light": "#f8f0e3",
-      "dark": "#241b16"
+      "light": "#171613",
+      "dark": "#171613"
     },
     "navStyle": "sticky",
     "navActiveStyle": "underlined",
     "listColumns": 1,
     "fonts": [
       {
-        "family": "Inter",
-        "file": "static/fonts/inter/Inter-normal.woff2",
-        "weight": "400 700",
+        "family": "Newsreader",
+        "file": "static/fonts/newsreader/Newsreader-Roman.woff2",
+        "weight": "200 800",
         "style": "normal",
         "display": "swap"
       },
       {
-        "family": "Inter",
-        "file": "static/fonts/inter/Inter-italic.woff2",
-        "weight": "400 700",
+        "family": "Newsreader",
+        "file": "static/fonts/newsreader/Newsreader-Italic.woff2",
+        "weight": "200 800",
+        "style": "italic",
+        "display": "swap"
+      },
+      {
+        "family": "Obel Mono",
+        "file": "static/fonts/obel-mono/ObelMono-Roman.woff2",
+        "weight": "100 900",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Obel Mono",
+        "file": "static/fonts/obel-mono/ObelMono-Italic.woff2",
+        "weight": "100 900",
         "style": "italic",
         "display": "swap"
       }

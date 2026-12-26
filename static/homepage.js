@@ -344,7 +344,7 @@
     centerY = Math.max((height * faceScale) / 2 + 16, stageHeight * 0.5);
     dragDistance = Math.min(width * 0.58, stageWidth * 0.62);
 
-    const cornerRadius = Math.min(20 / faceScale, width / 2, height / 2);
+    const cornerRadius = Math.min(4 / faceScale, width / 2, height / 2);
     const cornerSteps = 6;
     const cornerOffsets = Array.from(
       { length: cornerSteps + 1 },
