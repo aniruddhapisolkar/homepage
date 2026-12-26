@@ -18,14 +18,13 @@
   --selection-bg: #38383d;
 
   /* Typography & rhythm tokens */
-  --font-serif: "Newsreader", "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
-  --font-mono-code: "Obel Mono", ui-monospace, "Courier New", monospace;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
   --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
 
   /* Leafpress token mapping */
-  --lp-font-heading: var(--font-serif);
-  --lp-font-body: var(--font-serif);
-  --lp-font-mono: var(--font-mono-code);
+  --lp-font-heading: var(--font-mono);
+  --lp-font-body: var(--font-mono);
+  --lp-font-mono: var(--font-mono);
   --lp-bg: var(--paper-ground);
   --lp-text: var(--ink-primary);
   --lp-text-muted: var(--ink-muted);
@@ -33,17 +32,17 @@
   --lp-accent: var(--accent-primary);
   --lp-code-bg: var(--paper-surface-deep);
   --lp-nav-surface: var(--paper-surface);
-  --lp-max-width: 1020px;
+  --lp-max-width: 660px;
   --lp-nav-max-width: 1440px;
-  --lp-nav-height: clamp(68px, 6vw, 90px);
-  --lp-font-xs: clamp(1.05rem, 0.8vw + 0.78rem, 1.45rem);
-  --lp-font-sm: clamp(1.15rem, 1.1vw + 0.88rem, 1.6875rem);
-  --lp-font-base: clamp(1.35rem, 1.4vw + 1.0rem, 1.9125rem);
-  --lp-font-lg: clamp(1.45rem, 1.4vw + 1.05rem, 2.1375rem);
-  --lp-font-xl: clamp(1.6rem, 2.3vw, 2.3625rem);
-  --lp-font-2xl: clamp(1.85rem, 2.6vw, 2.7rem);
-  --lp-font-3xl: clamp(2.35rem, 4.1vw, 3.95rem);
-  --lp-font-display: clamp(4.2rem, 8vw, 7.65rem);
+  --lp-nav-height: 64px;
+  --lp-font-xs: 0.8125rem;
+  --lp-font-sm: 0.9375rem;
+  --lp-font-base: 1rem;
+  --lp-font-lg: 1.125rem;
+  --lp-font-xl: 1.25rem;
+  --lp-font-2xl: 1.4rem;
+  --lp-font-3xl: clamp(1.6rem, 2.6vw, 2rem);
+  --lp-font-display: clamp(2.8rem, 6vw, 4.25rem);
   --lp-radius-sm: 2px;
   --lp-radius-md: 3px;
   --lp-radius-lg: 4px;
@@ -81,12 +80,11 @@ body.lp-body {
   background-color: var(--paper-ground);
   background-image: none;
   color: var(--ink-primary);
-  font-family: var(--font-serif);
+  font-family: var(--font-mono);
   font-size: var(--lp-font-base);
-  font-optical-sizing: auto;
-  font-feature-settings: "kern" 1, "liga" 1;
-  font-variant-ligatures: common-ligatures;
-  line-height: 1.58;
+  font-optical-sizing: none;
+  font-variant-ligatures: none;
+  line-height: 1.72;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
@@ -107,14 +105,10 @@ body.lp-body::before {
 /* Typography family discipline */
 h1, h2, h3, h4, h5, h6,
 .lp-nav, .lp-nav a, .lp-nav button,
-button, input, textarea, select {
-  font-family: var(--font-serif);
-  font-optical-sizing: auto;
-}
-
+button, input, textarea, select,
 code, pre, kbd, samp,
 .lp-search-kbd {
-  font-family: var(--font-mono-code);
+  font-family: var(--font-mono);
   font-optical-sizing: none;
 }
 
@@ -137,7 +131,7 @@ code, pre, kbd, samp,
 }
 
 .lp-nav-title {
-  font-size: clamp(1.5rem, 1.6vw + 0.85rem, 2.25rem);
+  font-size: 1.15rem;
   font-weight: 500;
   letter-spacing: -0.01em;
   color: var(--ink-primary);
@@ -153,7 +147,7 @@ code, pre, kbd, samp,
   font-weight: 400;
   letter-spacing: 0.01em;
   color: var(--ink-muted);
-  text-underline-offset: 0.3em;
+  text-underline-offset: 0.35em;
   transition: color 300ms var(--ease-editorial), box-shadow 300ms var(--ease-editorial);
 }
 
@@ -181,14 +175,14 @@ code, pre, kbd, samp,
 }
 
 .lp-nav .lp-rss-link svg {
-  width: 22px;
-  height: 22px;
+  width: 16px;
+  height: 16px;
 }
 
 .lp-nav .lp-search-toggle svg,
 .lp-nav .lp-nav-menu-toggle svg {
-  width: 23px;
-  height: 23px;
+  width: 17px;
+  height: 17px;
 }
 
 @media (max-width: 768px) {
@@ -231,7 +225,7 @@ code, pre, kbd, samp,
 .lp-section-title {
   font-size: var(--lp-font-3xl);
   font-weight: 400;
-  letter-spacing: -0.015em;
+  letter-spacing: -0.025em;
   line-height: 1.24;
   color: var(--ink-primary);
 }
@@ -266,12 +260,12 @@ code, pre, kbd, samp,
 /* Understated editorial heading hierarchy inside content */
 .lp-content h1,
 .lp-section-intro h1 {
-  font-size: clamp(1.75rem, 2.8vw, 2.8rem);
+  font-size: clamp(1.25rem, 2vw, 1.45rem);
   font-weight: 400;
-  letter-spacing: 0.01em;
-  line-height: 1.24;
-  margin-top: 2.2em;
-  margin-bottom: 0.8em;
+  letter-spacing: -0.01em;
+  line-height: 1.3;
+  margin-top: 2.5em;
+  margin-bottom: 0.85em;
   padding-bottom: 0.45rem;
   border-bottom: 1px solid var(--rule-subtle);
   color: var(--ink-primary);
@@ -279,12 +273,12 @@ code, pre, kbd, samp,
 
 .lp-content h2,
 .lp-section-intro h2 {
-  font-size: clamp(1.65rem, 2.6vw, 2.6rem);
+  font-size: clamp(1.18rem, 1.8vw, 1.35rem);
   font-weight: 400;
   letter-spacing: -0.01em;
-  line-height: 1.26;
-  margin-top: 2.1em;
-  margin-bottom: 0.72em;
+  line-height: 1.32;
+  margin-top: 2.35em;
+  margin-bottom: 0.78em;
   padding-bottom: 0.4rem;
   border-bottom: 1px solid var(--rule-subtle);
   color: var(--ink-primary);
@@ -292,22 +286,22 @@ code, pre, kbd, samp,
 
 .lp-content h3,
 .lp-section-intro h3 {
-  font-size: clamp(1.45rem, 2vw, 2.05rem);
+  font-size: 1.08rem;
   font-weight: 500;
   font-style: italic;
   letter-spacing: 0;
-  line-height: 1.32;
-  margin-top: 1.85em;
-  margin-bottom: 0.6em;
+  line-height: 1.38;
+  margin-top: 1.95em;
+  margin-bottom: 0.62em;
   color: var(--ink-primary);
 }
 
 .lp-content h4,
 .lp-section-intro h4 {
-  font-size: clamp(1.35rem, 1.8vw, 1.85rem);
+  font-size: 1rem;
   font-weight: 500;
   letter-spacing: 0.01em;
-  margin-top: 1.65em;
+  margin-top: 1.75em;
   margin-bottom: 0.5em;
   color: var(--ink-muted);
 }
@@ -316,7 +310,7 @@ code, pre, kbd, samp,
 .lp-article li,
 .lp-section-intro p,
 .lp-section-intro li {
-  line-height: 1.6;
+  line-height: 1.76;
 }
 
 .lp-content p,
@@ -394,7 +388,7 @@ code, pre, kbd, samp,
   background: transparent;
   border: 0;
   border-left: 1px solid var(--rule-strong);
-  font-family: var(--font-serif);
+  font-family: var(--font-mono);
   font-style: italic;
   color: var(--ink-muted);
 }
@@ -431,8 +425,8 @@ code, pre, kbd, samp,
 }
 
 .lp-content pre code {
-  font-size: clamp(1rem, 1.4vw, 1.5rem);
-  line-height: 1.55;
+  font-size: 0.85rem;
+  line-height: 1.65;
   color: var(--ink-primary);
 }
 
@@ -447,7 +441,7 @@ code, pre, kbd, samp,
 }
 
 .lp-copy-button {
-  font-family: var(--font-serif);
+  font-family: var(--font-mono);
   font-size: var(--lp-font-xs);
   background-color: var(--paper-surface);
   color: var(--ink-muted);
@@ -625,7 +619,7 @@ code, pre, kbd, samp,
 }
 
 .lp-search-kbd {
-  font-size: clamp(0.85rem, 1vw, 1.15rem);
+  font-size: 0.72rem;
   color: var(--ink-muted);
   background: var(--paper-surface-deep);
   border: 1px solid var(--rule-color);

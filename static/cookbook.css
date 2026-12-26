@@ -17,7 +17,7 @@ body.cookbook-page {
 }
 
 body.cookbook-article .lp-main {
-  max-width: 960px;
+  max-width: 720px;
   padding-top: clamp(3.5rem, 9vh, 6rem);
 }
 
@@ -85,11 +85,11 @@ body.cookbook-article .lp-main {
 .cookbook-card-title {
   margin-top: 0.78rem;
   color: var(--ink-muted, #8e8e93);
-  font-family: var(--font-serif, "Newsreader", Georgia, serif);
-  font-size: clamp(1.1rem, 1.6vw, 1.6875rem);
+  font-family: var(--font-mono, "JetBrains Mono", ui-monospace, monospace);
+  font-size: 0.9rem;
   font-style: italic;
   letter-spacing: 0.005em;
-  line-height: 1.32;
+  line-height: 1.4;
   transition: color 360ms var(--ease-editorial, cubic-bezier(0.22, 1, 0.36, 1));
 }
 
@@ -143,7 +143,7 @@ body.cookbook-article .lp-main {
 
   .cookbook-card-title {
     margin-top: 0.6rem;
-    font-size: clamp(1rem, 3.2vw, 1.3rem);
+    font-size: 0.82rem;
   }
 }
 

@@ -8,9 +8,9 @@
   },
   "theme": {
     "preset": "quiet",
-    "fontHeading": "Newsreader",
-    "fontBody": "Newsreader",
-    "fontMono": "Obel Mono",
+    "fontHeading": "JetBrains Mono",
+    "fontBody": "JetBrains Mono",
+    "fontMono": "JetBrains Mono",
     "accent": "#c8c8cc",
     "background": {
       "light": "#0a0a0b",
@@ -21,30 +21,16 @@
     "listColumns": 1,
     "fonts": [
       {
-        "family": "Newsreader",
-        "file": "static/fonts/newsreader/Newsreader-Roman.woff2",
-        "weight": "200 800",
+        "family": "JetBrains Mono",
+        "file": "static/fonts/jetbrains-mono/JetBrainsMono-Roman.woff2",
+        "weight": "100 800",
         "style": "normal",
         "display": "swap"
       },
       {
-        "family": "Newsreader",
-        "file": "static/fonts/newsreader/Newsreader-Italic.woff2",
-        "weight": "200 800",
-        "style": "italic",
-        "display": "swap"
-      },
-      {
-        "family": "Obel Mono",
-        "file": "static/fonts/obel-mono/ObelMono-Roman.woff2",
-        "weight": "100 900",
-        "style": "normal",
-        "display": "swap"
-      },
-      {
-        "family": "Obel Mono",
-        "file": "static/fonts/obel-mono/ObelMono-Italic.woff2",
-        "weight": "100 900",
+        "family": "JetBrains Mono",
+        "file": "static/fonts/jetbrains-mono/JetBrainsMono-Italic.woff2",
+        "weight": "100 800",
         "style": "italic",
         "display": "swap"
       }

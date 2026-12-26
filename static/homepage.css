@@ -129,10 +129,10 @@ body.lp-body:has(.arc-carousel) {
   margin: 0 0 0.55em;
   padding: 0;
   border: 0;
-  font-family: var(--font-serif);
+  font-family: var(--font-mono);
   font-size: clamp(1.85rem, 2.8vw, 3.4rem);
   font-weight: 400;
-  letter-spacing: -0.015em;
+  letter-spacing: -0.025em;
   line-height: 1.18;
   color: var(--lp-text);
 }
@@ -141,11 +141,11 @@ body.lp-body:has(.arc-carousel) {
   margin: 1.2em 0 0.45em;
   padding: 0;
   border: 0;
-  font-family: var(--font-serif);
+  font-family: var(--font-mono);
   font-size: clamp(1.45rem, 2.15vw, 2.45rem);
   font-weight: 400;
   font-style: italic;
-  letter-spacing: 0;
+  letter-spacing: -0.01em;
   line-height: 1.24;
   color: var(--lp-text);
 }
