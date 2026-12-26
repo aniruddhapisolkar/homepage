@@ -1,20 +1,21 @@
-/* Analog Poetic Minimalism — inspired by 1970s editorial print
-   and the Whole Earth Epilog (1974). Near-black paper, aged ivory ink,
-   quiet typography, sparse desaturated accents. */
+/* Analog Poetic Minimalism — deep neutral dark ground, silver ink,
+   quiet editorial typography, matte surfaces, subtle paper grain. */
 
 :root {
-  /* Core publication tokens */
-  --paper-ground: #171613;
-  --paper-surface: #22211d;
-  --paper-surface-deep: #1c1b17;
-  --ink-primary: #d4cbb5;
-  --ink-muted: #a49b87;
-  --rule-color: #36332c;
-  --rule-subtle: rgba(212, 203, 181, 0.12);
-  --accent-amber: #b18b52;
-  --accent-amber-wash: rgba(177, 139, 82, 0.22);
-  --accent-earth: #796047;
-  --accent-teal: #345b60;
+  /* Core publication tokens (neutral grayscale, off-black ground) */
+  --paper-ground: #0a0a0b;
+  --paper-surface: #121213;
+  --paper-surface-deep: #0e0e0f;
+  --ink-primary: #d4d4d6;
+  --ink-strong: #ededef;
+  --ink-muted: #8e8e93;
+  --rule-color: #242426;
+  --rule-subtle: rgba(212, 212, 214, 0.1);
+  --rule-strong: #4e4e52;
+  --accent-primary: #e0e0e2;
+  --accent-wash: rgba(212, 212, 214, 0.16);
+  --accent-callout: #58585e;
+  --selection-bg: #38383d;
 
   /* Typography & rhythm tokens */
   --font-serif: "Newsreader", "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
@@ -29,7 +30,7 @@
   --lp-text: var(--ink-primary);
   --lp-text-muted: var(--ink-muted);
   --lp-border: var(--rule-color);
-  --lp-accent: var(--accent-amber);
+  --lp-accent: var(--accent-primary);
   --lp-code-bg: var(--paper-surface-deep);
   --lp-nav-surface: var(--paper-surface);
   --lp-max-width: 660px;
@@ -47,8 +48,8 @@
   --lp-radius-md: 3px;
   --lp-radius-lg: 4px;
   --lp-diagram-primary: var(--paper-surface);
-  --lp-diagram-primary-border: var(--accent-earth);
-  --lp-diagram-secondary: #1e1d19;
+  --lp-diagram-primary-border: var(--rule-strong);
+  --lp-diagram-secondary: #151517;
   --lp-diagram-tertiary: var(--paper-surface-deep);
   --lp-diagram-line: var(--ink-muted);
   --lp-diagram-text: var(--ink-primary);
@@ -60,12 +61,12 @@
   --lp-text: var(--ink-primary);
   --lp-text-muted: var(--ink-muted);
   --lp-border: var(--rule-color);
-  --lp-accent: var(--accent-amber);
+  --lp-accent: var(--accent-primary);
   --lp-code-bg: var(--paper-surface-deep);
   --lp-nav-surface: var(--paper-surface);
   --lp-diagram-primary: var(--paper-surface);
-  --lp-diagram-primary-border: var(--accent-earth);
-  --lp-diagram-secondary: #1e1d19;
+  --lp-diagram-primary-border: var(--rule-strong);
+  --lp-diagram-secondary: #151517;
   --lp-diagram-tertiary: var(--paper-surface-deep);
 }
 
@@ -96,7 +97,7 @@ body.lp-body::before {
   inset: 0;
   z-index: 1000;
   pointer-events: none;
-  opacity: 0.055;
+  opacity: 0.06;
   mix-blend-mode: overlay;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
   background-repeat: repeat;
@@ -144,7 +145,7 @@ code, pre, kbd, samp,
 }
 
 .lp-nav-title:hover {
-  color: var(--accent-amber);
+  color: var(--ink-strong);
 }
 
 .lp-nav-link {
@@ -161,8 +162,8 @@ code, pre, kbd, samp,
 }
 
 .lp-nav-link.lp-nav-link--active.lp-nav-active-underlined {
-  color: var(--ink-primary);
-  box-shadow: 0 1px 0 var(--accent-amber);
+  color: var(--ink-strong);
+  box-shadow: 0 1px 0 var(--accent-primary);
   padding-bottom: 2px;
 }
 
@@ -176,7 +177,7 @@ code, pre, kbd, samp,
 .lp-nav .lp-search-toggle:hover,
 .lp-nav .lp-nav-menu-toggle:hover,
 .lp-nav .lp-rss-link:hover {
-  color: var(--ink-primary);
+  color: var(--ink-strong);
 }
 
 .lp-nav .lp-rss-link svg {
@@ -195,7 +196,7 @@ code, pre, kbd, samp,
     background: var(--paper-surface);
     border: 1px solid var(--rule-color);
     border-radius: var(--lp-radius-sm);
-    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.32);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.45);
   }
 
   .lp-nav .lp-nav-tools > a,
@@ -209,7 +210,7 @@ code, pre, kbd, samp,
   .lp-nav .lp-nav-tools > button:hover,
   .lp-nav .lp-nav-menu-link:hover {
     background-color: var(--paper-surface-deep);
-    color: var(--accent-amber);
+    color: var(--ink-strong);
   }
 }
 
@@ -338,13 +339,13 @@ code, pre, kbd, samp,
 
 .lp-content li::marker,
 .lp-section-intro li::marker {
-  color: var(--accent-earth);
+  color: var(--rule-strong);
 }
 
 .lp-content strong,
 .lp-section-intro strong {
   font-weight: 500;
-  color: var(--ink-primary);
+  color: var(--ink-strong);
 }
 
 /* Links — quiet editorial underlines */
@@ -359,7 +360,7 @@ code, pre, kbd, samp,
   padding: 0;
   border-radius: 0;
   text-decoration: underline;
-  text-decoration-color: var(--accent-earth);
+  text-decoration-color: var(--rule-strong);
   text-decoration-thickness: 1px;
   text-underline-offset: 0.24em;
   transition: color 300ms var(--ease-editorial), text-decoration-color 300ms var(--ease-editorial);
@@ -371,18 +372,18 @@ code, pre, kbd, samp,
 .lp-wikilink:hover,
 [data-theme="dark"] .lp-wikilink:hover,
 .lp-backlink:hover {
-  color: var(--accent-amber);
+  color: var(--ink-strong);
   background: transparent;
-  text-decoration-color: var(--accent-amber);
+  text-decoration-color: var(--accent-primary);
 }
 
 .lp-heading-anchor {
-  color: var(--accent-earth);
+  color: var(--rule-strong);
   transition: opacity 300ms var(--ease-editorial), color 300ms var(--ease-editorial);
 }
 
 .lp-heading-anchor:hover {
-  color: var(--accent-amber);
+  color: var(--ink-strong);
 }
 
 /* Blockquotes — open editorial margin rule, no filled box */
@@ -392,7 +393,7 @@ code, pre, kbd, samp,
   padding: 0.2rem 0 0.2rem 1.5rem;
   background: transparent;
   border: 0;
-  border-left: 1px solid var(--accent-earth);
+  border-left: 1px solid var(--rule-strong);
   font-family: var(--font-serif);
   font-style: italic;
   color: var(--ink-muted);
@@ -457,13 +458,13 @@ code, pre, kbd, samp,
 
 .lp-copy-button:hover {
   background-color: var(--paper-surface);
-  color: var(--ink-primary);
-  border-color: var(--accent-amber);
+  color: var(--ink-strong);
+  border-color: var(--rule-strong);
 }
 
-/* Desaturate syntax highlight tokens slightly so they sit inside the palette */
+/* Desaturate syntax highlight tokens to stay neutral on dark paper */
 [data-theme="dark"] .chroma {
-  filter: saturate(0.6) brightness(0.95);
+  filter: grayscale(0.65) brightness(0.96);
 }
 
 /* Editorial book-style tables (horizontal rules only) */
@@ -493,11 +494,11 @@ code, pre, kbd, samp,
   border-bottom: 1px solid var(--rule-color);
 }
 
-/* Imagery — restrained rounding and calm analog color */
+/* Imagery — restrained rounding and neutral calm exposure */
 .lp-content img {
   border-radius: var(--lp-radius-sm);
   border: 1px solid var(--rule-subtle);
-  filter: sepia(0.06) saturate(0.88) contrast(0.97) brightness(0.94);
+  filter: saturate(0.94) contrast(0.98) brightness(0.9);
 }
 
 /* Native MathML breathing room */
@@ -552,9 +553,9 @@ code, pre, kbd, samp,
 }
 
 .lp-index-link:hover .lp-index-title {
-  color: var(--accent-amber);
+  color: var(--ink-strong);
   text-decoration: underline;
-  text-decoration-color: var(--accent-amber);
+  text-decoration-color: var(--accent-primary);
   text-decoration-thickness: 1px;
   text-underline-offset: 0.24em;
 }
@@ -580,7 +581,7 @@ code, pre, kbd, samp,
 .lp-callout {
   background: transparent;
   border: 0;
-  border-left: 1px solid var(--accent-teal);
+  border-left: 1px solid var(--accent-callout);
   border-radius: 0;
   margin: 2rem 0;
   padding: 0.2rem 0 0.2rem 1.25rem;
@@ -594,7 +595,7 @@ code, pre, kbd, samp,
 /* Search Overlay — matte archival sheet, no blur */
 .lp-search-backdrop,
 [data-theme="dark"] .lp-search-backdrop {
-  background: rgba(23, 22, 19, 0.9);
+  background: rgba(10, 10, 11, 0.9);
   backdrop-filter: none;
   -webkit-backdrop-filter: none;
   transition: opacity 280ms var(--ease-editorial);
@@ -604,7 +605,7 @@ code, pre, kbd, samp,
   background: var(--paper-surface);
   border: 1px solid var(--rule-color);
   border-radius: var(--lp-radius-sm);
-  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.36);
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.52);
   transition: transform 320ms var(--ease-editorial), opacity 320ms var(--ease-editorial);
 }
 
@@ -652,8 +653,8 @@ code, pre, kbd, samp,
 }
 
 .lp-search-result mark {
-  background: var(--accent-amber-wash);
-  color: var(--ink-primary);
+  background: var(--accent-wash);
+  color: var(--ink-strong);
   border-radius: 1px;
 }
 
@@ -663,7 +664,7 @@ code, pre, kbd, samp,
   background: var(--paper-surface);
   border: 1px solid var(--rule-color);
   border-radius: var(--lp-radius-sm);
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.32);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
 }
 
 /* 404 Page — understated editorial plate */
@@ -675,7 +676,7 @@ code, pre, kbd, samp,
   font-size: var(--lp-font-display);
   font-weight: 400;
   letter-spacing: -0.02em;
-  color: var(--accent-amber);
+  color: var(--ink-primary);
   margin-bottom: 0.75rem;
 }
 
@@ -689,7 +690,7 @@ code, pre, kbd, samp,
 .lp-not-found-link {
   background: transparent;
   color: var(--ink-primary);
-  border: 1px solid var(--accent-earth);
+  border: 1px solid var(--rule-strong);
   border-radius: var(--lp-radius-sm);
   padding: 0.6rem 1.35rem;
   font-size: var(--lp-font-sm);
@@ -700,18 +701,18 @@ code, pre, kbd, samp,
 
 .lp-not-found-link:hover {
   opacity: 1;
-  border-color: var(--accent-amber);
-  color: var(--accent-amber);
+  border-color: var(--accent-primary);
+  color: var(--ink-strong);
 }
 
 /* Selection & focus */
 ::selection {
-  background: var(--accent-teal);
-  color: var(--ink-primary);
+  background: var(--selection-bg);
+  color: var(--ink-strong);
 }
 
 :focus-visible {
-  outline: 1.5px solid var(--accent-amber);
+  outline: 1.5px solid var(--accent-primary);
   outline-offset: 4px;
 }
 

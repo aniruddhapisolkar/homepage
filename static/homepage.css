@@ -1,12 +1,12 @@
 /* Homepage carousel — matte archival folio cards on near-black paper,
    preserving the Arc Wave concave drum physics and interactions. */
 body.lp-body:has(.arc-carousel) {
-  --arc-bg: var(--paper-ground, #171613);
-  --arc-surface: var(--paper-surface, #22211d);
-  --lp-text: var(--ink-primary, #d4cbb5);
-  --lp-text-muted: var(--ink-muted, #a49b87);
-  --lp-border: var(--rule-color, #36332c);
-  --lp-accent: var(--accent-amber, #b18b52);
+  --arc-bg: var(--paper-ground, #0a0a0b);
+  --arc-surface: var(--paper-surface, #121213);
+  --lp-text: var(--ink-primary, #d4d4d6);
+  --lp-text-muted: var(--ink-muted, #8e8e93);
+  --lp-border: var(--rule-color, #242426);
+  --lp-accent: var(--accent-primary, #e0e0e2);
   min-height: 100svh;
   display: flex;
   flex-direction: column;
@@ -103,7 +103,7 @@ body.lp-body:has(.arc-carousel) {
   object-fit: cover;
   border: 0;
   border-radius: 4px;
-  filter: sepia(0.08) saturate(0.86) contrast(0.96) brightness(0.9);
+  filter: saturate(0.92) contrast(0.98) brightness(0.84);
 }
 
 .arc-carousel.is-ready .arc-card--empty .arc-card-copy {
@@ -178,18 +178,18 @@ body.lp-body:has(.arc-carousel) {
 }
 
 .lp-content .arc-card-copy li::marker {
-  color: var(--accent-earth, #796047);
+  color: var(--rule-strong, #4e4e52);
 }
 
 .lp-content .arc-card-copy strong {
   font-weight: 500;
-  color: var(--lp-text);
+  color: var(--ink-strong, #ededef);
 }
 
 .lp-content .arc-card-copy a {
   color: var(--lp-text);
   text-decoration: underline;
-  text-decoration-color: var(--accent-earth, #796047);
+  text-decoration-color: var(--rule-strong, #4e4e52);
   text-decoration-thickness: 1px;
   text-underline-offset: 0.24em;
   transition: color 300ms var(--ease-editorial, cubic-bezier(0.22, 1, 0.36, 1)),
@@ -197,7 +197,7 @@ body.lp-body:has(.arc-carousel) {
 }
 
 .lp-content .arc-card-copy a:hover {
-  color: var(--lp-accent);
+  color: var(--ink-strong, #ededef);
   text-decoration-color: var(--lp-accent);
 }
 

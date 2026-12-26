@@ -5,8 +5,8 @@ body.cookbook-page {
 }
 
 .cookbook-page .lp-nav {
-  background: var(--paper-ground, #171613);
-  border-color: var(--rule-color, #36332c);
+  background: var(--paper-ground, #0a0a0b);
+  border-color: var(--rule-color, #242426);
   backdrop-filter: none;
   -webkit-backdrop-filter: none;
 }
@@ -73,10 +73,10 @@ body.cookbook-article .lp-main {
   aspect-ratio: 896 / 1200;
   object-fit: cover;
   border-radius: 2px;
-  border: 1px solid var(--rule-subtle, rgba(212, 203, 181, 0.12));
-  background: var(--paper-surface, #22211d);
+  border: 1px solid var(--rule-subtle, rgba(212, 212, 214, 0.1));
+  background: var(--paper-surface, #121213);
   box-shadow: none;
-  filter: sepia(0.08) saturate(0.84) contrast(0.95) brightness(0.88);
+  filter: saturate(0.92) contrast(0.98) brightness(0.84);
   transition: transform 560ms var(--ease-editorial, cubic-bezier(0.22, 1, 0.36, 1)),
     filter 560ms var(--ease-editorial, cubic-bezier(0.22, 1, 0.36, 1)),
     border-color 420ms var(--ease-editorial, cubic-bezier(0.22, 1, 0.36, 1));
@@ -84,7 +84,7 @@ body.cookbook-article .lp-main {
 
 .cookbook-card-title {
   margin-top: 0.78rem;
-  color: var(--ink-muted, #a49b87);
+  color: var(--ink-muted, #8e8e93);
   font-family: var(--font-serif, "Newsreader", Georgia, serif);
   font-size: 0.94rem;
   font-style: italic;
@@ -101,12 +101,12 @@ body.cookbook-article .lp-main {
 @media (hover: hover) {
   .cookbook-card:hover img {
     transform: scale(1.016);
-    filter: sepia(0.04) saturate(0.92) contrast(0.97) brightness(0.94);
-    border-color: var(--accent-earth, #796047);
+    filter: saturate(0.98) contrast(1) brightness(0.92);
+    border-color: var(--rule-strong, #4e4e52);
   }
 
   .cookbook-card:hover .cookbook-card-title {
-    color: var(--lp-text);
+    color: var(--ink-strong, #ededef);
   }
 }
 
@@ -124,9 +124,9 @@ body.cookbook-article .lp-main {
   height: auto;
   margin: 0 auto;
   border-radius: 2px;
-  border: 1px solid var(--rule-color, #36332c);
+  border: 1px solid var(--rule-color, #242426);
   box-shadow: none;
-  filter: sepia(0.07) saturate(0.86) contrast(0.96) brightness(0.9);
+  filter: saturate(0.94) contrast(0.98) brightness(0.88);
 }
 
 @media (max-width: 980px) {

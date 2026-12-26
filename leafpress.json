@@ -11,10 +11,10 @@
     "fontHeading": "Newsreader",
     "fontBody": "Newsreader",
     "fontMono": "Obel Mono",
-    "accent": "#b18b52",
+    "accent": "#c8c8cc",
     "background": {
-      "light": "#171613",
-      "dark": "#171613"
+      "light": "#0a0a0b",
+      "dark": "#0a0a0b"
     },
     "navStyle": "sticky",
     "navActiveStyle": "underlined",
