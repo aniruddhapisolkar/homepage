@@ -33,17 +33,17 @@
   --lp-accent: var(--accent-primary);
   --lp-code-bg: var(--paper-surface-deep);
   --lp-nav-surface: var(--paper-surface);
-  --lp-max-width: 660px;
+  --lp-max-width: 1020px;
   --lp-nav-max-width: 1440px;
-  --lp-nav-height: 64px;
-  --lp-font-xs: 0.8125rem;
-  --lp-font-sm: 0.9375rem;
-  --lp-font-base: 1.0625rem;
-  --lp-font-lg: 1.1875rem;
-  --lp-font-xl: 1.3125rem;
-  --lp-font-2xl: 1.5rem;
-  --lp-font-3xl: clamp(1.7rem, 3vw, 2.2rem);
-  --lp-font-display: clamp(2.8rem, 6vw, 4.25rem);
+  --lp-nav-height: clamp(68px, 6vw, 90px);
+  --lp-font-xs: clamp(1.05rem, 0.8vw + 0.78rem, 1.45rem);
+  --lp-font-sm: clamp(1.15rem, 1.1vw + 0.88rem, 1.6875rem);
+  --lp-font-base: clamp(1.35rem, 1.4vw + 1.0rem, 1.9125rem);
+  --lp-font-lg: clamp(1.45rem, 1.4vw + 1.05rem, 2.1375rem);
+  --lp-font-xl: clamp(1.6rem, 2.3vw, 2.3625rem);
+  --lp-font-2xl: clamp(1.85rem, 2.6vw, 2.7rem);
+  --lp-font-3xl: clamp(2.35rem, 4.1vw, 3.95rem);
+  --lp-font-display: clamp(4.2rem, 8vw, 7.65rem);
   --lp-radius-sm: 2px;
   --lp-radius-md: 3px;
   --lp-radius-lg: 4px;
@@ -86,7 +86,7 @@ body.lp-body {
   font-optical-sizing: auto;
   font-feature-settings: "kern" 1, "liga" 1;
   font-variant-ligatures: common-ligatures;
-  line-height: 1.78;
+  line-height: 1.58;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
@@ -137,7 +137,7 @@ code, pre, kbd, samp,
 }
 
 .lp-nav-title {
-  font-size: 1.25rem;
+  font-size: clamp(1.5rem, 1.6vw + 0.85rem, 2.25rem);
   font-weight: 500;
   letter-spacing: -0.01em;
   color: var(--ink-primary);
@@ -153,7 +153,7 @@ code, pre, kbd, samp,
   font-weight: 400;
   letter-spacing: 0.01em;
   color: var(--ink-muted);
-  text-underline-offset: 0.35em;
+  text-underline-offset: 0.3em;
   transition: color 300ms var(--ease-editorial), box-shadow 300ms var(--ease-editorial);
 }
 
@@ -181,14 +181,14 @@ code, pre, kbd, samp,
 }
 
 .lp-nav .lp-rss-link svg {
-  width: 16px;
-  height: 16px;
+  width: 22px;
+  height: 22px;
 }
 
 .lp-nav .lp-search-toggle svg,
 .lp-nav .lp-nav-menu-toggle svg {
-  width: 17px;
-  height: 17px;
+  width: 23px;
+  height: 23px;
 }
 
 @media (max-width: 768px) {
@@ -266,12 +266,12 @@ code, pre, kbd, samp,
 /* Understated editorial heading hierarchy inside content */
 .lp-content h1,
 .lp-section-intro h1 {
-  font-size: clamp(1.35rem, 2.2vw, 1.55rem);
+  font-size: clamp(1.75rem, 2.8vw, 2.8rem);
   font-weight: 400;
   letter-spacing: 0.01em;
-  line-height: 1.3;
-  margin-top: 2.6em;
-  margin-bottom: 0.9em;
+  line-height: 1.24;
+  margin-top: 2.2em;
+  margin-bottom: 0.8em;
   padding-bottom: 0.45rem;
   border-bottom: 1px solid var(--rule-subtle);
   color: var(--ink-primary);
@@ -279,12 +279,12 @@ code, pre, kbd, samp,
 
 .lp-content h2,
 .lp-section-intro h2 {
-  font-size: clamp(1.25rem, 2vw, 1.45rem);
+  font-size: clamp(1.65rem, 2.6vw, 2.6rem);
   font-weight: 400;
   letter-spacing: -0.01em;
-  line-height: 1.32;
-  margin-top: 2.4em;
-  margin-bottom: 0.8em;
+  line-height: 1.26;
+  margin-top: 2.1em;
+  margin-bottom: 0.72em;
   padding-bottom: 0.4rem;
   border-bottom: 1px solid var(--rule-subtle);
   color: var(--ink-primary);
@@ -292,22 +292,22 @@ code, pre, kbd, samp,
 
 .lp-content h3,
 .lp-section-intro h3 {
-  font-size: 1.15rem;
+  font-size: clamp(1.45rem, 2vw, 2.05rem);
   font-weight: 500;
   font-style: italic;
   letter-spacing: 0;
-  line-height: 1.38;
-  margin-top: 2em;
-  margin-bottom: 0.65em;
+  line-height: 1.32;
+  margin-top: 1.85em;
+  margin-bottom: 0.6em;
   color: var(--ink-primary);
 }
 
 .lp-content h4,
 .lp-section-intro h4 {
-  font-size: 1.02rem;
+  font-size: clamp(1.35rem, 1.8vw, 1.85rem);
   font-weight: 500;
   letter-spacing: 0.01em;
-  margin-top: 1.75em;
+  margin-top: 1.65em;
   margin-bottom: 0.5em;
   color: var(--ink-muted);
 }
@@ -316,7 +316,7 @@ code, pre, kbd, samp,
 .lp-article li,
 .lp-section-intro p,
 .lp-section-intro li {
-  line-height: 1.82;
+  line-height: 1.6;
 }
 
 .lp-content p,
@@ -431,8 +431,8 @@ code, pre, kbd, samp,
 }
 
 .lp-content pre code {
-  font-size: 0.85rem;
-  line-height: 1.65;
+  font-size: clamp(1rem, 1.4vw, 1.5rem);
+  line-height: 1.55;
   color: var(--ink-primary);
 }
 
@@ -625,7 +625,7 @@ code, pre, kbd, samp,
 }
 
 .lp-search-kbd {
-  font-size: 0.72rem;
+  font-size: clamp(0.85rem, 1vw, 1.15rem);
   color: var(--ink-muted);
   background: var(--paper-surface-deep);
   border: 1px solid var(--rule-color);
